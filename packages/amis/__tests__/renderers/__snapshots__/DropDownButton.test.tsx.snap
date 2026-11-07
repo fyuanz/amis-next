@@ -12,7 +12,7 @@ exports[`Renderer:dropdown-button 1`] = `
         class="cxd-DropDown-caret"
       >
         <icon-mock
-          classname="icon icon-right-arrow-bold"
+          class="icon icon-right-arrow-bold"
           icon="right-arrow-bold"
         />
       </span>
@@ -60,7 +60,7 @@ exports[`Renderer:dropdown-button 2`] = `
         class="cxd-DropDown-caret"
       >
         <icon-mock
-          classname="icon icon-right-arrow-bold"
+          class="icon icon-right-arrow-bold"
           icon="right-arrow-bold"
         />
       </span>
@@ -82,7 +82,7 @@ exports[`Renderer:dropdown-button with block & size 1`] = `
         class="cxd-DropDown-caret"
       >
         <icon-mock
-          classname="icon icon-right-arrow-bold"
+          class="icon icon-right-arrow-bold"
           icon="right-arrow-bold"
         />
       </span>
@@ -104,7 +104,7 @@ exports[`Renderer:dropdown-button with block & size 2`] = `
         class="cxd-DropDown-caret"
       >
         <icon-mock
-          classname="icon icon-right-arrow-bold"
+          class="icon icon-right-arrow-bold"
           icon="right-arrow-bold"
         />
       </span>
@@ -126,7 +126,7 @@ exports[`Renderer:dropdown-button with buttons group 1`] = `
         class="cxd-DropDown-caret"
       >
         <icon-mock
-          classname="icon icon-right-arrow-bold"
+          class="icon icon-right-arrow-bold"
           icon="right-arrow-bold"
         />
       </span>
@@ -267,7 +267,7 @@ exports[`Renderer:dropdown-button with closeOnClick & closeOnOutside 1`] = `
                 class="cxd-DropDown-caret"
               >
                 <icon-mock
-                  classname="icon icon-right-arrow-bold"
+                  class="icon icon-right-arrow-bold"
                   icon="right-arrow-bold"
                 />
               </span>
@@ -351,7 +351,7 @@ exports[`Renderer:dropdown-button with icon & rightIcon 1`] = `
         class="cxd-DropDown-caret"
       >
         <icon-mock
-          classname="icon icon-right-arrow-bold"
+          class="icon icon-right-arrow-bold"
           icon="right-arrow-bold"
         />
       </span>

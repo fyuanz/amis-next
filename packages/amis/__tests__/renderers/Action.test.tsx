@@ -17,7 +17,7 @@ import {
   within
 } from '@testing-library/react';
 import {render as amisRender} from '../../src';
-import {makeEnv, wait} from '../helper';
+import {makeEnv, wait, createRenderer, updateRenderer} from '../helper';
 import '../../src';
 import hotkeys from 'hotkeys-js';
 
@@ -71,22 +71,22 @@ test('Renderers:Action all levels', () => {
 
 // 2. Action 组件尺寸
 test('Renderers:Action display size[xs, sm, md, lg]', () => {
-  const component = renderer.create(<Action size="xs" />);
+  const component = createRenderer(<Action size="xs" />);
   let tree = component.toJSON();
 
   expect(tree).toMatchSnapshot();
 
-  component.update(<Action size="sm" />);
+  updateRenderer(component, <Action size="sm" />);
 
   tree = component.toJSON();
   expect(tree).toMatchSnapshot();
 
-  component.update(<Action size="md" />);
+  updateRenderer(component, <Action size="md" />);
 
   tree = component.toJSON();
   expect(tree).toMatchSnapshot();
 
-  component.update(<Action size="lg" />);
+  updateRenderer(component, <Action size="lg" />);
 
   tree = component.toJSON();
   expect(tree).toMatchSnapshot();
@@ -94,19 +94,19 @@ test('Renderers:Action display size[xs, sm, md, lg]', () => {
 
 // 3. MenuItem 下激活与禁用状态
 test('Renderers:Action MenuItem changes class when actived & disabled', () => {
-  const component = renderer.create(
+  const component = createRenderer(
     <Action isMenuItem className="a" label="123" />
   );
   let tree = component.toJSON();
 
   expect(tree).toMatchSnapshot();
 
-  component.update(<Action isMenuItem className="a" label="233" active />);
+  updateRenderer(component, <Action isMenuItem className="a" label="233" active />);
 
   tree = component.toJSON();
   expect(tree).toMatchSnapshot();
 
-  component.update(
+  updateRenderer(component, 
     <Action isMenuItem className="a" label="233" active disabled />
   );
 
@@ -116,14 +116,14 @@ test('Renderers:Action MenuItem changes class when actived & disabled', () => {
 
 // 4. MenuItem 下设置图标
 test('Renderers:Action MenuItem display icon', () => {
-  const component = renderer.create(
+  const component = createRenderer(
     <Action isMenuItem className="a" label="123" />
   );
   let tree = component.toJSON();
 
   expect(tree).toMatchSnapshot();
 
-  component.update(
+  updateRenderer(component, 
     <Action isMenuItem className="a" label="123" icon="fa fa-cloud" />
   );
 
@@ -134,7 +134,7 @@ test('Renderers:Action MenuItem display icon', () => {
 // 5. actionType 为 link 时的 类
 test('Renderers:Action [actionType = "link"] show active class', () => {
   const isCurrentUrl = (link: string) => link === 'b';
-  const component = renderer.create(
+  const component = createRenderer(
     <Action
       actionType="link"
       link="a"
@@ -147,7 +147,7 @@ test('Renderers:Action [actionType = "link"] show active class', () => {
 
   expect(tree).toMatchSnapshot();
 
-  component.update(
+  updateRenderer(component, 
     <Action
       actionType="link"
       link="b"
@@ -163,14 +163,14 @@ test('Renderers:Action [actionType = "link"] show active class', () => {
 
 // 6. 自定义激活态下的类
 test('Renderers:Action custom activeClass', () => {
-  const component = renderer.create(
+  const component = createRenderer(
     <Action className="a" label="123" activeClassName="custom-active" />
   );
   let tree = component.toJSON();
 
   expect(tree).toMatchSnapshot();
 
-  component.update(
+  updateRenderer(component, 
     <Action className="a" label="123" activeClassName="custom-active" active />
   );
 
@@ -222,7 +222,7 @@ test('Renderers:Action onClick cancel onAction?', () => {
 
 // 10. actionType 为 download
 test('Renderers:Action download shortcut', () => {
-  const component = renderer.create(
+  const component = createRenderer(
     <Action actionType="download" link="a" label="123" />
   );
   let tree = component.toJSON();

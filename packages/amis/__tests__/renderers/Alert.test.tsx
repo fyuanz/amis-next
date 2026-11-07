@@ -65,7 +65,7 @@ test('Renderer:alert var', () => {
     'cxd-Alert--success'
   );
   expect(container.querySelector('.cxd-Alert-icon icon-mock')).toHaveAttribute(
-    'classname',
+    'class',
     'icon icon-copy'
   );
   expect(container.querySelector('.cxd-Alert-content')).toHaveTextContent(
@@ -149,7 +149,7 @@ test('Renderer:alert with title & showIcon & icon & iconClassName', () => {
 
   expect(container.querySelector('.cxd-Alert-icon')).toBeInTheDocument();
   expect(container.querySelector('.cxd-Alert-icon icon-mock')).toHaveAttribute(
-    'classname',
+    'class',
     'icon icon-alert-info'
   );
 
@@ -163,7 +163,7 @@ test('Renderer:alert with title & showIcon & icon & iconClassName', () => {
   );
 
   expect(container.querySelector('.cxd-Alert-icon icon-mock')).toHaveAttribute(
-    'classname',
+    'class',
     'icon icon-star'
   );
   expect(container.querySelector('.cxd-Alert-icon')).toHaveClass('starClass');

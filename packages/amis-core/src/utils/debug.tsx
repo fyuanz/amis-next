@@ -2,11 +2,10 @@
  * amis 运行时调试功能，为了避免循环引用，这个组件不要依赖 amis 里的组件
  */
 
-import React, {Component, useEffect, useRef, useState, version} from 'react';
+import React, {Component, useEffect, useRef, useState} from 'react';
 import cx from 'classnames';
-import {render, unmountComponentAtNode} from 'react-dom';
+import {createRoot} from 'react-dom/client';
 import {findDomCompat as findDOMNode} from './findDomCompat';
-// import {createRoot} from 'react-dom/client';
 import {autorun, observable, action} from 'mobx';
 import {observer} from 'mobx-react';
 import {uuidv4, importLazyComponent} from './helper';
@@ -489,20 +488,13 @@ export function enableDebug() {
   document.body.appendChild(amisDebugElement);
   const element = <AMISDebug store={store} />;
 
-  // if (parseInt(version.split('.')[0], 10) >= 18) {
-  //   const root = createRoot(amisDebugElement);
-  //   root.render(element);
-  //   unmount = () => {
-  //     root.unmount();
-  //     document.body.removeChild(amisDebugElement);
-  //   };
-  // } else {
-  render(element, amisDebugElement);
+  // React 19 移除了 ReactDOM.render / unmountComponentAtNode，改用 createRoot。
+  const root = createRoot(amisDebugElement);
+  root.render(element);
   unmount = () => {
-    unmountComponentAtNode(amisDebugElement);
+    root.unmount();
     document.body.removeChild(amisDebugElement);
   };
-  // }
 
   document.body.appendChild(amisHoverBox);
   document.body.appendChild(amisActiveBox);

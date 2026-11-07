@@ -103,18 +103,22 @@ test('Renderer:Form:valdiate', async () => {
   expect(container).toMatchSnapshot();
   expect(onSubmit).not.toHaveBeenCalled();
 
-  expect(notify).toHaveBeenCalledWith('error', '依赖的部分字段没有通过验证', {
-    validateError: new ValidateError(
-      '依赖的部分字段没有通过验证',
-      {},
-      {
-        items: [],
-        msg: {
-          customMsg: '依赖的部分字段没有通过验证',
-          defaultMsg: '依赖的部分字段没有通过验证'
+  // React 19 下 DOM 更新与 notify 回调的时序不再保证同步，
+  // 这里把断言放进 waitFor，避免读到中间态。
+  await waitFor(() => {
+    expect(notify).toHaveBeenCalledWith('error', '依赖的部分字段没有通过验证', {
+      validateError: new ValidateError(
+        '依赖的部分字段没有通过验证',
+        {},
+        {
+          items: [],
+          msg: {
+            customMsg: '依赖的部分字段没有通过验证',
+            defaultMsg: '依赖的部分字段没有通过验证'
+          }
         }
-      }
-    )
+      )
+    });
   });
 
   const input = container.querySelector('input[name=a]');

@@ -1766,7 +1766,7 @@ exports[`Renderer:checkboxes with creatable & createBtnLabel & addControls & add
               class="cxd-Checkboxes-addBtn"
             >
               <icon-mock
-                classname="icon icon-plus"
+                class="icon icon-plus"
                 icon="plus"
               />
               我是新增按钮
@@ -1928,7 +1928,7 @@ exports[`Renderer:checkboxes with creatable & createBtnLabel & addControls & add
                 class="cxd-Checkboxes-addBtn"
               >
                 <icon-mock
-                  classname="icon icon-plus"
+                  class="icon icon-plus"
                   icon="plus"
                 />
                 我是新增按钮
@@ -1974,7 +1974,7 @@ exports[`Renderer:checkboxes with creatable & createBtnLabel & addControls & add
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -2457,7 +2457,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: dialog open
                     data-tooltip="编辑"
                   >
                     <icon-mock
-                      classname="icon icon-pencil"
+                      class="icon icon-pencil"
                       icon="pencil"
                     />
                   </a>
@@ -2484,7 +2484,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: dialog open
                     data-tooltip="编辑"
                   >
                     <icon-mock
-                      classname="icon icon-pencil"
+                      class="icon icon-pencil"
                       icon="pencil"
                     />
                   </a>
@@ -2511,7 +2511,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: dialog open
                     data-tooltip="编辑"
                   >
                     <icon-mock
-                      classname="icon icon-pencil"
+                      class="icon icon-pencil"
                       icon="pencil"
                     />
                   </a>
@@ -2538,7 +2538,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: dialog open
                     data-tooltip="编辑"
                   >
                     <icon-mock
-                      classname="icon icon-pencil"
+                      class="icon icon-pencil"
                       icon="pencil"
                     />
                   </a>
@@ -2585,7 +2585,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: dialog open
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -2788,7 +2788,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: edit succes
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -2815,7 +2815,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: edit succes
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -2842,7 +2842,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: edit succes
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -2869,7 +2869,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: edit succes
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -2973,7 +2973,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: hover edit 
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -3000,7 +3000,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: hover edit 
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -3027,7 +3027,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: hover edit 
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -3054,7 +3054,7 @@ exports[`Renderer:checkboxes with editable & editControls & editApi: hover edit 
                   data-tooltip="编辑"
                 >
                   <icon-mock
-                    classname="icon icon-pencil"
+                    class="icon icon-pencil"
                     icon="pencil"
                   />
                 </a>
@@ -3722,7 +3722,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: dialog open 1`] = `
                     data-tooltip="移除"
                   >
                     <icon-mock
-                      classname="icon icon-minus"
+                      class="icon icon-minus"
                       icon="minus"
                     />
                   </a>
@@ -3749,7 +3749,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: dialog open 1`] = `
                     data-tooltip="移除"
                   >
                     <icon-mock
-                      classname="icon icon-minus"
+                      class="icon icon-minus"
                       icon="minus"
                     />
                   </a>
@@ -3776,7 +3776,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: dialog open 1`] = `
                     data-tooltip="移除"
                   >
                     <icon-mock
-                      classname="icon icon-minus"
+                      class="icon icon-minus"
                       icon="minus"
                     />
                   </a>
@@ -3803,7 +3803,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: dialog open 1`] = `
                     data-tooltip="移除"
                   >
                     <icon-mock
-                      classname="icon icon-minus"
+                      class="icon icon-minus"
                       icon="minus"
                     />
                   </a>
@@ -3955,7 +3955,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: hover edit 1`] = `
                   data-tooltip="移除"
                 >
                   <icon-mock
-                    classname="icon icon-minus"
+                    class="icon icon-minus"
                     icon="minus"
                   />
                 </a>
@@ -3982,7 +3982,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: hover edit 1`] = `
                   data-tooltip="移除"
                 >
                   <icon-mock
-                    classname="icon icon-minus"
+                    class="icon icon-minus"
                     icon="minus"
                   />
                 </a>
@@ -4009,7 +4009,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: hover edit 1`] = `
                   data-tooltip="移除"
                 >
                   <icon-mock
-                    classname="icon icon-minus"
+                    class="icon icon-minus"
                     icon="minus"
                   />
                 </a>
@@ -4036,7 +4036,7 @@ exports[`Renderer:checkboxes with removable & deleteApi: hover edit 1`] = `
                   data-tooltip="移除"
                 >
                   <icon-mock
-                    classname="icon icon-minus"
+                    class="icon icon-minus"
                     icon="minus"
                   />
                 </a>

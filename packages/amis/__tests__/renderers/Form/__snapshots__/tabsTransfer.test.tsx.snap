@@ -139,7 +139,7 @@ exports[`Renderer:tabsTransfer 1`] = `
                                     value=""
                                   />
                                   <icon-mock
-                                    classname="icon icon-search"
+                                    class="icon icon-search"
                                     icon="search"
                                   />
                                 </div>
@@ -161,7 +161,7 @@ exports[`Renderer:tabsTransfer 1`] = `
                                         class="cxd-Tree-itemArrow"
                                       >
                                         <icon-mock
-                                          classname="icon icon-down-arrow-bold"
+                                          class="icon icon-down-arrow-bold"
                                           icon="down-arrow-bold"
                                         />
                                       </div>
@@ -248,7 +248,7 @@ exports[`Renderer:tabsTransfer 1`] = `
                                         class="cxd-Tree-itemArrow"
                                       >
                                         <icon-mock
-                                          classname="icon icon-down-arrow-bold"
+                                          class="icon icon-down-arrow-bold"
                                           icon="down-arrow-bold"
                                         />
                                       </div>
@@ -376,7 +376,7 @@ exports[`Renderer:tabsTransfer 1`] = `
                                         class="cxd-Tree-itemArrow"
                                       >
                                         <icon-mock
-                                          classname="icon icon-down-arrow-bold"
+                                          class="icon icon-down-arrow-bold"
                                           icon="down-arrow-bold"
                                         />
                                       </div>
@@ -797,7 +797,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                     value=""
                                   />
                                   <icon-mock
-                                    classname="icon icon-search"
+                                    class="icon icon-search"
                                     icon="search"
                                   />
                                 </div>
@@ -825,7 +825,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                             class="cxd-Tree-itemArrow"
                                           >
                                             <icon-mock
-                                              classname="icon icon-down-arrow-bold"
+                                              class="icon icon-down-arrow-bold"
                                               icon="down-arrow-bold"
                                             />
                                           </div>
@@ -836,7 +836,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-folderIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-folder"
+                                                class="icon icon-folder"
                                                 icon="folder"
                                               />
                                             </i>
@@ -869,7 +869,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-leafIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-file"
+                                                class="icon icon-file"
                                                 icon="file"
                                               />
                                             </i>
@@ -902,7 +902,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-leafIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-file"
+                                                class="icon icon-file"
                                                 icon="file"
                                               />
                                             </i>
@@ -935,7 +935,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-leafIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-file"
+                                                class="icon icon-file"
                                                 icon="file"
                                               />
                                             </i>
@@ -968,7 +968,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-leafIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-file"
+                                                class="icon icon-file"
                                                 icon="file"
                                               />
                                             </i>
@@ -1001,7 +1001,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-leafIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-file"
+                                                class="icon icon-file"
                                                 icon="file"
                                               />
                                             </i>
@@ -1034,7 +1034,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                               class="cxd-Tree-itemIcon cxd-Tree-leafIcon"
                                             >
                                               <icon-mock
-                                                classname="icon icon-file"
+                                                class="icon icon-file"
                                                 icon="file"
                                               />
                                             </i>
@@ -1063,7 +1063,7 @@ exports[`Renderer:tabsTransfer with deferApi 1`] = `
                                       class="cxd-AssociatedSelection-reload is-clickable"
                                     >
                                       <icon-mock
-                                        classname="icon icon-reload"
+                                        class="icon icon-reload"
                                         icon="reload"
                                       />
                                     </div>

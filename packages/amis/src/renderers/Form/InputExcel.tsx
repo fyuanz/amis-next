@@ -527,7 +527,10 @@ export default class ExcelControl extends React.PureComponent<
   async parseExcelData(excelData: ArrayBuffer | string, fileState: ExcelFile) {
     const {allSheets, parseImage, plainText, translate: __} = this.props;
     try {
-      const ExcelJS = (await import('exceljs')).default;
+      // exceljs 是 CJS 包，动态 import 后在部分打包/测试环境（swc + jest）拿不到 default，
+      // 这里做一次兜底，避免 new ExcelJS.Workbook() 报 "not a constructor"。
+      const ExcelJSModule: any = await import('exceljs');
+      const ExcelJS = ExcelJSModule.default || ExcelJSModule;
       this.ExcelJS = ExcelJS;
       const workbook = new ExcelJS.Workbook();
 

@@ -3,15 +3,15 @@
  * @author fex
  */
 
-import React, {version} from 'react';
-import {render} from 'react-dom';
+import React from 'react';
+import {flushSync} from 'react-dom';
+import {createRoot} from 'react-dom/client';
 import Modal from './Modal';
 import Button from './Button';
 import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
 import {LocaleProps, localeable} from 'amis-core';
 import Html from './Html';
 import type {PlainObject} from 'amis-core';
-// import {createRoot} from 'react-dom/client';
 export interface AlertProps extends ThemeProps, LocaleProps {
   container?: any;
   confirmText?: string;
@@ -62,14 +62,12 @@ export class Alert extends React.Component<AlertProps, AlertState> {
       const div = document.createElement('div');
       container.appendChild(div);
 
-      // if (parseInt(version.split('.')[0], 10) >= 18) {
-      //   const root = createRoot(div);
-      //   await new Promise<void>(resolve =>
-      //     root.render(<FinnalAlert ref={() => resolve()} />)
-      //   );
-      // } else {
-      render(<FinnalAlert />, div);
-      // }
+      // React 19 移除了 ReactDOM.render，改用 createRoot。
+      // getInstance() 的调用方依赖「返回时 instance 已挂载」，所以用 flushSync 保持同步语义。
+      const root = createRoot(div);
+      flushSync(() => {
+        root.render(<FinnalAlert />);
+      });
     }
 
     return Alert.instance;

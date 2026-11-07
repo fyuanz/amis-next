@@ -1,6 +1,7 @@
 import {ClassNamesFn, themeable} from 'amis-core';
-import React, {version} from 'react';
-import {render} from 'react-dom';
+import React from 'react';
+import {flushSync} from 'react-dom';
+import {createRoot} from 'react-dom/client';
 import {autobind, calculatePosition} from 'amis-core';
 import Transition, {
   ENTERED,
@@ -9,7 +10,6 @@ import Transition, {
 } from 'react-transition-group/Transition';
 import debounce from 'lodash/debounce';
 import type {DebouncedFunc} from 'lodash';
-// import {createRoot} from 'react-dom/client';
 const fadeStyles: {
   [propName: string]: string;
 } = {
@@ -65,14 +65,12 @@ export class ContextMenu extends React.Component<
       const div = document.createElement('div');
       container.appendChild(div);
 
-      // if (parseInt(version.split('.')[0], 10) >= 18) {
-      //   const root = createRoot(div);
-      //   await new Promise<void>(resolve =>
-      //     root.render(<ThemedContextMenu ref={() => resolve()} />)
-      //   );
-      // } else {
-      render(<ThemedContextMenu />, div);
-      // }
+      // React 19 移除了 ReactDOM.render，改用 createRoot。
+      // getInstance() 的调用方依赖「返回时 instance 已挂载」，所以用 flushSync 保持同步语义。
+      const root = createRoot(div);
+      flushSync(() => {
+        root.render(<ThemedContextMenu />);
+      });
     }
 
     return ContextMenu.instance;

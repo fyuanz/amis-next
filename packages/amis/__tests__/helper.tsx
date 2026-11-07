@@ -1,6 +1,30 @@
 import {waitFor} from '@testing-library/react';
+import type {ReactElement} from 'react';
+import * as renderer from 'react-test-renderer';
 import {RenderOptions} from '../src';
 import '../src';
+
+/**
+ * React 19 的 react-test-renderer 改用 concurrent 渲染，create / update 不再是同步完成，
+ * 必须在 act 内调用，否则紧接着的 toJSON() 会拿到 null。
+ * 这两个 helper 用来替代直接调用 renderer.create / component.update。
+ */
+export function createRenderer(element: ReactElement) {
+  let instance: renderer.ReactTestRenderer;
+  renderer.act(() => {
+    instance = renderer.create(element);
+  });
+  return instance!;
+}
+
+export function updateRenderer(
+  instance: renderer.ReactTestRenderer,
+  element: ReactElement
+) {
+  renderer.act(() => {
+    instance.update(element);
+  });
+}
 
 // jest.useFakeTimers 会修改 global 的 setTimeout 所以需要把原始的记录下来。
 const timerFn = (global as any).originSetTimeout || setTimeout;

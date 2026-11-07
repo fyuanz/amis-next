@@ -48,6 +48,7 @@ exports[`Renderer:Page 1`] = `
                   <icon-mock
                     className="icon-question-mark"
                     icon="question-mark"
+                    ref={null}
                   />
                 </span>
               </div>
@@ -96,6 +97,7 @@ exports[`Renderer:Page 1`] = `
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -117,6 +119,7 @@ exports[`Renderer:Page 1`] = `
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;
@@ -166,7 +169,7 @@ exports[`Renderer:Page classNames 1`] = `
                   class="cxd-Remark-icon"
                 >
                   <icon-mock
-                    classname="icon-question-mark"
+                    class="icon-question-mark"
                     icon="question-mark"
                   />
                 </span>
@@ -271,7 +274,7 @@ exports[`Renderer:Page handleAction actionType=ajax & feedback 1`] = `
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -523,7 +526,7 @@ exports[`Renderer:Page handleAction actionType=dialog mergeData 1`] = `
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -689,7 +692,7 @@ exports[`Renderer:Page handleAction actionType=drawer default 1`] = `
         class="cxd-Drawer-close"
       >
         <icon-mock
-          classname="icon icon-close"
+          class="icon icon-close"
           icon="close"
         />
       </a>
@@ -818,7 +821,7 @@ exports[`Renderer:Page handleAction actionType=drawer mergeData 1`] = `
         class="cxd-Drawer-close"
       >
         <icon-mock
-          classname="icon icon-close"
+          class="icon icon-close"
           icon="close"
         />
       </a>
@@ -995,7 +998,7 @@ exports[`Renderer:Page initApi error show Message 1`] = `
               type="button"
             >
               <icon-mock
-                classname="icon icon-close"
+                class="icon icon-close"
                 icon="close"
               />
             </button>
@@ -1025,6 +1028,7 @@ exports[`Renderer:Page initApi reFetch when condition changes 1`] = `
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -1046,6 +1050,7 @@ exports[`Renderer:Page initApi reFetch when condition changes 1`] = `
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;
@@ -1068,6 +1073,7 @@ exports[`Renderer:Page initApi reFetch when condition changes 2`] = `
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -1089,6 +1095,7 @@ exports[`Renderer:Page initApi reFetch when condition changes 2`] = `
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;
@@ -1191,7 +1198,7 @@ exports[`Renderer:Page initApi reload by Dialog action 2`] = `
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -1406,7 +1413,7 @@ exports[`Renderer:Page initApi reload by Drawer action 2`] = `
         class="cxd-Drawer-close"
       >
         <icon-mock
-          classname="icon icon-close"
+          class="icon icon-close"
           icon="close"
         />
       </a>
@@ -1959,6 +1966,7 @@ exports[`Renderer:Page initData 1`] = `
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -1980,6 +1988,7 @@ exports[`Renderer:Page initData 1`] = `
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;
@@ -2002,6 +2011,7 @@ exports[`Renderer:Page initFetchOn trigger initApi fetch when condition becomes 
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -2023,6 +2033,7 @@ exports[`Renderer:Page initFetchOn trigger initApi fetch when condition becomes 
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;
@@ -2045,6 +2056,7 @@ exports[`Renderer:Page location query 1`] = `
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -2066,6 +2078,7 @@ exports[`Renderer:Page location query 1`] = `
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;
@@ -2088,6 +2101,7 @@ exports[`Renderer:Page location query 2`] = `
         >
           <span
             className="cxd-Spinner-mark"
+            ref={[Function]}
           />
           <span
             className="cxd-TplField fr-view"
@@ -2109,6 +2123,7 @@ exports[`Renderer:Page location query 2`] = `
   </div>,
   <span
     className="cxd-Spinner-mark"
+    ref={[Function]}
   />,
 ]
 `;

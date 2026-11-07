@@ -42,7 +42,7 @@ exports[`1. Renderer:Picker base 1`] = `
               class="cxd-Picker-btn"
             >
               <icon-mock
-                classname="icon icon-window-restore"
+                class="icon icon-window-restore"
                 icon="window-restore"
               />
             </span>
@@ -70,7 +70,7 @@ exports[`1. Renderer:Picker base 1`] = `
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -296,7 +296,7 @@ exports[`1. Renderer:Picker base 2`] = `
             class="cxd-Picker-btn"
           >
             <icon-mock
-              classname="icon icon-window-restore"
+              class="icon icon-window-restore"
               icon="window-restore"
             />
           </span>

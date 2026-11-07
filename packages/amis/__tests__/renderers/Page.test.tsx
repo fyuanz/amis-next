@@ -2,18 +2,21 @@ import * as renderer from 'react-test-renderer';
 import {render, fireEvent, cleanup, waitFor} from '@testing-library/react';
 import '../../src';
 import {render as amisRender} from '../../src';
-import {wait, makeEnv} from '../helper';
+import {wait, makeEnv, createRenderer, updateRenderer} from '../helper';
 import {clearStoresCache} from '../../src';
 import {createMemoryHistory} from 'history';
 
 afterEach(() => {
   cleanup();
   clearStoresCache();
+  // 前面用例用 fakeTimers 跑 interval，切回真实定时器前必须先清空，
+  // 否则遗留的 pending timer 会污染后续轮询用例。
+  jest.clearAllTimers();
   jest.useRealTimers();
 });
 
 test('Renderer:Page', () => {
-  const component = renderer.create(
+  const component = createRenderer(
     amisRender({
       type: 'page',
       title: 'This is Title',
@@ -29,7 +32,7 @@ test('Renderer:Page', () => {
 });
 
 test('Renderer:Page initData', () => {
-  const component = renderer.create(
+  const component = createRenderer(
     amisRender({
       type: 'page',
       data: {
@@ -339,7 +342,7 @@ test('Renderer:Page initApi interval 轮询调用', async () => {
       }
     })
   );
-  const component = renderer.create(
+  const component = createRenderer(
     amisRender(
       {
         type: 'page',
@@ -361,7 +364,11 @@ test('Renderer:Page initApi interval 轮询调用', async () => {
 
   // 至少调用了 1次
   expect(times).toBeGreaterThan(0);
-  component.unmount();
+  // React 19 下 unmount 不再同步，必须用 act 包住，
+  // 否则会排到 afterEach 的 clearStoresCache() 之后，卸载时 store 已销毁。
+  renderer.act(() => {
+    component.unmount();
+  });
 });
 
 test('Renderer:Page initApi interval 轮询调用自动停止', async () => {
@@ -379,7 +386,9 @@ test('Renderer:Page initApi interval 轮询调用自动停止', async () => {
       }
     });
   });
-  renderer.create(
+  // 这个用例只关心 fetcher 调用次数，不读 toJSON，因此不走 act 包裹的 createRenderer，
+  // 否则挂载时发起的 initApi 异步请求会被 act 聚合成 AggregateError。
+  const component = renderer.create(
     amisRender(
       {
         type: 'page',
@@ -405,6 +414,14 @@ test('Renderer:Page initApi interval 轮询调用自动停止', async () => {
   // jest.advanceTimersByTime(3000);
 
   expect(fetcher).toHaveBeenCalledTimes(3);
+
+  // React 19 下测试结束时的自动 teardown 时机更晚，若不留到测试内卸载，
+  // RootRenderer 会在 rootStore 已销毁后再执行 removeStore 而抛 mobx-state-tree 错误。
+  // React 19 下 unmount 不再同步，必须用 act 包住，
+  // 否则会排到 afterEach 的 clearStoresCache() 之后，卸载时 store 已销毁。
+  renderer.act(() => {
+    component.unmount();
+  });
 });
 
 test('Renderer:Page initApi silentPolling', async () => {
@@ -556,7 +573,7 @@ test('Renderer:Page location query', async () => {
     initialEntries: ['/xxx?a=5']
   });
 
-  const component = renderer.create(
+  const component = createRenderer(
     amisRender(
       {
         type: 'page',
@@ -572,7 +589,7 @@ test('Renderer:Page location query', async () => {
 
   history.push('/xxx?a=6');
 
-  component.update(
+  updateRenderer(component, 
     amisRender(
       {
         type: 'page',
@@ -603,7 +620,7 @@ test('Renderer:Page initFetchOn trigger initApi fetch when condition becomes tur
   const history = createMemoryHistory({
     initialEntries: ['/xxx']
   });
-  const component = renderer.create(
+  const component = createRenderer(
     amisRender(
       {
         type: 'page',
@@ -626,7 +643,7 @@ test('Renderer:Page initFetchOn trigger initApi fetch when condition becomes tur
   await wait(300);
   history.push('/xxxx?id=1');
 
-  component.update(
+  updateRenderer(component, 
     amisRender(
       {
         type: 'page',
@@ -1048,7 +1065,7 @@ test('Renderer:Page initApi reFetch when condition changes', async () => {
   const history = createMemoryHistory({
     initialEntries: ['/xxx']
   });
-  const component = renderer.create(
+  const component = createRenderer(
     amisRender(
       {
         type: 'page',
@@ -1071,7 +1088,7 @@ test('Renderer:Page initApi reFetch when condition changes', async () => {
   expect(component.toJSON()).toMatchSnapshot();
   history.push('/xxxx?id=1');
 
-  component.update(
+  updateRenderer(component, 
     amisRender(
       {
         type: 'page',

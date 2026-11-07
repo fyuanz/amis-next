@@ -5,18 +5,24 @@ import {render, fireEvent, cleanup} from '@testing-library/react';
 
 afterEach(cleanup);
 
-test('Components:404 default View', () => {
-  const component = renderer.create(<NotFound />);
-  let tree = component.toJSON();
+// React 19 下 react-test-renderer 切换到 concurrent 渲染，renderer.create 不再是同步完成，
+// 必须在 act 内创建并等待刷新，否则 toJSON() 会拿到 null。
+test('Components:404 default View', async () => {
+  let component: renderer.ReactTestRenderer;
+  await renderer.act(async () => {
+    component = renderer.create(<NotFound />);
+  });
 
-  expect(tree).toMatchSnapshot();
+  expect(component!.toJSON()).toMatchSnapshot();
 });
 
-test('Components:404 Custom code & messages', () => {
-  const component = renderer.create(
-    <NotFound code={500} description="Internal Error" />
-  );
-  let tree = component.toJSON();
+test('Components:404 Custom code & messages', async () => {
+  let component: renderer.ReactTestRenderer;
+  await renderer.act(async () => {
+    component = renderer.create(
+      <NotFound code={500} description="Internal Error" />
+    );
+  });
 
-  expect(tree).toMatchSnapshot();
+  expect(component!.toJSON()).toMatchSnapshot();
 });

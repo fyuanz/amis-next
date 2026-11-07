@@ -335,7 +335,7 @@ exports[`Renderer:Nav with defer 1`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -380,7 +380,7 @@ exports[`Renderer:Nav with defer 1`] = `
                         class="cxd-Nav-Menu-submenu-arrow"
                       >
                         <icon-mock
-                          classname="icon icon-right-arrow-bold"
+                          class="icon icon-right-arrow-bold"
                           icon="right-arrow-bold"
                         />
                       </span>
@@ -454,7 +454,7 @@ exports[`Renderer:Nav with defer 1`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -660,7 +660,7 @@ exports[`Renderer:Nav with icons 1`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -697,11 +697,11 @@ exports[`Renderer:Nav with icons 1`] = `
                             class="cxd-Nav-Menu-item-icon"
                           >
                             <icon-mock
-                              classname="mr-2 icon-star"
+                              class="mr-2 icon-star"
                               icon="star"
                             />
                             <icon-mock
-                              classname="mr-2 icon-search"
+                              class="mr-2 icon-search"
                               icon="search"
                             />
                           </i>
@@ -725,7 +725,7 @@ exports[`Renderer:Nav with icons 1`] = `
                         class="cxd-Nav-Menu-submenu-arrow"
                       >
                         <icon-mock
-                          classname="icon icon-right-arrow-bold"
+                          class="icon icon-right-arrow-bold"
                           icon="right-arrow-bold"
                         />
                       </span>
@@ -884,7 +884,7 @@ exports[`Renderer:Nav with itemActions 1`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -944,7 +944,7 @@ exports[`Renderer:Nav with itemActions 1`] = `
                         class="cxd-Nav-Menu-submenu-arrow"
                       >
                         <icon-mock
-                          classname="icon icon-right-arrow-bold"
+                          class="icon icon-right-arrow-bold"
                           icon="right-arrow-bold"
                         />
                       </span>
@@ -1046,7 +1046,7 @@ exports[`Renderer:Nav with itemActions 1`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -1231,7 +1231,7 @@ exports[`Renderer:Nav with itemActions 2`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -1297,7 +1297,7 @@ exports[`Renderer:Nav with itemActions 2`] = `
                         class="cxd-Nav-Menu-submenu-arrow"
                       >
                         <icon-mock
-                          classname="icon icon-right-arrow-bold"
+                          class="icon icon-right-arrow-bold"
                           icon="right-arrow-bold"
                         />
                       </span>
@@ -1412,7 +1412,7 @@ exports[`Renderer:Nav with itemActions 2`] = `
                     class="cxd-Nav-Menu-submenu-arrow"
                   >
                     <icon-mock
-                      classname="icon icon-right-arrow-bold"
+                      class="icon icon-right-arrow-bold"
                       icon="right-arrow-bold"
                     />
                   </span>
@@ -1528,7 +1528,7 @@ exports[`Renderer:Nav with multi-level 1`] = `
             class="cxd-Nav-Menu-submenu-arrow"
           >
             <icon-mock
-              classname="icon icon-right-arrow-bold"
+              class="icon icon-right-arrow-bold"
               icon="right-arrow-bold"
             />
           </span>
@@ -1573,7 +1573,7 @@ exports[`Renderer:Nav with multi-level 1`] = `
                 class="cxd-Nav-Menu-submenu-arrow"
               >
                 <icon-mock
-                  classname="icon icon-right-arrow-bold"
+                  class="icon icon-right-arrow-bold"
                   icon="right-arrow-bold"
                 />
               </span>

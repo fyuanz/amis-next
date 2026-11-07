@@ -507,7 +507,7 @@ exports[`Renderer:input table add 1`] = `
                               type="button"
                             >
                               <icon-mock
-                                classname="icon icon-check"
+                                class="icon icon-check"
                                 icon="check"
                               />
                             </button>
@@ -516,7 +516,7 @@ exports[`Renderer:input table add 1`] = `
                               type="button"
                             >
                               <icon-mock
-                                classname="icon icon-close"
+                                class="icon icon-close"
                                 icon="close"
                               />
                             </button>
@@ -727,7 +727,7 @@ exports[`Renderer:input-table cell selects delete 1`] = `
                                       class="cxd-Select-valueIcon"
                                     >
                                       <icon-mock
-                                        classname="icon icon-close"
+                                        class="icon icon-close"
                                         icon="close"
                                       />
                                     </span>
@@ -744,7 +744,7 @@ exports[`Renderer:input-table cell selects delete 1`] = `
                                       class="cxd-Select-valueIcon"
                                     >
                                       <icon-mock
-                                        classname="icon icon-close"
+                                        class="icon icon-close"
                                         icon="close"
                                       />
                                     </span>
@@ -754,7 +754,7 @@ exports[`Renderer:input-table cell selects delete 1`] = `
                                   class="cxd-Select-arrow"
                                 >
                                   <icon-mock
-                                    classname="icon icon-right-arrow-bold"
+                                    class="icon icon-right-arrow-bold"
                                     icon="right-arrow-bold"
                                   />
                                 </span>

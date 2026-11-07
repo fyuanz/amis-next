@@ -11,7 +11,7 @@ import {observer} from 'mobx-react';
 import {EditorNodeContext, EditorNodeType} from '../store/node';
 import {EditorManager} from '../manager';
 import flatten from 'lodash/flatten';
-import {render as reactRender, unmountComponentAtNode} from 'react-dom';
+// React 19 移除了 ReactDOM.render / unmountComponentAtNode，此处原本的导入已无实际调用，移除。
 import {autobind, JSONGetById, JSONUpdate, appTranslate} from '../util';
 import {ErrorBoundary, LazyComponent} from 'amis-core';
 import {CommonConfigWrapper} from './CommonConfigWrapper';

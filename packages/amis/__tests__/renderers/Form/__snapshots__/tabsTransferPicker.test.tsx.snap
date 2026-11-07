@@ -92,7 +92,7 @@ exports[`Renderer:TabsTransferPicker 1`] = `
                               data-index="0"
                             >
                               <icon-mock
-                                classname="icon icon-close"
+                                class="icon icon-close"
                                 icon="close"
                               />
                             </a>
@@ -101,7 +101,7 @@ exports[`Renderer:TabsTransferPicker 1`] = `
                             class="cxd-TransferPicker-icon"
                           >
                             <icon-mock
-                              classname="icon icon-pencil"
+                              class="icon icon-pencil"
                               icon="pencil"
                             />
                           </span>
@@ -225,7 +225,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                             class="cxd-TransferPicker-icon"
                           >
                             <icon-mock
-                              classname="icon icon-pencil"
+                              class="icon icon-pencil"
                               icon="pencil"
                             />
                           </span>
@@ -281,7 +281,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
           data-tooltip="关闭"
         >
           <icon-mock
-            classname="icon icon-close"
+            class="icon icon-close"
             icon="close"
           />
         </a>
@@ -380,7 +380,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                             class="cxd-Tree-itemArrow"
                           >
                             <icon-mock
-                              classname="icon icon-down-arrow-bold"
+                              class="icon icon-down-arrow-bold"
                               icon="down-arrow-bold"
                             />
                           </div>
@@ -498,7 +498,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                             class="cxd-Tree-itemArrow"
                           >
                             <icon-mock
-                              classname="icon icon-down-arrow-bold"
+                              class="icon icon-down-arrow-bold"
                               icon="down-arrow-bold"
                             />
                           </div>
@@ -676,7 +676,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                             class="cxd-Tree-itemArrow"
                           >
                             <icon-mock
-                              classname="icon icon-down-arrow-bold"
+                              class="icon icon-down-arrow-bold"
                               icon="down-arrow-bold"
                             />
                           </div>
@@ -1082,7 +1082,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                             class="cxd-Tree-itemArrow"
                           >
                             <icon-mock
-                              classname="icon icon-down-arrow-bold"
+                              class="icon icon-down-arrow-bold"
                               icon="down-arrow-bold"
                             />
                           </div>
@@ -1140,7 +1140,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                             class="cxd-Tree-itemArrow"
                           >
                             <icon-mock
-                              classname="icon icon-down-arrow-bold"
+                              class="icon icon-down-arrow-bold"
                               icon="down-arrow-bold"
                             />
                           </div>
@@ -1448,7 +1448,7 @@ exports[`Renderer:TabsTransferPicker: dialog open 1`] = `
                     data-index="0"
                   >
                     <icon-mock
-                      classname="icon icon-close"
+                      class="icon icon-close"
                       icon="close"
                     />
                   </a>

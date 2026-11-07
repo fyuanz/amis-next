@@ -2,7 +2,7 @@ import React = require('react');
 import {fireEvent, render, screen} from '@testing-library/react';
 import '../../src';
 import {render as amisRender} from '../../src';
-import {makeEnv} from '../helper';
+import {makeEnv, createRenderer, updateRenderer} from '../helper';
 import * as renderer from 'react-test-renderer';
 
 test('Renderer:breadcrumb', () => {
@@ -158,19 +158,19 @@ test('Renderer:breadcrumb tooltip labelMaxLength', () => {
       ]
     }
   };
-  const component = renderer.create(amisRender(schema, {}, makeEnv({})));
+  const component = createRenderer(amisRender(schema, {}, makeEnv({})));
   expect(component.toJSON()).toMatchSnapshot();
 
   schema.body.tooltipPosition = 'top';
-  component.update(amisRender(schema, {}, makeEnv({})));
+  updateRenderer(component, amisRender(schema, {}, makeEnv({})));
   expect(component.toJSON()).toMatchSnapshot();
 
   schema.body.tooltipPosition = 'left';
-  component.update(amisRender(schema, {}, makeEnv({})));
+  updateRenderer(component, amisRender(schema, {}, makeEnv({})));
   expect(component.toJSON()).toMatchSnapshot();
 
   schema.body.tooltipPosition = 'right';
-  component.update(amisRender(schema, {}, makeEnv({})));
+  updateRenderer(component, amisRender(schema, {}, makeEnv({})));
   expect(component.toJSON()).toMatchSnapshot();
 });
 
