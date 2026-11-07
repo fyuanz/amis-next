@@ -101,7 +101,13 @@ export class Drawer extends React.Component<DrawerProps, DrawerState> {
     }
   }
 
-  contentRef = (ref: any) => (this.contentDom = ref);
+  contentRef = (ref: any) => {
+    this.contentDom = ref;
+    (this.contentNodeRef as any).current = ref;
+  };
+  // React 19 下 react-transition-group 必须传 nodeRef，否则会调用已移除的 findDOMNode。
+  // amis 内部沿用 contentDom 访问节点，这里同步维护一个稳定的 RefObject。
+  contentNodeRef = React.createRef<any>();
 
   handleEnter = () => {
     document.body.classList.add(`is-modalOpened`);
@@ -331,6 +337,7 @@ export class Drawer extends React.Component<DrawerProps, DrawerState> {
     return (
       <Portal container={getContainerWithFullscreen(container)}>
         <Transition
+          nodeRef={this.contentNodeRef}
           mountOnEnter
           unmountOnExit
           appear

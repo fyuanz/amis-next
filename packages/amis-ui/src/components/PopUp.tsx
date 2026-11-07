@@ -47,6 +47,8 @@ const fadeStyles: {
 };
 export class PopUp extends React.PureComponent<PopUpPorps> {
   scrollTop: number = 0;
+  // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错
+  popUpNodeRef = React.createRef<HTMLDivElement>();
   static defaultProps = {
     className: '',
     overlay: true,
@@ -103,6 +105,7 @@ export class PopUp extends React.PureComponent<PopUpPorps> {
     return (
       <Portal container={container}>
         <Transition
+          nodeRef={this.popUpNodeRef}
           onEntered={onEntered}
           onExit={onExited}
           mountOnEnter
@@ -114,6 +117,7 @@ export class PopUp extends React.PureComponent<PopUpPorps> {
           {(status: string) => {
             return (
               <div
+                ref={this.popUpNodeRef}
                 className={cx(`${ns}PopUp`, className, fadeStyles[status])}
                 style={outerStyle}
                 {...rest}

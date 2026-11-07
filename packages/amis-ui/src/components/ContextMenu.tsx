@@ -346,12 +346,15 @@ export class ContextMenu extends React.Component<
 
     return (
       <Transition
+        nodeRef={this.menuRef}
         mountOnEnter
         unmountOnExit
-        onEnter={this.handleEnter}
+        onEnter={() => this.handleEnter(this.menuRef.current as HTMLElement)}
         in={this.state.isOpened}
         timeout={500}
-        onEntered={this.handleEntered}
+        onEntered={() =>
+          this.handleEntered(this.menuRef.current as HTMLElement)
+        }
       >
         {(status: string) => (
           <div

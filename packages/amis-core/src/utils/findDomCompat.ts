@@ -48,8 +48,10 @@ function getDOMNode(
     (instance as any)._reactInternals || (instance as any)._reactInternalFiber;
 
   if (!fiber) {
-    if (ReactDom.findDOMNode) {
-      return ReactDom.findDOMNode(instance) as HTMLElement;
+    // @types/react-dom@19 已删除 findDOMNode 的类型声明，这里保留对旧版本 React 的兜底。
+    const legacyFindDOMNode = (ReactDom as any).findDOMNode;
+    if (legacyFindDOMNode) {
+      return legacyFindDOMNode(instance) as HTMLElement;
     }
     throw new Error(
       'Cannot support the current React version. Please report an issue.'

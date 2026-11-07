@@ -127,6 +127,8 @@ export class FormulaEditor extends React.Component<
   };
   unmounted: boolean = false;
   editor = React.createRef<any>();
+  // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错
+  runPanelRef = React.createRef<HTMLDivElement>();
 
   static async buildFunctions(
     functions?: Array<any>,
@@ -537,6 +539,7 @@ export class FormulaEditor extends React.Component<
             />
 
             <Transition
+              nodeRef={this.runPanelRef}
               mountOnEnter
               unmountOnExit
               key="run-panel"
@@ -546,6 +549,7 @@ export class FormulaEditor extends React.Component<
               {(status: string) => {
                 return (
                   <div
+                    ref={this.runPanelRef}
                     className={cx(
                       `FormulaEditor-runPanel`,
                       collapseStyles[status]

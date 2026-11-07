@@ -254,6 +254,18 @@ export class ImagesField extends React.Component<ImagesProps, ImagesState> {
 
   wrapperRef: React.RefObject<HTMLDivElement> = React.createRef();
 
+  // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错。
+  // full 模式下每张图对应一个 Transition，需要各自独立的稳定 ref。
+  itemNodeRefs: Map<number, React.RefObject<HTMLDivElement>> = new Map();
+  getItemNodeRef = (key: number) => {
+    let ref = this.itemNodeRefs.get(key);
+    if (!ref) {
+      ref = createRef<HTMLDivElement>();
+      this.itemNodeRefs.set(key, ref);
+    }
+    return ref;
+  };
+
   // 根据当前索引和方向获取下一帧的索引
   @autobind
   getFrameId(pos?: string) {
@@ -838,6 +850,7 @@ export class ImagesField extends React.Component<ImagesProps, ImagesState> {
                   {list.map((item: any, index: number) => (
                     <Transition
                       key={index}
+                      nodeRef={this.getItemNodeRef(index)}
                       in={index === currentIndex}
                       timeout={300}
                       mountOnEnter
@@ -879,6 +892,7 @@ export class ImagesField extends React.Component<ImagesProps, ImagesState> {
 
                         return (
                           <div
+                            ref={this.getItemNodeRef(index)}
                             className={cx('Images-item')}
                             style={{
                               position: 'absolute',

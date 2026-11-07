@@ -256,8 +256,12 @@ export class Modal extends React.Component<ModalProps, ModalState> {
     }, 200);
   };
 
+  // React 19 下 react-transition-group 必须传 nodeRef，否则会调用已移除的 findDOMNode。
+  // amis 内部沿用 modalDom 访问节点，这里同步维护一个稳定的 RefObject。
+  modalNodeRef = React.createRef<any>();
   modalRef = (ref: any) => {
     this.modalDom = ref;
+    (this.modalNodeRef as any).current = ref;
     const {classPrefix: ns} = this.props;
     if (ref) {
       addModal(this);
@@ -409,7 +413,13 @@ export class Modal extends React.Component<ModalProps, ModalState> {
       height: style?.height ? style?.height : height
     };
     return (
+      // React 19 下必须传 nodeRef，否则 RTG 会调用已移除的 ReactDOM.findDOMNode。
+      // 这里 Transition 包着 Portal，拿不到 Transition 自己的 DOM，但本组件的生命周期
+      // 回调都不接收 node 参数、也没用 addEndListener，RTG 只判断 nodeRef 是否存在、
+      // 不会读 .current，所以指向内部节点即可。
+      // 注意：不要在这个 Transition 上加 addEndListener，否则会拿到错误的 node。
       <Transition
+        nodeRef={this.modalNodeRef}
         mountOnEnter
         unmountOnExit
         appear

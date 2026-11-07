@@ -1,5 +1,6 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import {createRoot} from 'react-dom/client';
+import type {Root} from 'react-dom/client';
 import memoize from 'lodash/memoize';
 import isString from 'lodash/isString';
 import {AMISSchemaBase, Renderer, RendererProps} from 'amis-core';
@@ -66,6 +67,17 @@ const getFunction = memoize(
   (...args) => JSON.stringify(args)
 );
 
+/**
+ * React 19 移除了 unmountComponentAtNode，改用 root.unmount()。
+ * 但 root.unmount() 如果在别的组件提交阶段同步调用，会报
+ * "Attempted to synchronously unmount a root while React was already rendering"，
+ * 所以统一延迟到微任务里执行。
+ */
+const deferUnmount =
+  typeof queueMicrotask === 'function'
+    ? (root: Root) => queueMicrotask(() => root.unmount())
+    : (root: Root) => setTimeout(() => root.unmount(), 0);
+
 export class Custom extends React.Component<CustomProps, object> {
   static defaultProps: Partial<CustomProps> = {
     inline: false
@@ -77,6 +89,9 @@ export class Custom extends React.Component<CustomProps, object> {
   onUnmount: Function = () => {};
 
   childElemArr: HTMLElement[] = []; // 用于记录子元素的Dom节点，以便销毁
+  // React 18+ 的 createRoot 只能对同一容器创建一次，必须缓存复用，
+  // 否则重复 createRoot 会告警且旧 root 泄漏。
+  childRoots: Map<HTMLElement, Root> = new Map();
 
   constructor(props: CustomProps) {
     super(props);
@@ -169,16 +184,32 @@ export class Custom extends React.Component<CustomProps, object> {
 
   // 销毁所有子元素的dom节点
   unmountChildElem() {
-    if (this.childElemArr && this.childElemArr.length > 0) {
-      this.childElemArr.forEach(childElemItem =>
-        ReactDOM.unmountComponentAtNode(childElemItem)
-      );
+    if (!this.childElemArr || this.childElemArr.length === 0) {
+      return;
     }
+
+    const roots: Root[] = [];
+    this.childElemArr.forEach(childElemItem => {
+      const root = this.childRoots.get(childElemItem);
+      if (root) {
+        roots.push(root);
+      }
+    });
+
+    // 先清引用，避免卸载过程中被重入
+    this.childRoots.clear();
+    this.childElemArr = [];
+
+    // React 19 不允许在其他组件的提交阶段同步 unmount 另一个 root，
+    // 会报 "Attempted to synchronously unmount a root while React was already rendering"，
+    // 因此放到微任务里执行。
+    roots.forEach(root => deferUnmount(root));
   }
 
   /**
    * 渲染子元素
-   * 备注：现有custom组件通过props.render生成的子元素是react虚拟dom对象，需要使用ReactDOM.render渲染，不能直接插入到当前dom中。
+   * 备注：现有custom组件通过props.render生成的子元素是react虚拟dom对象，需要挂到独立的
+   * root 上渲染（React 18+ 用 createRoot），不能直接插入到当前dom中。
    **/
   renderChild(
     schemaPosition: string,
@@ -186,7 +217,7 @@ export class Custom extends React.Component<CustomProps, object> {
     insertElemDom: HTMLElement | string
   ) {
     const {render} = this.props;
-    let childEleCont = null;
+    let childEleCont: Root | null = null;
     let curInsertElemDom: any = null;
     if (isString(insertElemDom)) {
       const _curInsertElem = document.getElementById(insertElemDom);
@@ -198,9 +229,15 @@ export class Custom extends React.Component<CustomProps, object> {
     }
     if (childSchema && curInsertElemDom) {
       const childHTMLElem = render(schemaPosition, childSchema);
-      childEleCont = ReactDOM.render(childHTMLElem, curInsertElemDom, () => {
-        this.recordChildElem(curInsertElemDom);
-      });
+      let root = this.childRoots.get(curInsertElemDom);
+      if (!root) {
+        root = createRoot(curInsertElemDom);
+        this.childRoots.set(curInsertElemDom, root);
+      }
+      root.render(childHTMLElem);
+      // React 19 的 root.render 不再接收渲染完成回调，这里直接登记容器即可。
+      this.recordChildElem(curInsertElemDom);
+      childEleCont = root;
     }
     return childEleCont;
   }

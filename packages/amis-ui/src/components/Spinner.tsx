@@ -140,6 +140,11 @@ export class Spinner extends React.Component<
     }
   };
 
+  // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错。
+  // Spinner 的 render prop 返回 Fragment（overlay + 主体两个兄弟节点），
+  // RTG 只需要 nodeRef 存在即可（未使用 addEndListener），这里指向主体节点。
+  spinnerBodyRef = React.createRef<HTMLDivElement>();
+
   componentDidUpdate() {
     const showLoading =
       this.props.loadingConfig?.show === true ||
@@ -223,6 +228,7 @@ export class Spinner extends React.Component<
           <span className={cx('Spinner-mark')} ref={this.spinnerRef as any} />
         )}
         <Transition
+          nodeRef={this.spinnerBodyRef}
           mountOnEnter
           unmountOnExit
           in={this.state.spinning}
@@ -238,6 +244,7 @@ export class Spinner extends React.Component<
 
                 {/* spinner图标和文案 */}
                 <div
+                  ref={this.spinnerBodyRef}
                   data-testid="spinner"
                   className={cx(
                     `Spinner`,

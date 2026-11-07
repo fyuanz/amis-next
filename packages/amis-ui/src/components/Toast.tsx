@@ -294,6 +294,8 @@ export class ToastMessage extends React.Component<
   // content: React.RefObject<HTMLDivElement>;
   timer: ReturnType<typeof setTimeout>;
   mounted: boolean = false;
+  // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错
+  toastNodeRef = React.createRef<HTMLDivElement>();
 
   componentDidMount() {
     this.mounted = true;
@@ -351,6 +353,7 @@ export class ToastMessage extends React.Component<
 
     return (
       <Transition
+        nodeRef={this.toastNodeRef}
         mountOnEnter
         unmountOnExit
         in={this.state.visible}
@@ -361,6 +364,7 @@ export class ToastMessage extends React.Component<
         {(status: string) => {
           return (
             <div
+              ref={this.toastNodeRef}
               className={cx(
                 `Toast Toast--${level}`,
                 className,

@@ -73,7 +73,14 @@ class TabComponent extends React.PureComponent<TabProps> {
   contentDom: any;
   touch: any = {};
   touchStartTime: number;
-  contentRef = (ref: any) => (this.contentDom = ref);
+  // react-transition-group 4.4+ 在 React 19 下必须传 nodeRef，
+  // 否则内部会调用已被移除的 ReactDOM.findDOMNode 直接抛错。
+  // amis 内部沿用 contentDom 访问节点，这里同步维护一个稳定的 RefObject。
+  contentNodeRef = React.createRef<any>();
+  contentRef = (ref: any) => {
+    this.contentDom = ref;
+    (this.contentNodeRef as any).current = ref;
+  };
 
   @autobind
   onTouchStart(event: React.TouchEvent) {
@@ -127,6 +134,7 @@ class TabComponent extends React.PureComponent<TabProps> {
 
     return (
       <Transition
+        nodeRef={this.contentNodeRef}
         in={activeKey === eventKey}
         mountOnEnter={mountOnEnter}
         unmountOnExit={typeof reload === 'boolean' ? reload : unmountOnExit}

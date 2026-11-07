@@ -137,7 +137,14 @@ export class Collapse extends React.Component<CollapseProps, CollapseState> {
   }
 
   contentDom: any;
-  contentRef = (ref: any) => (this.contentDom = ref);
+  // react-transition-group 4.4+ 在 React 19 下必须传 nodeRef（否则内部调用已被移除的
+  // ReactDOM.findDOMNode 直接抛错）；且传了 nodeRef 后 RTG 会把 appearing 布尔值当成第一个
+  // 回调参数传出来，所以下面所有生命周期回调都改用箭头包装，显式传 contentDom。
+  contentNodeRef = React.createRef<any>();
+  contentRef = (ref: any) => {
+    this.contentDom = ref;
+    (this.contentNodeRef as any).current = ref;
+  };
 
   @autobind
   handleEnter(elem: HTMLElement) {
@@ -239,15 +246,16 @@ export class Collapse extends React.Component<CollapseProps, CollapseState> {
       </HeadingComponent>,
       <Transition
         key="body"
+        nodeRef={this.contentNodeRef}
         mountOnEnter={mountOnEnter}
         unmountOnExit={unmountOnExit}
         in={!this.state.collapsed}
         timeout={300}
-        onEnter={this.handleEnter}
-        onEntering={this.handleEntering}
-        onEntered={this.handleEntered}
-        onExit={this.handleExit}
-        onExiting={this.handleExiting}
+        onEnter={() => this.handleEnter(this.contentDom)}
+        onEntering={() => this.handleEntering(this.contentDom)}
+        onEntered={() => this.handleEntered(this.contentDom)}
+        onExit={() => this.handleExit(this.contentDom)}
+        onExiting={() => this.handleExiting(this.contentDom)}
       >
         {(status: string) => {
           if (status === ENTERING) {

@@ -1,4 +1,4 @@
-import React, {useEffect, useMemo, useState, useCallback} from 'react';
+import React, {useEffect, useMemo, useState, useCallback, useRef} from 'react';
 import {CSSTransition} from 'react-transition-group';
 import {Schema} from '../types';
 import {formateId} from '../utils';
@@ -108,7 +108,16 @@ function Animations({
     }
   }
 
-  const handleEntered = useCallback((node: HTMLElement) => {
+  // React 19 下 CSSTransition 必须传 nodeRef（否则内部调用已移除的 findDOMNode）。
+  // 传入的 component 已经带了 SchemaRenderer 的 childRef，不能 cloneElement 覆盖它，
+  // 所以这里包一层容器承载动画 class，并让生命周期回调改读 ref.current。
+  const nodeRef = useRef<HTMLDivElement>(null);
+
+  const handleEntered = useCallback(() => {
+    const node = nodeRef.current;
+    if (!node) {
+      return;
+    }
     const {attention, exit, enter, hover} = schema.animations || {};
     if (attention) {
       node.classList.add(`${attention.type}-${id}-attention`);
@@ -124,7 +133,11 @@ function Animations({
     }
   }, []);
 
-  const handleExit = useCallback((node: HTMLElement) => {
+  const handleExit = useCallback(() => {
+    const node = nodeRef.current;
+    if (!node) {
+      return;
+    }
     const {attention, hover} = schema.animations || {};
     if (attention) {
       node.classList.remove(`${attention.type}-${id}-attention`);
@@ -151,6 +164,7 @@ function Animations({
         </div>
       )}
       <CSSTransition
+        nodeRef={nodeRef}
         in={animationShow && show}
         timeout={animationTimeout}
         classNames={animationClassNames}
@@ -160,7 +174,9 @@ function Animations({
         appear
         unmountOnExit
       >
-        {component}
+        <div ref={nodeRef} className="amis-animation-item">
+          {component}
+        </div>
       </CSSTransition>
     </>
   );

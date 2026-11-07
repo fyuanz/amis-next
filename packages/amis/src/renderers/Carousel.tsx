@@ -233,6 +233,17 @@ export class Carousel extends React.Component<CarouselProps, CarouselState> {
   marqueeRef = React.createRef<HTMLDivElement>();
   contentRef = React.createRef<HTMLDivElement>();
   marqueeRequestId: number;
+  // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错。
+  // 每个轮播项对应一个 Transition 实例，需要各自独立的稳定 ref。
+  itemNodeRefs: Map<number, React.RefObject<HTMLDivElement>> = new Map();
+  getItemNodeRef = (key: number) => {
+    let ref = this.itemNodeRefs.get(key);
+    if (!ref) {
+      ref = React.createRef<HTMLDivElement>();
+      this.itemNodeRefs.set(key, ref);
+    }
+    return ref;
+  };
 
   componentDidMount() {
     this.prepareAutoSlide();
@@ -779,6 +790,7 @@ export class Carousel extends React.Component<CarouselProps, CarouselState> {
           >
             {options.map((option: any, key: number) => (
               <Transition
+                nodeRef={this.getItemNodeRef(key)}
                 mountOnEnter
                 unmountOnExit
                 in={key === current}
@@ -808,6 +820,7 @@ export class Carousel extends React.Component<CarouselProps, CarouselState> {
 
                   return (
                     <div
+                      ref={this.getItemNodeRef(key)}
                       className={cx(
                         'Carousel-item',
                         animationName,
