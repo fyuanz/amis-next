@@ -1,7 +1,10 @@
 import {defineConfig} from 'vite';
-import react from '@vitejs/plugin-react';
+// vite 8 起 @vitejs/plugin-react@6 移除了 babel 选项，无法编译 legacy 装饰器
+//（amis 有 1245 处 @autobind，外加 @Renderer/@observer/@observable）。
+// plugin-react-swc 的 peer 覆盖 vite ^8，SWC 原生支持 TS legacy 装饰器。
+import react from '@vitejs/plugin-react-swc';
 import path from 'path';
-import svgr from 'vite-plugin-svgr';
+import amisSvgr from './scripts/svgrPlugin';
 import replace from '@rollup/plugin-replace';
 import fis3 from './scripts/fis3plugin';
 import markdown from './scripts/markdownPlugin';
@@ -24,22 +27,12 @@ export default defineConfig({
     transformMobileHtml(),
 
     react({
-      babel: {
-        parserOpts: {
-          plugins: ['decorators-legacy', 'classProperties']
-        }
-      }
+      // 开启 TS 装饰器（legacy 语义，对应 tsconfig 的 experimentalDecorators）
+      tsDecorators: true
     }),
-    svgr({
-      exportAsDefault: true,
-      svgrOptions: {
-        svgProps: {
-          className: 'icon'
-        },
-        prettier: false,
-        dimensions: false
-      }
-    }),
+    // SVG -> React 组件的处理见 scripts/svgrPlugin.ts（用 transform 钩子，
+    // 不依赖 vite-plugin-svgr 的 ?react 后缀，也不受 rolldown 钩子变化影响）。
+    amisSvgr(),
     // monaco 的 worker 改由 examples/monaco-worker.ts 用 ?worker 装配，
     // 不再依赖 vite-plugin-monaco-editor（2023-08 停更，且它的 /pkg/ 静态方案
     // 在模块联邦场景下必然 404，导致编辑器没有语法高亮）。
@@ -50,10 +43,8 @@ export default defineConfig({
   ].filter(n => n),
   optimizeDeps: {
     include: ['amis-formula/lib/doc'],
-    exclude: ['amis-core', 'amis-formula', 'amis', 'amis-ui'],
-    esbuildOptions: {
-      target: 'esnext'
-    }
+    exclude: ['amis-core', 'amis-formula', 'amis', 'amis-ui']
+    // vite 8 用 rolldown 做依赖预构建，esbuildOptions 已不存在（传了会告警）
   },
   css: {
     preprocessorOptions: {
