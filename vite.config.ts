@@ -41,7 +41,8 @@ export default defineConfig({
       }
     }),
     // monaco 的 worker 改由 examples/monaco-worker.ts 用 ?worker 装配，
-    // 不再依赖 vite-plugin-monaco-editor（它已停更且与模块联邦不兼容）。
+    // 不再依赖 vite-plugin-monaco-editor（2023-08 停更，且它的 /pkg/ 静态方案
+    // 在模块联邦场景下必然 404，导致编辑器没有语法高亮）。
     replace({
       __editor_i18n: !!I18N,
       preventAssignment: true
