@@ -17,32 +17,42 @@ function filterUrl(url: string) {
   return url;
 }
 if (!(window as any).MonacoEnvironment) {
-  (window as any).MonacoEnvironment = {
-    getWorkerUrl: function (moduleId: string, label: string) {
-      let url = '/pkg/editor.worker.js';
+  // worker 装配优先级：
+  //   1. 宿主通过 window.__amis_monaco_worker 注入（模块联邦 / 自定义部署路径，推荐）
+  //   2. 兜底 /pkg/ 静态路径（仅兼容旧 sdk 的 fis3 部署方式）
+  // MonacoEnvironment 是「先到先得」的全局单例，amis 作为库不应抢占，
+  // 所以只在它完全不存在时才写入，避免覆盖宿主自己的配置。
+  const injectedWorker = (window as any).__amis_monaco_worker;
+  if (injectedWorker && typeof injectedWorker.getWorker === 'function') {
+    (window as any).MonacoEnvironment = injectedWorker;
+  } else {
+    (window as any).MonacoEnvironment = {
+      getWorkerUrl: function (moduleId: string, label: string) {
+        let url = '/pkg/editor.worker.js';
 
-      if (label === 'json') {
-        url = '/pkg/json.worker.js';
-      } else if (label === 'css') {
-        url = '/pkg/css.worker.js';
-      } else if (label === 'html') {
-        url = '/pkg/html.worker.js';
-      } else if (label === 'typescript' || label === 'javascript') {
-        url = '/pkg/ts.worker.js';
-      }
+        if (label === 'json') {
+          url = '/pkg/json.worker.js';
+        } else if (label === 'css') {
+          url = '/pkg/css.worker.js';
+        } else if (label === 'html') {
+          url = '/pkg/html.worker.js';
+        } else if (label === 'typescript' || label === 'javascript') {
+          url = '/pkg/ts.worker.js';
+        }
 
-      url = filterUrl(url);
+        url = filterUrl(url);
 
-      // url 有可能会插件替换成 cdn 地址，比如：fis3-prepackager-stand-alone-pack
-      if (/^https?/.test(url)) {
-        return `data:text/javascript;charset=utf-8,${encodeURIComponent(`
+        // url 有可能会插件替换成 cdn 地址，比如：fis3-prepackager-stand-alone-pack
+        if (/^https?/.test(url)) {
+          return `data:text/javascript;charset=utf-8,${encodeURIComponent(`
         importScripts('${url}');`)}
       `;
-      }
+        }
 
-      return url;
-    }
-  };
+        return url;
+      }
+    };
+  }
 }
 export function monacoFactory(
   containerElement: HTMLElement,

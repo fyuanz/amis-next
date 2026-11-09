@@ -3,6 +3,8 @@
  * @author liaoxuezhi@cloud.com
  */
 import './polyfills/index';
+// monaco 的 worker 交给打包器处理，取代 vite-plugin-monaco-editor 的 /pkg/ 静态方案
+import './monaco-worker';
 import React, {useEffect} from 'react';
 
 import {createRoot} from 'react-dom/client';

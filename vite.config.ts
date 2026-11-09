@@ -2,7 +2,6 @@ import {defineConfig} from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 import svgr from 'vite-plugin-svgr';
-import monacoEditorPlugin from 'vite-plugin-monaco-editor';
 import replace from '@rollup/plugin-replace';
 import fis3 from './scripts/fis3plugin';
 import markdown from './scripts/markdownPlugin';
@@ -41,7 +40,8 @@ export default defineConfig({
         dimensions: false
       }
     }),
-    monacoEditorPlugin({}),
+    // monaco 的 worker 改由 examples/monaco-worker.ts 用 ?worker 装配，
+    // 不再依赖 vite-plugin-monaco-editor（它已停更且与模块联邦不兼容）。
     replace({
       __editor_i18n: !!I18N,
       preventAssignment: true
