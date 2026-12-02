@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {transformSync} from '@babel/core';
 import {transform as svgrTransform} from '@svgr/core';
 
 /**
@@ -13,8 +14,13 @@ import {transform as svgrTransform} from '@svgr/core';
  * - `load` 会被内置 asset 处理抢占（vite 8 会先 inline 成 data URI）。
  *   `transform` 排在 asset 之后，是唯一能稳定拿到控制权的钩子。
  *
- * 坑：@svgr/core@8 起不再自动加载默认插件，必须显式 `plugins: ['@svgr/plugin-jsx']`，
- * 否则 transform 会原样返回 SVG 源码（不报错，静默失效）。
+ * 两个必须记住的坑：
+ * 1. @svgr/core@8 起不再自动加载默认插件，必须显式 `plugins: ['@svgr/plugin-jsx']`，
+ *    否则 transform 会原样返回 SVG 源码（不报错，静默失效）。
+ * 2. 本插件排在 plugin-react-swc **之后**，产出的 JSX 不会再有人转译。
+ *    直接返回 JSX 会让 vite 的 importAnalysis 报
+ *    "content contains invalid JS syntax"（HTTP 500）。所以这里用 babel 把
+ *    JSX 转成 React.createElement，返回纯 JS。
  */
 
 const SVG_RE = /\.svg(\?.*)?$/;
@@ -49,7 +55,7 @@ export default function amisSvgr() {
         return null;
       }
 
-      const code = await svgrTransform(
+      const jsx = await svgrTransform(
         source,
         {
           plugins: ['@svgr/plugin-jsx'],
@@ -62,7 +68,19 @@ export default function amisSvgr() {
         {componentName: toComponentName(file), filePath: file}
       );
 
-      return {code, map: null};
+      // classic runtime 需要 React 在作用域内；svgr 通常已自带 import，兜底补一份
+      const withReact = /from\s+["']react["']/.test(jsx)
+        ? jsx
+        : `import * as React from "react";\n${jsx}`;
+
+      const out = transformSync(withReact, {
+        filename: file + '.jsx',
+        babelrc: false,
+        configFile: false,
+        presets: [['@babel/preset-react', {runtime: 'classic'}]]
+      });
+
+      return {code: out?.code ?? '', map: null};
     }
   };
 }

@@ -42,14 +42,27 @@ export default defineConfig({
     })
   ].filter(n => n),
   optimizeDeps: {
-    include: ['amis-formula/lib/doc'],
+    // amis 的 examples 走动态路由，vite 的静态扫描扫不到深层的动态 import，
+    // 会在运行期「二次发现依赖」并重建缓存。重建要删 deps_temp_*，在本机
+    // （注入了 safe-delete shim）会中断，所以把已知的延迟依赖显式列出来。
+    include: [
+      'amis-formula/lib/doc',
+      'hotkeys-js',
+      'lodash/omitBy',
+      'lodash/partition',
+      'lodash/pickBy'
+    ],
     exclude: ['amis-core', 'amis-formula', 'amis', 'amis-ui']
     // vite 8 用 rolldown 做依赖预构建，esbuildOptions 已不存在（传了会告警）
   },
   css: {
     preprocessorOptions: {
       scss: {
-        silenceDeprecations: ['legacy-js-api']
+        silenceDeprecations: ['legacy-js-api'],
+        // amis 的 scss 用 `@import 'node_modules/amis-ui/scss/mixins'` 这种
+        // 相对项目根的写法（配合 sass 的 _partial 约定解析到 _mixins.scss）。
+        // vite 4 默认把 root 放进 includePaths，vite 8 不再默认，必须显式给 loadPaths。
+        loadPaths: [__dirname]
       }
     }
   },

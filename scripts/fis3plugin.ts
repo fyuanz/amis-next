@@ -42,7 +42,14 @@ export default function fis3replace(
               .replace(/[^a-zA-Z0-9]/g, '')
               .replace(/^\d+/, '');
 
-            magicString.prepend(`import ${varname} from '${target}?inline';\n`);
+            // json 不走 `?inline`：vite 8 会把它当原始文本返回，浏览器拿到
+            // 裸 JSON 执行报 `Unexpected token ':'`。普通 import 就能拿到对象
+            // （vite 对 .json 有原生支持）。非 json 保留原行为。
+            const specifier = /\.json$/i.test(target)
+              ? target
+              : `${target}?inline`;
+
+            magicString.prepend(`import ${varname} from '${specifier}';\n`);
             magicString.overwrite(start, end, `${varname}`);
           }
 
