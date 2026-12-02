@@ -23,7 +23,12 @@ cp ../../node_modules/amis-ui/lib/helper.css lib/helper.css
 echo "===fis sdk==="
 rm -rf sdk && ../../node_modules/.bin/fis3 release publish-sdk -c -f ../../fis-conf.js
 
-cp -r ../../node_modules/monaco-editor/min/vs/base/browser sdk/thirds/monaco-editor/min/vs/base
+# monaco 0.57 起图标字体已内联进 editor.main.css，min/vs/base/browser 目录不再存在。
+# 0.30 时代需要单独拷 codicon.ttf，这里保留兼容：有就拷，没有就跳过。
+# （不判断的话 `set -e` 会让整个 SDK 构建在这里中断）
+if [ -d ../../node_modules/monaco-editor/min/vs/base/browser ]; then
+  cp -r ../../node_modules/monaco-editor/min/vs/base/browser sdk/thirds/monaco-editor/min/vs/base
+fi
 
 #pdfjs worker js
 cp -r ../../node_modules/pdfjs-dist/build/pdf.worker.min.mjs sdk/thirds/pdfjs-dist/build/pdf.worker.min.mjs
