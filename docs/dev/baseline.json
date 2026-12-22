@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-22",
+  "notes": "2026-12-22 实测（feat/react19，build 产物在场，CHG-20261222-02）。typecheck 147 errors（React 19 类型残留；干净 checkout 未 build 时会更多，verify 以 CI 的 build→verify 顺序为前提）。test:amis 已全绿：166 suites / 925 tests / 580 snapshots（原 known-red CRUD 用例已愈）。test:formula / test:core / test:ui 全绿。office-viewer 依赖独立安装，保留 CI 独立 step 不入基线。棘轮：errors 只能降不能升；suites/tests/snapshots 只能升不能降；降级须在 change 的 Declared Delta 声明。",
+  "checks": {
+    "typecheck": {
+      "command": "npm run typecheck",
+      "expect": {
+        "exit": 1,
+        "errors": 147
+      }
+    },
+    "test:amis": {
+      "command": "npm test --workspace amis -- --runInBand",
+      "expect": {
+        "exit": 0,
+        "suites": 166,
+        "tests": 925,
+        "snapshots": 580
+      }
+    },
+    "test:formula": {
+      "command": "npm test --workspace amis-formula",
+      "expect": {
+        "exit": 0,
+        "suites": 9,
+        "tests": 185,
+        "snapshots": 30
+      }
+    },
+    "test:core": {
+      "command": "npm test --workspace amis-core",
+      "expect": {
+        "exit": 0,
+        "suites": 14,
+        "tests": 150,
+        "snapshots": 6
+      }
+    },
+    "test:ui": {
+      "command": "npm test --workspace amis-ui",
+      "expect": {
+        "exit": 0,
+        "suites": 1,
+        "tests": 2,
+        "snapshots": 2
+      }
+    }
+  }
+}

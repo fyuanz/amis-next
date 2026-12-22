@@ -1,0 +1,27 @@
+name: SDD gate
+
+on:
+  pull_request:
+  push:
+    branches: ['master', 'feat/**']
+
+jobs:
+  sdd:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20.x
+      - name: Install deps (TypeScript AST for contract snapshots)
+        env:
+          NODE_OPTIONS: '--max-old-space-size=8192'
+        run: npm i --legacy-peer-deps
+      - name: SDD gate (contract snapshots + doc templates)
+        run: node tools/sdd/check.mjs
+      - name: SDD diff gate (ownership -> change spec)
+        if: github.event_name == 'pull_request'
+        run: node tools/sdd/diffgate.mjs --base ${{ github.event.pull_request.base.sha }}

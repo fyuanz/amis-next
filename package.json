@@ -28,7 +28,12 @@
     "getChangeLog": "ts-node ./scripts/getChangeLog",
     "stylelint": "npx stylelint 'packages/**/*.scss'",
     "typecheck": "tsc --noEmit --project tsconfig.typecheck.json",
-    "publish": "npx publish"
+    "publish": "npx publish",
+    "sdd:check": "node tools/sdd/check.mjs",
+    "sdd:contracts": "node tools/sdd/contracts.mjs --snapshot",
+    "sdd:verify": "node tools/sdd/verify.mjs",
+    "sdd:new": "node tools/sdd/new.mjs",
+    "sdd:archive": "node tools/sdd/archive.mjs"
   },
   "husky": {
     "hooks": {

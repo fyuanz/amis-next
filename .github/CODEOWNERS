@@ -1,0 +1,13 @@
+# 人工保留区（constitution §8）：以下路径必须人工审批。
+# 生效条件：GitHub 分支保护开启 "Require review from Code Owners"。
+# 注意：handle 暂按 git user.name 填 @fyuan，请确认真实 GitHub 用户名后修正。
+
+/AGENTS.md @fyuan
+/docs/dev/constitution.md @fyuan
+/docs/dev/ownership.md @fyuan
+/docs/dev/rfcs/ @fyuan
+/docs/dev/baseline.json @fyuan
+/docs/dev/contracts/ @fyuan
+/tools/sdd/ @fyuan
+/.github/ @fyuan
+/.husky/ @fyuan

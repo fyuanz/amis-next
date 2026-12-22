@@ -1,0 +1,38 @@
+{
+  "packages/amis-editor-core/src/locale/en-US.ts": {
+    "keys": 277,
+    "sha256": "e3bb0264ce5605adfa9246d3791ae62380c034f882d83e8193be598c4abfe213"
+  },
+  "packages/amis-editor-core/src/locale/zh-CN.ts": {
+    "keys": 277,
+    "sha256": "e3bb0264ce5605adfa9246d3791ae62380c034f882d83e8193be598c4abfe213"
+  },
+  "packages/amis-editor/src/locale/en-US.ts": {
+    "keys": 4441,
+    "sha256": "297904a028fdc8dcb77f7ba1ca948c1f3c531eaa98d553bcd0ff12fd23678bc2"
+  },
+  "packages/amis-editor/src/locale/zh-CN.ts": {
+    "keys": 4401,
+    "sha256": "f23f8e786373a11407090a21b6e5200fc81f1af58fd4c011884ed02f9c4bb9fc"
+  },
+  "packages/amis-theme-editor-helper/src/locale/en-US.ts": {
+    "keys": 241,
+    "sha256": "8af77ddde4b178adadf5e03ba7167abc1f35fc2c1dc0a456d2847a7c2bd60df7"
+  },
+  "packages/amis-theme-editor-helper/src/locale/zh-CN.ts": {
+    "keys": 241,
+    "sha256": "8af77ddde4b178adadf5e03ba7167abc1f35fc2c1dc0a456d2847a7c2bd60df7"
+  },
+  "packages/amis-ui/src/locale/de-DE.ts": {
+    "keys": 414,
+    "sha256": "09a24bd7513dbf663bb6451bd949210261d408adeb43b318eec6eb768e3637d0"
+  },
+  "packages/amis-ui/src/locale/en-US.ts": {
+    "keys": 420,
+    "sha256": "dc4967449ed07b1821d1c8e8f48f333512b03f4ae826fd7c9cea47098047c77e"
+  },
+  "packages/amis-ui/src/locale/zh-CN.ts": {
+    "keys": 429,
+    "sha256": "cd3bf2816573f03882f3ca9d42fb0a23fde5306da2ea97edfdeba22e586cfe3e"
+  }
+}

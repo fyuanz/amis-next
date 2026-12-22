@@ -1,0 +1,184 @@
+{
+  "amis": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./lib/helper.css": {
+        "style": "./lib/helper.css",
+        "require": "./lib/helper.css",
+        "import": "./lib/helper.css"
+      },
+      "./lib/themes/*": {
+        "style": "./lib/themes/*",
+        "require": "./lib/themes/*",
+        "import": "./lib/themes/*"
+      },
+      "./lib/*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      },
+      "./sdk/*": {
+        "style": [
+          "./sdk/*"
+        ],
+        "require": [
+          "./sdk/*"
+        ],
+        "import": [
+          "./sdk/*"
+        ]
+      },
+      "./schema.json": {
+        "require": [
+          "./schema.json"
+        ],
+        "import": [
+          "./schema.json"
+        ]
+      },
+      "./schema-minimal.json": {
+        "require": [
+          "./schema-minimal.json"
+        ],
+        "import": [
+          "./schema-minimal.json"
+        ]
+      }
+    }
+  },
+  "amis-core": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./lib/*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      }
+    }
+  },
+  "amis-editor": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./lib/*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      },
+      "./*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      }
+    }
+  },
+  "amis-editor-core": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./lib/*": {
+        "require": "./lib/*",
+        "import": "./esm/*"
+      },
+      "./scss/*": {
+        "style": "./scss/*",
+        "require": "./scss/*",
+        "import": "./scss/*"
+      },
+      "./lib/style.css": "./lib/style.css",
+      "./*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      }
+    }
+  },
+  "amis-formula": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./lib/*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      }
+    }
+  },
+  "amis-theme-editor-helper": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts"
+  },
+  "amis-ui": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./scss/": "./scss/",
+      "./lib/themes/": {
+        "style": "./lib/themes/",
+        "require": "./lib/themes/",
+        "import": "./esm/themes/"
+      },
+      "./lib/*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      }
+    }
+  },
+  "office-viewer": {
+    "main": "lib/index.js",
+    "module": "esm/index.js",
+    "types": "lib/index.d.ts",
+    "exports": {
+      ".": {
+        "require": "./lib/index.js",
+        "import": "./esm/index.js"
+      },
+      "./lib/*": {
+        "require": "./lib/*.js",
+        "import": "./esm/*.js"
+      }
+    }
+  },
+  "vite-plugin-amisr": {
+    "main": "dist/index.cjs.js",
+    "module": "dist/index.esm.js",
+    "types": "dist/index.d.ts",
+    "exports": {
+      ".": {
+        "types": "./dist/index.d.ts",
+        "import": "./dist/index.esm.js",
+        "require": "./dist/index.cjs.js"
+      },
+      "./client": {
+        "types": "./client.d.ts"
+      }
+    }
+  }
+}
