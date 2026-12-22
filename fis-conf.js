@@ -20,6 +20,22 @@ fis.set('project.ignore', [
 
 const Resource = fis.require('postpackager-loader/lib/resource.js');
 const versionHash = fis.util.md5(package.version);
+const monacoRuntimeFiles = [
+  '/node_modules/monaco-editor/min/vs/**',
+  '!/node_modules/monaco-editor/min/vs/**/*.d.ts'
+];
+
+// fis3 不会追踪 Monaco AMD 模块内部的动态相对依赖。使用 Monaco 的 media
+// 显式纳入完整运行时，同时放开 node_modules 准入过滤。
+function enableMonacoRuntime(media) {
+  media.set(
+    'project.ignore',
+    media
+      .get('project.ignore')
+      .filter(pattern => pattern !== 'node_modules/**')
+  );
+  return monacoRuntimeFiles;
+}
 
 Resource.extend({
   buildResourceMap: function () {
@@ -430,8 +446,16 @@ if (fis.project.currentMedia() === 'publish-sdk') {
     }
   });
 
-  sdkEnv.get('project.ignore').push('sdk/**');
-  sdkEnv.set('project.files', ['examples/sdk-placeholder.html']);
+  // sdkEnv 只显式扫描 examples/sdk-placeholder.html 和 Monaco 运行时。
+  // 其他 node_modules 仍由依赖追踪带入，无需放开整个 node_modules 的源码扫描。
+  const monacoRuntime = enableMonacoRuntime(sdkEnv);
+  sdkEnv.set('project.ignore', sdkEnv.get('project.ignore').concat('sdk/**'));
+  sdkEnv.set('project.files', [
+    'examples/sdk-placeholder.html',
+    // Monaco 0.57 的 AMD 产物通过模块内相对路径加载哈希语言包和 worker，
+    // fis3 无法从旧加载器里的显式路径推导这些文件，需完整带入 SDK。
+    ...monacoRuntime
+  ]);
 
   sdkEnv.match('/{examples,scss,src}/(**)', {
     release: '/$1'
@@ -647,7 +671,7 @@ if (fis.project.currentMedia() === 'publish-sdk') {
       var contents = file.getContent();
 
       // 替换 worker 地址的路径，让 sdk 加载同目录下的文件。
-      // 如果 sdk 和 worker 不是部署在一个地方，请通过指定 MonacoEnvironment.getWorkerUrl
+      // 如果 sdk 和 worker 不是部署在一个地方，请配置 MonacoEnvironment.getWorker
       if (
         file.subpath === '/node_modules/amis-ui/lib/components/Editor.js' ||
         file.subpath === '/examples/loadMonacoEditor.ts' ||
@@ -703,12 +727,14 @@ if (fis.project.currentMedia() === 'publish-sdk') {
     postprocessor: convertSCSSIE11
   });
   const ghPages = fis.media('gh-pages');
+  const monacoRuntime = enableMonacoRuntime(ghPages);
   ghPages.set('project.files', [
     'examples/index.html',
     'examples/app/index.html',
     '/examples/static/*.docx',
-    '/examples/static/*.xlsx'
+    '/examples/static/*.xlsx',
     // '/examples/map.json'
+    ...monacoRuntime
   ]);
 
   ghPages.match('*.scss', {
@@ -1098,6 +1124,21 @@ if (fis.project.currentMedia() === 'publish-sdk') {
   });
   ghPages.match('{*.min.js,monaco-editor/min/**.js}', {
     optimizer: null
+  });
+  ghPages.match('monaco-editor/min/**.css', {
+    optimizer: null
+  });
+  // 0.57 的 AMD 模块与 worker 通过相对文件名互相发现，不能给这些文件加哈希。
+  ghPages.match('monaco-editor/**', {
+    useHash: false
+  });
+  // monaco-worker.ts 使用 Vite 的 `?worker` 导入。fis 页面由 loadMonacoEditor
+  // 装配 0.57 自带 worker，避免在 gh-pages 产物中解析这些 Vite-only 依赖。
+  ghPages.match('/examples/monaco-worker.ts', {
+    parser: function () {
+      return '';
+    },
+    ignoreDependencies: true
   });
   ghPages.match('docs.json', {
     domain: null

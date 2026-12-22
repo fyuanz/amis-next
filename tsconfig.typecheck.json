@@ -10,7 +10,8 @@
       "amis-editor": ["./packages/amis-editor/src/index.tsx"],
       "amis-theme-editor-helper": [
         "./packages/amis-theme-editor-helper/src/index.ts"
-      ]
+      ],
+      "monaco-editor": ["./node_modules/monaco-editor/esm/vs/index.d.ts"]
     }
   },
   "exclude": [

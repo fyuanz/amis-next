@@ -151,11 +151,19 @@ function getPlugins(format = 'esm') {
     'amis-formula',
     'amis-core',
     'amis-ui',
-    'office-viewer'
+    'office-viewer',
+    'monaco-editor'
   ].reduce(
     (prev, current) => ({
       ...prev,
-      [current]: [getCompiledEntryPath(current, format)]
+      [current]: [
+        current === 'monaco-editor'
+          ? path.resolve(
+              __dirname,
+              '../../node_modules/monaco-editor/esm/vs/index.d.ts'
+            )
+          : getCompiledEntryPath(current, format)
+      ]
     }),
     {}
   );

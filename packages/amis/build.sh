@@ -29,6 +29,8 @@ rm -rf sdk && ../../node_modules/.bin/fis3 release publish-sdk -c -f ../../fis-c
 if [ -d ../../node_modules/monaco-editor/min/vs/base/browser ]; then
   cp -r ../../node_modules/monaco-editor/min/vs/base/browser sdk/thirds/monaco-editor/min/vs/base
 fi
+node ../../scripts/validate-monaco-sdk.js sdk/thirds/monaco-editor/min/vs
+
 
 #pdfjs worker js
 cp -r ../../node_modules/pdfjs-dist/build/pdf.worker.min.mjs sdk/thirds/pdfjs-dist/build/pdf.worker.min.mjs

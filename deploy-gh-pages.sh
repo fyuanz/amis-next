@@ -7,6 +7,9 @@ node ./scripts/generate-search-data.js
 
 ./node_modules/.bin/fis3 release gh-pages -c
 
+# Monaco 0.57 的 AMD 模块通过相对路径加载，必须随发布产物完整输出。
+node ./scripts/validate-monaco-sdk.js gh-pages/n/monaco-editor/min/vs
+
 # 拷贝一份兼容之前的访问路径
 cp -r gh-pages/zh-CN/docs/* gh-pages/docs/
 

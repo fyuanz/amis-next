@@ -50,6 +50,9 @@
     "smooth-signature": "^1.0.15",
     "tslib": "^2.8.1"
   },
+  "overrides": {
+    "deasync": "0.1.33"
+  },
   "devDependencies": {
     "@babel/generator": "^7.22.9",
     "@babel/parser": "^7.22.7",
