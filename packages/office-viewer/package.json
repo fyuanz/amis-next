@@ -119,5 +119,8 @@
       "escapeString": false,
       "printBasicPrototype": false
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
