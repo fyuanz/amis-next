@@ -23,12 +23,13 @@ owner 2026-12-28 定名 amis-next 并决定 npm 统一发在 `@amis-next` scope�
 - 构建/CI/文档命令里的 `--workspace <name>` 改 `--workspace @amis-next/<name>`（baseline.json、pr-test.yml、.gitpod.yml、AGENTS.md）。
 - README.md / README-en.md 顶部改为非官方 fork 声明 + 安装表；docs/zh-CN 示例 import 同步。
 - 契约快照按新包名重新生成（public-exports / package-entries 键变化）。
+- 追加（owner 2026-12-28 第 2 轮确认）：office-viewer → @amis-next/office-viewer、vite-plugin-amisr → @amis-next/vite-plugin-amisr 同样改 scoped 名，并把两个包加入 root workspaces（使 @amis-next/office-viewer 走 workspace 链接）。
 
 ## Invariants
 
 - 不改 T0 schema（type 名、字段）、T1 导出符号名与签名、T2 扩展点；行为不变。
 - 包版本保持 6.13.0（新 scope 首发），发布顺序不变：formula → core → ui → amis → editor-core → editor。
-- office-viewer / vite-plugin-amisr 保持原名（非 amis 前缀、不在根 workspaces）。
+- office-viewer / vite-plugin-amisr 也迁 @amis-next scope 并纳入 workspaces；其 T0 renderer type 名 `office-viewer`（schema `type: office-viewer`）不变。
 - 旧 scope 不再发布；迁移见 MIG-6.13.0-amis-next-scope。
 
 ## Tasks
@@ -1323,7 +1324,12 @@ owner 2026-12-28 定名 amis-next 并决定 npm 统一发在 `@amis-next` scope�
         "@amis-next/amis:setIconVendor",
         "@amis-next/amis:setRefreshSvgListAction",
         "@amis-next/amis:setSvgIconList",
-        "@amis-next/amis:svgIcons"
+        "@amis-next/amis:svgIcons",
+        "@amis-next/office-viewer:Excel",
+        "@amis-next/office-viewer:Word",
+        "@amis-next/office-viewer:createOfficeViewer",
+        "@amis-next/vite-plugin-amisr:AMISROptions",
+        "@amis-next/vite-plugin-amisr:default"
       ],
       "removed": [
         "amis-core:*",
@@ -1332,7 +1338,9 @@ owner 2026-12-28 定名 amis-next 并决定 npm 统一发在 `@amis-next` scope�
         "amis-formula:*",
         "amis-theme-editor-helper:*",
         "amis-ui:*",
-        "amis:*"
+        "amis:*",
+        "office-viewer:*",
+        "vite-plugin-amisr:*"
       ]
     },
     "package-entries": {
@@ -1363,7 +1371,15 @@ owner 2026-12-28 定名 amis-next 并决定 npm 统一发在 `@amis-next` scope�
         "@amis-next/amis:exports",
         "@amis-next/amis:main",
         "@amis-next/amis:module",
-        "@amis-next/amis:types"
+        "@amis-next/amis:types",
+        "@amis-next/office-viewer:exports",
+        "@amis-next/office-viewer:main",
+        "@amis-next/office-viewer:module",
+        "@amis-next/office-viewer:types",
+        "@amis-next/vite-plugin-amisr:exports",
+        "@amis-next/vite-plugin-amisr:main",
+        "@amis-next/vite-plugin-amisr:module",
+        "@amis-next/vite-plugin-amisr:types"
       ],
       "removed": [
         "amis-core:exports",
@@ -1392,7 +1408,15 @@ owner 2026-12-28 定名 amis-next 并决定 npm 统一发在 `@amis-next` scope�
         "amis:exports",
         "amis:main",
         "amis:module",
-        "amis:types"
+        "amis:types",
+        "office-viewer:exports",
+        "office-viewer:main",
+        "office-viewer:module",
+        "office-viewer:types",
+        "vite-plugin-amisr:exports",
+        "vite-plugin-amisr:main",
+        "vite-plugin-amisr:module",
+        "vite-plugin-amisr:types"
       ],
       "changed": []
     }
@@ -1411,6 +1435,7 @@ owner 2026-12-28 定名 amis-next 并决定 npm 统一发在 `@amis-next` scope�
 - `npm run build --workspace @amis-next/amis` exit=0 (2026-12-28)
 - `npm run build --workspace @amis-next/amis-editor-core` exit=0 (2026-12-28)
 - `npm run build --workspace @amis-next/amis-editor` exit=0 (2026-12-28)
+- `npm run build --workspace @amis-next/office-viewer` exit=0 (2026-12-28)
 - `npm test --workspace @amis-next/amis -- --runInBand` exit=0 (2026-12-28) — 166 suites / 925 tests / 580 snapshots
 - `npm test --workspace @amis-next/amis-core` exit=0 (2026-12-28) — 14/150/6
 - `npm test --workspace @amis-next/amis-ui` exit=0 (2026-12-28) — 1/2/2

@@ -16,7 +16,7 @@ import {
   resolveVariableAndFilter,
   ScopedContext
 } from '@amis-next/amis-core';
-import type {Word, Excel} from 'office-viewer';
+import type {Word, Excel} from '@amis-next/office-viewer';
 import {Spinner} from '@amis-next/amis-ui';
 import {Payload} from '../types';
 import {AMISSchemaBase} from '@amis-next/amis-core';
@@ -269,7 +269,7 @@ export default class OfficeViewer extends React.Component<
       return;
     }
 
-    import('office-viewer').then(async (officeViewer: any) => {
+    import('@amis-next/office-viewer').then(async (officeViewer: any) => {
       const office = await this.initOffice(officeViewer);
 
       if (display !== false) {
@@ -301,7 +301,7 @@ export default class OfficeViewer extends React.Component<
       reader.onload = _e => {
         const data = reader.result as ArrayBuffer;
 
-        import('office-viewer').then(async (officeViewer: any) => {
+        import('@amis-next/office-viewer').then(async (officeViewer: any) => {
           const office = await this.initOffice(officeViewer, data);
           if (display !== false) {
             office.render(this.rootElement?.current!);

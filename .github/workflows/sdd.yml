@@ -3,7 +3,7 @@ name: SDD gate
 on:
   pull_request:
   push:
-    branches: ['master', 'feat/**']
+    branches: ['main', 'master', 'feat/**']
 
 jobs:
   sdd:

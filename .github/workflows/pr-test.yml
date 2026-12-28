@@ -28,6 +28,8 @@ jobs:
           cd packages/office-viewer
           npm i --legacy-peer-deps
           cd ../../
+      - name: build office-viewer
+        run: npm run build --workspace @amis-next/office-viewer
       - name: build amis-formula
         run: npm run build --workspace @amis-next/amis-formula
       - name: build amis-core

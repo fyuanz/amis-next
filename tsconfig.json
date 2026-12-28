@@ -27,7 +27,9 @@
       "@amis-next/amis-formula": ["./packages/amis-formula/src/index.ts"],
       "@amis-next/amis-ui": ["./packages/amis-ui/src/index.tsx"],
       "@amis-next/amis": ["./packages/amis/src/index.tsx"],
-      "office-viewer": ["./packages/office-viewer/src/index.ts"],
+      "@amis-next/office-viewer": [
+        "./packages/office-viewer/src/index.ts"
+      ],
       "@amis-next/amis-editor-core": [
         "./packages/amis-editor-core/src/index.ts"
       ],

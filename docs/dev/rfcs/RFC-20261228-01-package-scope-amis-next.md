@@ -20,12 +20,13 @@ surface: T1
 - 模块说明符全部切换：import / require / jest.mock / declare module、jest moduleNameMapper、tsconfig paths、vite alias 与 optimizeDeps、rollup overridePaths 与 babel-plugin-import、scss 的 node_modules 路径。
 - `--workspace <name>` 形式的命令改 `--workspace @amis-next/<name>`；根 package.json name 改 `amis-next`。
 - 版本号保持 6.13.0（新 scope 首发）；不改 T0 schema、T1 导出符号、T2 扩展点。
+- 第 2 轮（owner 2026-12-28 追加）：office-viewer → @amis-next/office-viewer、vite-plugin-amisr → @amis-next/vite-plugin-amisr 也改 scope，并加入 root workspaces（不加入则 `npm i` 解析不到 @amis-next/office-viewer）。
 
 ## Impact
 
 - 消费方：import / require 的包路径变化（breaking）；导出符号、props、schema 与运行时行为均不变。
 - 仓库内部：package.json 的 name 与依赖键、构建链（vite/rollup/scss）、jest 映射、CI 命令与 baseline 命令。
-- 未纳入本 RFC：office-viewer、vite-plugin-amisr 两个非 amis 前缀包保持原名（不在根 workspaces 内、另有发布者）。
+- office-viewer / vite-plugin-amisr：第 2 轮一并纳入（api 未变，仅包名 scoped；schema `type: office-viewer` 是 T0，不改）。
 
 ## Migration
 

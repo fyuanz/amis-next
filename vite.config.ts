@@ -122,7 +122,7 @@ export default defineConfig({
         replacement: path.resolve(__dirname, './packages/amis-editor-core/src')
       },
       {
-        find: 'office-viewer',
+        find: '@amis-next/office-viewer',
         replacement: path.resolve(__dirname, './packages/office-viewer/src')
       },
       {

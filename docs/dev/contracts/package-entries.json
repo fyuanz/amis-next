@@ -151,7 +151,7 @@
       }
     }
   },
-  "office-viewer": {
+  "@amis-next/office-viewer": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",
@@ -166,7 +166,7 @@
       }
     }
   },
-  "vite-plugin-amisr": {
+  "@amis-next/vite-plugin-amisr": {
     "main": "dist/index.cjs.js",
     "module": "dist/index.esm.js",
     "types": "dist/index.d.ts",

@@ -1290,12 +1290,12 @@
     "withRemoteConfig",
     "withStore"
   ],
-  "office-viewer": [
+  "@amis-next/office-viewer": [
     "Excel",
     "Word",
     "createOfficeViewer"
   ],
-  "vite-plugin-amisr": [
+  "@amis-next/vite-plugin-amisr": [
     "AMISROptions",
     "default"
   ]

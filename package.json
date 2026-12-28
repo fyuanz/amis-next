@@ -7,7 +7,9 @@
     "packages/amis",
     "packages/amis-editor-core",
     "packages/amis-editor",
-    "packages/amis-theme-editor-helper"
+    "packages/amis-theme-editor-helper",
+    "packages/office-viewer",
+    "packages/vite-plugin-amisr"
   ],
   "scripts": {
     "fis3-serve": "fis3 server start --www ./public --port 8888 --no-daemon --no-browse",
@@ -158,7 +160,7 @@
       "^@amis-next/amis\\-ui/lib/(.*)$": "<rootDir>/packages/amis-ui/src/$1",
       "^@amis-next/amis\\-core$": "<rootDir>/packages/amis-core/src/index.tsx",
       "^@amis-next/amis\\-formula$": "<rootDir>/packages/amis-formula/src/index.ts",
-      "^office\\-viewer$": "<rootDir>/packages/office-viewer/src/index.ts",
+      "^@amis-next/office\\-viewer$": "<rootDir>/packages/office-viewer/src/index.ts",
       "^@amis-next/amis$": "<rootDir>/packages/amis/src/index.tsx"
     },
     "setupFilesAfterEnv": [

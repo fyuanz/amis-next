@@ -1,5 +1,5 @@
 {
-  "name": "vite-plugin-amisr",
+  "name": "@amis-next/vite-plugin-amisr",
   "version": "0.0.5",
   "type": "module",
   "description": "将 amis json 文件转换为 react 组件",

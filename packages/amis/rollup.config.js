@@ -156,9 +156,7 @@ function getPlugins(format = 'esm') {
   ].reduce(
     (prev, current) => ({
       ...prev,
-      [current === 'monaco-editor' || current === 'office-viewer'
-        ? current
-        : '@amis-next/' + current]: [
+      [current === 'monaco-editor' ? current : '@amis-next/' + current]: [
         current === 'monaco-editor'
           ? path.resolve(
               __dirname,

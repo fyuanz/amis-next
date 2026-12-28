@@ -14,6 +14,7 @@ to: "@amis-next/amis@6.13.0"
 
 - npm 包名改为 `@amis-next/` scope：`amis` → `@amis-next/amis`、`amis-core` → `@amis-next/amis-core`、`amis-ui` → `@amis-next/amis-ui`、`amis-formula` → `@amis-next/amis-formula`、`amis-editor` → `@amis-next/amis-editor`、`amis-editor-core` → `@amis-next/amis-editor-core`、`amis-theme-editor-helper` → `@amis-next/amis-theme-editor-helper`。
 - 仅 import 路径变化；导出符号、schema、行为不变。
+- 同批：`office-viewer` → `@amis-next/office-viewer`、`vite-plugin-amisr` → `@amis-next/vite-plugin-amisr`（第 2 轮追加；schema 的 `type: office-viewer` 不变）。
 
 ## Before → After
 
