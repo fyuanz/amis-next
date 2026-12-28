@@ -10,12 +10,12 @@ import {
   setThemeClassName,
   CustomStyle,
   AMISFormItemWithOptions
-} from 'amis-core';
-import {Select, Spinner} from 'amis-ui';
-import {Api, ApiObject} from 'amis-core';
-import {isEffectiveApi} from 'amis-core';
-import {isMobile, createObject} from 'amis-core';
-import {ActionObject} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Select, Spinner} from '@amis-next/amis-ui';
+import {Api, ApiObject} from '@amis-next/amis-core';
+import {isEffectiveApi} from '@amis-next/amis-core';
+import {isMobile, createObject} from '@amis-next/amis-core';
+import {ActionObject} from '@amis-next/amis-core';
 import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 import find from 'lodash/find';

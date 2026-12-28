@@ -1,13 +1,20 @@
 import React from 'react';
-import {registerEditorPlugin, translateSchema} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
-import {BasePlugin, RendererInfo, VRendererConfig} from 'amis-editor-core';
-import {VRenderer} from 'amis-editor-core';
-import {mapReactElement} from 'amis-editor-core';
+import {
+  registerEditorPlugin,
+  translateSchema
+} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
+import {
+  BasePlugin,
+  RendererInfo,
+  VRendererConfig
+} from '@amis-next/amis-editor-core';
+import {VRenderer} from '@amis-next/amis-editor-core';
+import {mapReactElement} from '@amis-next/amis-editor-core';
 import findIndex from 'lodash/findIndex';
-import {RegionWrapper as Region} from 'amis-editor-core';
-import {AnchorNavSection} from 'amis-ui';
-import {registerFilter} from 'amis-formula';
+import {RegionWrapper as Region} from '@amis-next/amis-editor-core';
+import {AnchorNavSection} from '@amis-next/amis-ui';
+import {registerFilter} from '@amis-next/amis-formula';
 import {generateId} from '../util';
 registerFilter('appTranslate', (input: any) => translateSchema(input));
 

@@ -1,6 +1,6 @@
 import React from 'react';
 
-import {mapTree, themeable, ThemeProps} from 'amis-core';
+import {mapTree, themeable, ThemeProps} from '@amis-next/amis-core';
 import Collapse from '../Collapse';
 import CollapseGroup from '../CollapseGroup';
 import SearchBox from '../SearchBox';

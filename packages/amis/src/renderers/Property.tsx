@@ -3,13 +3,13 @@
  */
 
 import React from 'react';
-import {Renderer, RendererProps} from 'amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
 import {BaseSchema, SchemaExpression, SchemaObject, SchemaTpl} from '../Schema';
-import {resolveVariableAndFilter} from 'amis-core';
-import {visibilityFilter} from 'amis-core';
-import {buildStyle} from 'amis-core';
-import {AMISExpression} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
+import {resolveVariableAndFilter} from '@amis-next/amis-core';
+import {visibilityFilter} from '@amis-next/amis-core';
+import {buildStyle} from '@amis-next/amis-core';
+import {AMISExpression} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 export type PropertyItemProps = {
   /**

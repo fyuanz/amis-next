@@ -1,7 +1,11 @@
 import React from 'react';
 import {registerActionPanel} from '../../actionsPanelManager';
-import {defaultValue, getSchemaTpl, tipedLabel} from 'amis-editor-core';
-import {normalizeApi} from 'amis-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  tipedLabel
+} from '@amis-next/amis-editor-core';
+import {normalizeApi} from '@amis-next/amis-core';
 
 registerActionPanel('ajax', {
   label: '发送请求',

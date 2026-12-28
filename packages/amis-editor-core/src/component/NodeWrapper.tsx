@@ -1,14 +1,14 @@
-import {RendererProps, isObject} from 'amis-core';
+import {RendererProps, isObject} from '@amis-next/amis-core';
 import {observer} from 'mobx-react';
 import {isAlive} from 'mobx-state-tree';
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import merge from 'lodash/merge';
 import omit from 'lodash/omit';
 import {RendererInfo} from '../plugin';
 import {EditorNodeType} from '../store/node';
 import {autobind, isEmpty} from '../util';
-import {filter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
 
 export interface NodeWrapperProps extends RendererProps {
   $$editor: RendererInfo; // 当前节点信息（info）

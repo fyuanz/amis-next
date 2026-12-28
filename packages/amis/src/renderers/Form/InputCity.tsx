@@ -5,19 +5,23 @@ import {
   FormBaseControl,
   resolveEventData,
   getVariable
-} from 'amis-core';
-import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
-import {Select} from 'amis-ui';
-import {CityArea} from 'amis-ui';
-import {autobind, isMobile, createObject} from 'amis-core';
-import {ActionObject} from 'amis-core';
-import {Option} from 'amis-core';
-import {localeable, LocaleProps} from 'amis-core';
+} from '@amis-next/amis-core';
+import {ClassNamesFn, themeable, ThemeProps} from '@amis-next/amis-core';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {Select} from '@amis-next/amis-ui';
+import {CityArea} from '@amis-next/amis-ui';
+import {autobind, isMobile, createObject} from '@amis-next/amis-core';
+import {ActionObject} from '@amis-next/amis-core';
+import {Option} from '@amis-next/amis-core';
+import {localeable, LocaleProps} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 
-import type {AMISFormItem, AMISSpinnerConfig, TestIdBuilder} from 'amis-core';
+import type {
+  AMISFormItem,
+  AMISSpinnerConfig,
+  TestIdBuilder
+} from '@amis-next/amis-core';
 
 /**
  * City 城市选择框。
@@ -186,7 +190,7 @@ const getCityFromCode = ({
 };
 
 const loadDb = (callback: (db: any) => void): void => {
-  import('amis-ui/lib/components/CityDB').then(callback);
+  import('@amis-next/amis-ui/lib/components/CityDB').then(callback);
 };
 
 export class CityPicker extends React.Component<

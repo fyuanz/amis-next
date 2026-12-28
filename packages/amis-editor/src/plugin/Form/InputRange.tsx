@@ -1,19 +1,19 @@
-import {isObject} from 'amis';
-import type {IFormStore, IFormItemStore} from 'amis-core';
+import {isObject} from '@amis-next/amis';
+import type {IFormStore, IFormItemStore} from '@amis-next/amis-core';
 import {
   BasePlugin,
   defaultValue,
   getSchemaTpl,
   tipedLabel,
   registerEditorPlugin
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import type {
   EditorNodeType,
   RendererPluginAction,
   RendererPluginEvent,
   BaseEventContext,
   EditorManager
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {ValidatorTag} from '../../validator';
 import {
   getEventControlConfig,

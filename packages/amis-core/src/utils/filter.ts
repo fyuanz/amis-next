@@ -1,4 +1,4 @@
-import {extendsFilters, FilterContext, filters} from 'amis-formula';
+import {extendsFilters, FilterContext, filters} from '@amis-next/amis-formula';
 import moment from 'moment';
 import {makeSorter} from './makeSorter';
 import transform from 'lodash/transform';

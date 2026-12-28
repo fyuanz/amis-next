@@ -7,14 +7,14 @@ import {
   getVariable,
   BaseSchemaWithoutType,
   FormBaseControlWithoutSize
-} from 'amis-core';
-import {LazyComponent} from 'amis-core';
-import {Editor} from 'amis-ui';
-import {autobind} from 'amis-core';
-import {isPureVariable, resolveVariableAndFilter} from 'amis-core';
+} from '@amis-next/amis-core';
+import {LazyComponent} from '@amis-next/amis-core';
+import {Editor} from '@amis-next/amis-ui';
+import {autobind} from '@amis-next/amis-core';
+import {isPureVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 
 import type {Position} from 'monaco-editor';
-import type {ListenerAction} from 'amis-core';
+import type {ListenerAction} from '@amis-next/amis-core';
 
 /**
  * Editor 代码编辑器

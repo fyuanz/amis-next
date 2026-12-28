@@ -1,6 +1,6 @@
 import React from 'react';
-import {TitleBar} from 'amis';
-import {render} from 'amis';
+import {TitleBar} from '@amis-next/amis';
+import {render} from '@amis-next/amis';
 
 export default class SdkTest extends React.Component {
   state = {

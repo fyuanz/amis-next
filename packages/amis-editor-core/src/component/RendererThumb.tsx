@@ -1,7 +1,7 @@
-import type {Schema} from 'amis-core';
-import {LazyComponent} from 'amis-core';
+import type {Schema} from '@amis-next/amis-core';
+import {LazyComponent} from '@amis-next/amis-core';
 import React from 'react';
-import {resizeSensor, render, Icon} from 'amis';
+import {resizeSensor, render, Icon} from '@amis-next/amis';
 
 interface ThumbProps {
   schema: Schema;

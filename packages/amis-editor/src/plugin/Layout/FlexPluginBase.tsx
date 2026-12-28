@@ -8,9 +8,9 @@ import {
   PluginEvent,
   reGenerateID,
   tipedLabel
-} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
-import {Button, PlainObject} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
+import {Button, PlainObject} from '@amis-next/amis';
 import type {
   BaseEventContext,
   EditorNodeType,
@@ -18,9 +18,13 @@ import type {
   RendererJSONSchemaResolveEventContext,
   BasicToolbarItem,
   PluginInterface
-} from 'amis-editor-core';
-import {Icon} from 'amis-editor-core';
-import {JSONChangeInArray, JSONPipeIn, repeatArray} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {Icon} from '@amis-next/amis-editor-core';
+import {
+  JSONChangeInArray,
+  JSONPipeIn,
+  repeatArray
+} from '@amis-next/amis-editor-core';
 import {isAlive} from 'mobx-state-tree';
 
 // 默认的列容器Schema

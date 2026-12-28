@@ -1,9 +1,19 @@
 import React from 'react';
-import {GlobalVariableItem, noop, guid} from 'amis-core';
-import {PanelProps, SchemaForm, EditorManager} from 'amis-editor-core';
+import {GlobalVariableItem, noop, guid} from '@amis-next/amis-core';
+import {
+  PanelProps,
+  SchemaForm,
+  EditorManager
+} from '@amis-next/amis-editor-core';
 import {observer} from 'mobx-react';
-import {Alert2, Button, ConfirmBox, LazyComponent, Spinner} from 'amis-ui';
-import {confirm} from 'amis';
+import {
+  Alert2,
+  Button,
+  ConfirmBox,
+  LazyComponent,
+  Spinner
+} from '@amis-next/amis-ui';
+import {confirm} from '@amis-next/amis';
 import {Icon} from '../../icons/index';
 
 type PanelComponentProps = {

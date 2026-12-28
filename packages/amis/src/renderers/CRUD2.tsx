@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import omitBy from 'lodash/omitBy';
 import pick from 'lodash/pick';
 import findIndex from 'lodash/findIndex';
@@ -38,9 +38,9 @@ import {
   AMISLocalSource,
   AMISExpression,
   AMISSchemaCollection
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import pickBy from 'lodash/pickBy';
-import {Html, PullRefresh, SpinnerExtraProps} from 'amis-ui';
+import {Html, PullRefresh, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {
   BaseSchema,
   SchemaApi,

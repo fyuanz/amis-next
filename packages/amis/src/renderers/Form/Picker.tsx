@@ -25,15 +25,15 @@ import {
   CustomStyle,
   isIntegerInRange,
   setThemeClassName
-} from 'amis-core';
-import {Html, Icon, OverflowTpl, TooltipWrapper} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Html, Icon, OverflowTpl, TooltipWrapper} from '@amis-next/amis-ui';
 import {FormOptionsSchema, SchemaTpl} from '../../Schema';
 import intersectionWith from 'lodash/intersectionWith';
 import type {AMISTooltipWrapperSchema} from '../TooltipWrapper';
-import type {AMISFormItemWithOptions, Option} from 'amis-core';
+import type {AMISFormItemWithOptions, Option} from '@amis-next/amis-core';
 import {supportStatic} from './StaticHoc';
 import {reaction} from 'mobx';
-import {AutoFoldedList} from 'amis-ui';
+import {AutoFoldedList} from '@amis-next/amis-ui';
 
 /**
  * Picker

@@ -1,7 +1,7 @@
-import {RendererProps} from 'amis-core';
+import {RendererProps} from '@amis-next/amis-core';
 import React, {useEffect, useState} from 'react';
-import {InputJSONSchema} from 'amis-ui';
-import {getVariables} from 'amis-editor-core';
+import {InputJSONSchema} from '@amis-next/amis-ui';
+import {getVariables} from '@amis-next/amis-editor-core';
 
 interface OptionAutoFillProps extends RendererProps {
   value: any;

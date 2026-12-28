@@ -7,13 +7,13 @@ import {
   FormOptionsControl,
   resolveEventData,
   AMISFormItemWithOptions
-} from 'amis-core';
-import {SpinnerExtraProps, UserSelect} from 'amis-ui';
-import {UserTabSelect} from 'amis-ui';
-import {isEffectiveApi} from 'amis-core';
+} from '@amis-next/amis-core';
+import {SpinnerExtraProps, UserSelect} from '@amis-next/amis-ui';
+import {UserTabSelect} from '@amis-next/amis-ui';
+import {isEffectiveApi} from '@amis-next/amis-core';
 import find from 'lodash/find';
-import {createObject, autobind} from 'amis-core';
-import {PlainObject} from 'amis-core';
+import {createObject, autobind} from '@amis-next/amis-core';
+import {PlainObject} from '@amis-next/amis-core';
 import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 

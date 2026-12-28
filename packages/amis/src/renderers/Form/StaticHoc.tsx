@@ -1,6 +1,10 @@
 import React from 'react';
-import {getPropValue, FormControlProps, createObject} from 'amis-core';
-import {ErrorBoundary} from 'amis-core';
+import {
+  getPropValue,
+  FormControlProps,
+  createObject
+} from '@amis-next/amis-core';
+import {ErrorBoundary} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
 
 function renderCommonStatic(props: any, defaultValue: string) {

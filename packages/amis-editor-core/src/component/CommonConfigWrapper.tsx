@@ -1,4 +1,4 @@
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {JSONPipeOut} from '../util';
 import React from 'react';
 import {NodeWrapper} from './NodeWrapper';

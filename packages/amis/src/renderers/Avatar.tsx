@@ -7,11 +7,15 @@ import {
   AMISSchemaBase,
   Renderer,
   RendererProps
-} from 'amis-core';
-import {Avatar} from 'amis-ui';
-import {BadgeObject, withBadge} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Avatar} from '@amis-next/amis-ui';
+import {BadgeObject, withBadge} from '@amis-next/amis-ui';
 import {BaseSchema, AMISClassName} from '../Schema';
-import {isPureVariable, resolveVariableAndFilter, autobind} from 'amis-core';
+import {
+  isPureVariable,
+  resolveVariableAndFilter,
+  autobind
+} from '@amis-next/amis-core';
 
 /**
  * 头像组件，用于展示用户头像或图标。

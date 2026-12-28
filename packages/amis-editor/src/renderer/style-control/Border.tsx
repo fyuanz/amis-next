@@ -7,10 +7,14 @@ import cx from 'classnames';
 import React, {useEffect, useState} from 'react';
 import camelCase from 'lodash/camelCase';
 import {observer} from 'mobx-react';
-import {FormItem, Select, NumberInput} from 'amis';
+import {FormItem, Select, NumberInput} from '@amis-next/amis';
 
 import type {PlainObject} from './types';
-import type {FormControlProps, RendererProps, SchemaNode} from 'amis-core';
+import type {
+  FormControlProps,
+  RendererProps,
+  SchemaNode
+} from '@amis-next/amis-core';
 
 const borderItems = [
   {

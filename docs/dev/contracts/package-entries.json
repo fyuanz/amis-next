@@ -1,5 +1,5 @@
 {
-  "amis": {
+  "@amis-next/amis": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",
@@ -51,7 +51,7 @@
       }
     }
   },
-  "amis-core": {
+  "@amis-next/amis-core": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",
@@ -66,7 +66,7 @@
       }
     }
   },
-  "amis-editor": {
+  "@amis-next/amis-editor": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",
@@ -85,7 +85,7 @@
       }
     }
   },
-  "amis-editor-core": {
+  "@amis-next/amis-editor-core": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",
@@ -110,7 +110,7 @@
       }
     }
   },
-  "amis-formula": {
+  "@amis-next/amis-formula": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",
@@ -125,12 +125,12 @@
       }
     }
   },
-  "amis-theme-editor-helper": {
+  "@amis-next/amis-theme-editor-helper": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts"
   },
-  "amis-ui": {
+  "@amis-next/amis-ui": {
     "main": "lib/index.js",
     "module": "esm/index.js",
     "types": "lib/index.d.ts",

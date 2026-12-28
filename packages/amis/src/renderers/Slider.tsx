@@ -4,8 +4,8 @@ import {
   Renderer,
   RendererProps,
   AMISSchemaCollection
-} from 'amis-core';
-import {Slider} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Slider} from '@amis-next/amis-ui';
 import React from 'react';
 import {BaseSchema} from '../Schema';
 

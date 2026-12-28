@@ -2,8 +2,8 @@ import React from 'react';
 import PopOverContainer from '../PopOverContainer';
 import {Icon} from '../icons';
 import GroupedSelection from '../GroupedSelection';
-import {themeable, ThemeProps} from 'amis-core';
-import type {TestIdBuilder} from 'amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface InputSwitchProps extends ThemeProps {
   options: Array<any>;

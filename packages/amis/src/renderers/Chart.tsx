@@ -16,21 +16,25 @@ import {
   AMISLocalSource,
   AMISFunction,
   AMISTokenizeableString
-} from 'amis-core';
-import {ServiceStore, IServiceStore} from 'amis-core';
+} from '@amis-next/amis-core';
+import {ServiceStore, IServiceStore} from '@amis-next/amis-core';
 
-import {filter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {LazyComponent} from 'amis-core';
-import {resizeSensor} from 'amis-core';
-import {resolveVariableAndFilter, isPureVariable, dataMapping} from 'amis-core';
+import {LazyComponent} from '@amis-next/amis-core';
+import {resizeSensor} from '@amis-next/amis-core';
+import {
+  resolveVariableAndFilter,
+  isPureVariable,
+  dataMapping
+} from '@amis-next/amis-core';
 import {
   isApiOutdated,
   isEffectiveApi,
   normalizeApiResponseData
-} from 'amis-core';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import {createObject, findObjectsWithKey} from 'amis-core';
+} from '@amis-next/amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import {createObject, findObjectsWithKey} from '@amis-next/amis-core';
 import {
   BaseSchema,
   SchemaApi,
@@ -44,9 +48,9 @@ import {isAlive} from 'mobx-state-tree';
 import debounce from 'lodash/debounce';
 import pick from 'lodash/pick';
 import isString from 'lodash/isString';
-import {ApiObject} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
-import {AMISVariableName} from 'amis-core';
+import {ApiObject} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
+import {AMISVariableName} from '@amis-next/amis-core';
 
 const DEFAULT_EVENT_PARAMS = [
   'componentType',

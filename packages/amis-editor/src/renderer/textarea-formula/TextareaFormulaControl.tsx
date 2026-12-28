@@ -4,19 +4,23 @@
 
 import React, {MouseEvent} from 'react';
 import cx from 'classnames';
-import {Icon, FormItem, TooltipWrapper, Spinner} from 'amis';
-import {autobind, FormControlProps, render as renderAmis} from 'amis-core';
-import {CodeMirrorEditor, FormulaEditor} from 'amis-ui';
+import {Icon, FormItem, TooltipWrapper, Spinner} from '@amis-next/amis';
+import {
+  autobind,
+  FormControlProps,
+  render as renderAmis
+} from '@amis-next/amis-core';
+import {CodeMirrorEditor, FormulaEditor} from '@amis-next/amis-ui';
 import {FormulaPlugin, editorFactory} from './plugin';
-import {Button, Overlay, PopOver, VariableList} from 'amis-ui';
-import {RootClose, isMobile} from 'amis-core';
+import {Button, Overlay, PopOver, VariableList} from '@amis-next/amis-ui';
+import {RootClose, isMobile} from '@amis-next/amis-core';
 import FormulaPicker, {CustomFormulaPickerProps} from './FormulaPicker';
 import {reaction} from 'mobx';
 import {renderFormulaValue} from '../FormulaControl';
-import {getVariables, getQuickVariables} from 'amis-editor-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {getVariables, getQuickVariables} from '@amis-next/amis-editor-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 
-import type {VariableItem, CodeMirror} from 'amis-ui';
+import type {VariableItem, CodeMirror} from '@amis-next/amis-ui';
 
 export interface AdditionalMenuClickOpts {
   /**

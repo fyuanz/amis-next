@@ -6,17 +6,17 @@ import {
   tipedLabel,
   getI18nEnabled,
   EditorManager
-} from 'amis-editor-core';
-import {render, type SchemaObject} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {render, type SchemaObject} from '@amis-next/amis';
 import flatten from 'lodash/flatten';
 import {InputComponentName} from '../component/InputComponentName';
 import {FormulaDateType} from '../renderer/FormulaControl';
-import type {VariableItem} from 'amis-ui/lib/components/formula/CodeEditor';
+import type {VariableItem} from '@amis-next/amis-ui/lib/components/formula/CodeEditor';
 import reduce from 'lodash/reduce';
 import map from 'lodash/map';
 import omit from 'lodash/omit';
 import keys from 'lodash/keys';
-import type {Schema} from 'amis';
+import type {Schema} from '@amis-next/amis';
 
 import type {DSField} from '../builder';
 import OptionAutoFill from '../component/OptionAutoFill';

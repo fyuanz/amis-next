@@ -1,10 +1,14 @@
 import React from 'react';
-import {Checkbox} from 'amis-ui';
-import {Renderer, RendererProps, AMISSchemaCollection} from 'amis-core';
+import {Checkbox} from '@amis-next/amis-ui';
+import {
+  Renderer,
+  RendererProps,
+  AMISSchemaCollection
+} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName} from '../Schema';
-import {autobind} from 'amis-core';
-import {buildStyle} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
+import {autobind} from '@amis-next/amis-core';
+import {buildStyle} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * Card2 新卡片渲染器。

@@ -5,11 +5,11 @@
  */
 
 import React from 'react';
-import {ClassNamesFn, themeable} from 'amis-core';
-import {isObject} from 'amis-core';
-import {validations} from 'amis-core';
+import {ClassNamesFn, themeable} from '@amis-next/amis-core';
+import {isObject} from '@amis-next/amis-core';
+import {validations} from '@amis-next/amis-core';
 import {Icon} from './icons';
-import {isObjectShallowModified} from 'amis-core';
+import {isObjectShallowModified} from '@amis-next/amis-core';
 import isEmpty from 'lodash/isEmpty';
 
 export type textPositionType = 'left' | 'right';

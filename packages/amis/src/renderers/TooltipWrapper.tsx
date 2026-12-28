@@ -6,16 +6,16 @@ import {
   setThemeClassName,
   AMISSchemaBase,
   AMISSchemaCollection
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
-import {filter} from 'amis-core';
-import {escapeHtml} from 'amis-core';
-import {buildStyle} from 'amis-core';
-import {TooltipWrapper as TooltipWrapperComp} from 'amis-ui';
+import {filter} from '@amis-next/amis-core';
+import {escapeHtml} from '@amis-next/amis-core';
+import {buildStyle} from '@amis-next/amis-core';
+import {TooltipWrapper as TooltipWrapperComp} from '@amis-next/amis-ui';
 import type {
   TooltipObject,
   Trigger
-} from 'amis-ui/lib/components/TooltipWrapper';
+} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
 
 /**
  * 工具提示包装器，为子元素提供悬浮提示。支持触发方式与位置。

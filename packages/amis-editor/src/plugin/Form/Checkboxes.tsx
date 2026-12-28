@@ -14,8 +14,8 @@ import {
   SubRendererInfo,
   BaseEventContext,
   registerEditorPlugin
-} from 'amis-editor-core';
-import type {Schema} from 'amis';
+} from '@amis-next/amis-editor-core';
+import type {Schema} from '@amis-next/amis';
 import {ValidatorTag} from '../../validator';
 import {
   getEventControlConfig,

@@ -1,4 +1,4 @@
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 
 import {DateRangeControlPlugin} from './InputDateRange';
 

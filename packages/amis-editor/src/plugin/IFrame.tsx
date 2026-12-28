@@ -1,12 +1,16 @@
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BasePlugin,
   RegionConfig,
   RendererInfo,
   BaseEventContext,
   tipedLabel
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl, valuePipeOut} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  valuePipeOut
+} from '@amis-next/amis-editor-core';
 
 export class IFramePlugin extends BasePlugin {
   static id = 'IFramePlugin';

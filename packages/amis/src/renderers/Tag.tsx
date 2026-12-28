@@ -8,13 +8,13 @@ import {
   labelToString,
   Renderer,
   RendererProps
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName, SchemaIcon} from '../Schema';
-import {getPropValue} from 'amis-core';
-import {isPureVariable, resolveVariableAndFilter} from 'amis-core';
+import {getPropValue} from '@amis-next/amis-core';
+import {isPureVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 
-import {Tag} from 'amis-ui';
-import {AMISSchemaBase} from 'amis-core';
+import {Tag} from '@amis-next/amis-ui';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * Tag

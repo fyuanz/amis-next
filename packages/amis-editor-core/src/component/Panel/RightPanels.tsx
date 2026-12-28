@@ -1,12 +1,12 @@
 import {observer} from 'mobx-react';
 import React from 'react';
-import {Tab, Tabs, toast} from 'amis';
+import {Tab, Tabs, toast} from '@amis-next/amis';
 import cx from 'classnames';
 import {EditorManager} from '../../manager';
 import {EditorStoreType} from '../../store/editor';
 import {Icon} from '../../icons/index';
 import {autobind, isHasPluginIcon} from '../../util';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {PanelItem} from '../../plugin';
 import {WidthDraggableBtn} from '../base/WidthDraggableBtn';
 

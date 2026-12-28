@@ -1,4 +1,4 @@
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -6,15 +6,18 @@ import {
   PluginInterface,
   RendererInfoResolveEventContext,
   tipedLabel
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 import {BUTTON_DEFAULT_ACTION} from '../component/BaseControl';
 import {getEventControlConfig} from '../renderer/event-control/helper';
-import {RendererPluginAction, RendererPluginEvent} from 'amis-editor-core';
-import type {SchemaObject} from 'amis';
+import {
+  RendererPluginAction,
+  RendererPluginEvent
+} from '@amis-next/amis-editor-core';
+import type {SchemaObject} from '@amis-next/amis';
 import {getOldActionSchema} from '../renderer/event-control/helper';
 import {buttonStateFunc} from '../renderer/style-control/helper';
-import {InlineEditableElement} from 'amis-editor-core';
+import {InlineEditableElement} from '@amis-next/amis-editor-core';
 
 export class ButtonPlugin extends BasePlugin {
   static id = 'ButtonPlugin';

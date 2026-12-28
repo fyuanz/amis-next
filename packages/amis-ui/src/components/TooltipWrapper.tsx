@@ -6,12 +6,12 @@
 
 import React from 'react';
 import Html from './Html';
-import {EnvContext, uncontrollable} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {EnvContext, uncontrollable} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import Tooltip from './Tooltip';
-import {ClassNamesFn, themeable} from 'amis-core';
-import {Overlay} from 'amis-core';
-import {isObject} from 'amis-core';
+import {ClassNamesFn, themeable} from '@amis-next/amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {isObject} from '@amis-next/amis-core';
 
 export type Trigger = 'hover' | 'click' | 'focus';
 

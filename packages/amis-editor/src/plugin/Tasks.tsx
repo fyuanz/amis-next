@@ -2,9 +2,9 @@ import {
   BaseEventContext,
   getI18nEnabled,
   registerEditorPlugin
-} from 'amis-editor-core';
-import {BasePlugin} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {BasePlugin} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 
 export class TasksPlugin extends BasePlugin {
   static id = 'TasksPlugin';

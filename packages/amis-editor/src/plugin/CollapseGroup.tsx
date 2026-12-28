@@ -2,12 +2,16 @@ import {
   RendererPluginEvent,
   getI18nEnabled,
   registerEditorPlugin
-} from 'amis-editor-core';
-import {BasePlugin, RegionConfig, BaseEventContext} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {
+  BasePlugin,
+  RegionConfig,
+  BaseEventContext
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 
-import {tipedLabel} from 'amis-editor-core';
-import {isObject} from 'amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
+import {isObject} from '@amis-next/amis-editor-core';
 import {getEventControlConfig} from '../renderer/event-control/helper';
 import {generateId} from '../util';
 

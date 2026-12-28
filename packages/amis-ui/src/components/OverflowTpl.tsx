@@ -4,12 +4,12 @@
  */
 
 import React, {useState, useEffect, useRef, useCallback} from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
-import {themeable, isObject} from 'amis-core';
+import {themeable, isObject} from '@amis-next/amis-core';
 import TooltipWrapper from './TooltipWrapper';
 
-import type {ThemeProps} from 'amis-core';
+import type {ThemeProps} from '@amis-next/amis-core';
 import type {TooltipWrapperProps} from './TooltipWrapper';
 
 export interface OverflowTplProps extends ThemeProps {

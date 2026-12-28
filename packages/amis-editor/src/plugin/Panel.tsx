@@ -1,4 +1,4 @@
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import React from 'react';
 import {
   BasePlugin,
@@ -11,8 +11,8 @@ import {
   getSchemaTpl,
   registerEditorPlugin,
   PluginInterface
-} from 'amis-editor-core';
-import {InlineEditableElement} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {InlineEditableElement} from '@amis-next/amis-editor-core';
 
 export class PanelPlugin extends BasePlugin {
   static id = 'PanelPlugin';

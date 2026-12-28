@@ -1,5 +1,5 @@
-import {Button} from 'amis';
-import type {SchemaCollection} from 'amis';
+import {Button} from '@amis-next/amis';
+import type {SchemaCollection} from '@amis-next/amis';
 import React from 'react';
 import {
   BaseEventContext,
@@ -13,7 +13,7 @@ import {
   JSONPipeOut,
   EditorNodeType,
   jsonToJsonSchema
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {generateId} from '../../util';
 
 export class SubFormControlPlugin extends BasePlugin {

@@ -11,18 +11,18 @@ import {
   CustomStyle,
   setThemeClassName,
   formateCheckThemeCss
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import type {
   ActionObject,
   Api,
   OptionsControlProps,
   Option,
   AMISFormItemWithOptions
-} from 'amis-core';
-import {Checkbox, Icon, Spinner, TooltipWrapper} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Checkbox, Icon, Spinner, TooltipWrapper} from '@amis-next/amis-ui';
 import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 import debounce from 'lodash/debounce';
 
 /**

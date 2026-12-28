@@ -1,4 +1,4 @@
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {ButtonPlugin} from './Button';
 
 export class SubmitPlugin extends ButtonPlugin {

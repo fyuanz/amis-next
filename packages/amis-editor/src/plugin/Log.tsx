@@ -1,9 +1,9 @@
 /**
  * @file 日志组件
  */
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {getSchemaTpl, tipedLabel} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {getSchemaTpl, tipedLabel} from '@amis-next/amis-editor-core';
 
 export class LogPlugin extends BasePlugin {
   static id = 'LogPlugin';

@@ -11,8 +11,8 @@ import {
   setThemeClassName,
   AMISSchemaBase,
   AMISSchemaCollection
-} from 'amis-core';
-import {Schema} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Schema} from '@amis-next/amis-core';
 import {BaseSchema, SchemaObject} from '../Schema';
 
 /**

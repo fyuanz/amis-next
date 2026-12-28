@@ -7,7 +7,7 @@ import {
   Checkbox,
   Cascader,
   SpinnerExtraProps
-} from 'amis-ui';
+} from '@amis-next/amis-ui';
 import {
   Overlay,
   resolveEventData,
@@ -33,8 +33,8 @@ import {
   labelToString,
   setThemeClassName,
   CustomStyle
-} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
+} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import xor from 'lodash/xor';
 import union from 'lodash/union';
 import compact from 'lodash/compact';
@@ -42,8 +42,8 @@ import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 import {matchSorter} from 'match-sorter';
 
-import type {TooltipObject} from 'amis-ui/lib/components/TooltipWrapper';
-import {AMISFormItemWithOptions} from 'amis-core';
+import type {TooltipObject} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
+import {AMISFormItemWithOptions} from '@amis-next/amis-core';
 
 /**
  * Nested Select

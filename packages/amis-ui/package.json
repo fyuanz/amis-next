@@ -1,5 +1,5 @@
 {
-  "name": "amis-ui",
+  "name": "@amis-next/amis-ui",
   "main": "lib/index.js",
   "module": "esm/index.js",
   "types": "lib/index.d.ts",
@@ -40,8 +40,8 @@
   },
   "dependencies": {
     "@rc-component/mini-decimal": "^1.0.1",
-    "amis-core": "^6.13.0",
-    "amis-formula": "^6.13.0",
+    "@amis-next/amis-core": "^6.13.0",
+    "@amis-next/amis-formula": "^6.13.0",
     "animate.css": "4.1.1",
     "classnames": "2.3.2",
     "codemirror": "^5.63.0",
@@ -113,8 +113,8 @@
     "typescript": "^5.8.3"
   },
   "peerDependencies": {
-    "amis-core": "*",
-    "amis-formula": "*",
+    "@amis-next/amis-core": "*",
+    "@amis-next/amis-formula": "*",
     "react": ">=16.8.6",
     "react-dom": ">=16.8.6"
   },

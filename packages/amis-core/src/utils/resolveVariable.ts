@@ -1,4 +1,4 @@
-import {Evaluator} from 'amis-formula';
+import {Evaluator} from '@amis-next/amis-formula';
 import {getVariable} from './getVariable';
 import {memoryParse} from './memoryParse';
 

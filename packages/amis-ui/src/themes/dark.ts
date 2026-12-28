@@ -1,4 +1,4 @@
-import {theme, ClassNamesFn, makeClassnames} from 'amis-core';
+import {theme, ClassNamesFn, makeClassnames} from '@amis-next/amis-core';
 export const classPrefix: string = 'dark-';
 export const classnames: ClassNamesFn = makeClassnames(classPrefix);
 

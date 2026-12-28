@@ -3,11 +3,15 @@ import cx from 'classnames';
 import {matchSorter} from 'match-sorter';
 import keycode from 'keycode';
 import Downshift, {StateChangeOptions} from 'downshift';
-import {AMISFormItem, autobind} from 'amis-core';
+import {AMISFormItem, autobind} from '@amis-next/amis-core';
 import {ICONS} from './IconPickerIcons';
-import {FormItem, FormControlProps, FormBaseControl} from 'amis-core';
-import {Option} from 'amis-core';
-import {Icon} from 'amis-ui';
+import {
+  FormItem,
+  FormControlProps,
+  FormBaseControl
+} from '@amis-next/amis-core';
+import {Option} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import {FormBaseControlSchema} from '../../Schema';
 
 /**

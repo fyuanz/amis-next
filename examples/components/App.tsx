@@ -11,9 +11,9 @@ import {
   Select,
   SearchBox,
   InputBox
-} from 'amis';
-import {eachTree} from 'amis-core';
-import 'amis-ui/lib/locale/en-US';
+} from '@amis-next/amis';
+import {eachTree} from '@amis-next/amis-core';
+import '@amis-next/amis-ui/lib/locale/en-US';
 import {withRouter} from 'react-router-dom';
 // @ts-ignore
 import DocSearch from './DocSearch';

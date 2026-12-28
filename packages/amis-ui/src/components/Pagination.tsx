@@ -10,9 +10,9 @@ import {
   LocaleProps,
   resolveEventData,
   TestIdBuilder
-} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
-import {autobind} from 'amis-core';
+} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
 import {Icon} from './icons';
 import Select from './Select';
 

@@ -5,11 +5,11 @@
 import React from 'react';
 
 import {BaseSelection, BaseSelectionProps} from './Selection';
-import {themeable} from 'amis-core';
+import {themeable} from '@amis-next/amis-core';
 import {Option, Options} from './Select';
-import {resolveVariable} from 'amis-core';
-import {localeable} from 'amis-core';
-import {autobind} from 'amis-core';
+import {resolveVariable} from '@amis-next/amis-core';
+import {localeable} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
 import TransferSearch from './TransferSearch';
 
 import {CloseIcon} from './icons';

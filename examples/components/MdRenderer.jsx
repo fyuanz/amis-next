@@ -1,11 +1,11 @@
 /* eslint-disable no-unused-vars */
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {createRoot} from 'react-dom/client';
-import {getTheme, render} from 'amis';
-import {LazyComponent} from 'amis-core';
-import {Overlay} from 'amis-core';
-import {PopOver} from 'amis-core';
+import {getTheme, render} from '@amis-next/amis';
+import {LazyComponent} from '@amis-next/amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
 import classnames from 'classnames';
 import {Link} from 'react-router-dom';
 import Play from './Play';

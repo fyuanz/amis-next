@@ -1,8 +1,8 @@
-import {ThemeProps, themeable} from 'amis-core';
+import {ThemeProps, themeable} from '@amis-next/amis-core';
 import React from 'react';
-import {Options, Option} from 'amis-core';
-import {LocaleProps, localeable} from 'amis-core';
-import type {TestIdBuilder} from 'amis-core';
+import {Options, Option} from '@amis-next/amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface ListMenuProps extends ThemeProps, LocaleProps {
   options: Options;

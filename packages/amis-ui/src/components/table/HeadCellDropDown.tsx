@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 
 import {
   themeable,
@@ -14,9 +14,9 @@ import {
   ClassNamesFn,
   Overlay,
   PopOver
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface FilterPayload {
   closeDropdown?: boolean;

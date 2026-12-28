@@ -1,8 +1,12 @@
 import React from 'react';
 import {getEventControlConfig} from '../renderer/event-control/helper';
-import {tipedLabel} from 'amis-editor-core';
-import {registerEditorPlugin, getSchemaTpl, diff} from 'amis-editor-core';
-import {BasePlugin, BaseEventContext} from 'amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
+import {
+  registerEditorPlugin,
+  getSchemaTpl,
+  diff
+} from '@amis-next/amis-editor-core';
+import {BasePlugin, BaseEventContext} from '@amis-next/amis-editor-core';
 import {schemaArrayFormat, schemaToArray} from '../util';
 
 export class TimelinePlugin extends BasePlugin {

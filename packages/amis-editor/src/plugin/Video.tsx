@@ -1,9 +1,12 @@
-import {registerEditorPlugin, tipedLabel} from 'amis-editor-core';
-import {BasePlugin} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
-import {JSONPipeOut} from 'amis-editor-core';
-import {mockValue} from 'amis-editor-core';
-import {RendererPluginEvent, BaseEventContext} from 'amis-editor-core';
+import {registerEditorPlugin, tipedLabel} from '@amis-next/amis-editor-core';
+import {BasePlugin} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
+import {JSONPipeOut} from '@amis-next/amis-editor-core';
+import {mockValue} from '@amis-next/amis-editor-core';
+import {
+  RendererPluginEvent,
+  BaseEventContext
+} from '@amis-next/amis-editor-core';
 import {getEventControlConfig} from '../renderer/event-control/helper';
 export class VideoPlugin extends BasePlugin {
   static id = 'VideoPlugin';

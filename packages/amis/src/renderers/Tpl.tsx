@@ -6,15 +6,15 @@ import {
   RendererProps,
   CustomStyle,
   setThemeClassName
-} from 'amis-core';
-import {filter, asyncFilter, TestIdBuilder} from 'amis-core';
+} from '@amis-next/amis-core';
+import {filter, asyncFilter, TestIdBuilder} from '@amis-next/amis-core';
 import isEmpty from 'lodash/isEmpty';
-import {anyChanged, getPropValue} from 'amis-core';
-import {escapeHtml} from 'amis-core';
+import {anyChanged, getPropValue} from '@amis-next/amis-core';
+import {escapeHtml} from '@amis-next/amis-core';
 import {BaseSchema, SchemaTpl} from '../Schema';
-import {BadgeObject, withBadge} from 'amis-ui';
-import {buildStyle} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
+import {BadgeObject, withBadge} from '@amis-next/amis-ui';
+import {buildStyle} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * tpl 渲染器

@@ -10,21 +10,21 @@ import uniq from 'lodash/uniq';
 import omit from 'lodash/omit';
 import intersection from 'lodash/intersection';
 import isFunction from 'lodash/isFunction';
-import {isObject} from 'amis-core';
-import {toast} from 'amis';
+import {isObject} from '@amis-next/amis-core';
+import {toast} from '@amis-next/amis';
 import {
   getSchemaTpl,
   tipedLabel,
   generateNodeId,
   JSONPipeOut
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {DSBuilder, registerDSBuilder} from './DSBuilder';
 import {FormOperatorMap, DSFeatureEnum, DSFeature} from './constants';
 import {traverseSchemaDeep, displayType2inputType} from './utils';
 
-import type {ColumnSchema} from 'amis/lib/renderers/Table2';
-import type {EditorNodeType} from 'amis-editor-core';
-import type {ButtonSchema} from 'amis';
+import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2';
+import type {EditorNodeType} from '@amis-next/amis-editor-core';
+import type {ButtonSchema} from '@amis-next/amis';
 import type {
   DSRendererType,
   DSFeatureType,

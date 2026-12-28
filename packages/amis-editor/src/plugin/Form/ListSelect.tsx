@@ -7,13 +7,13 @@ import {
   BasePlugin,
   BaseEventContext,
   diff
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import type {
   EditorManager,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
-import type {Schema} from 'amis';
+} from '@amis-next/amis-editor-core';
+import type {Schema} from '@amis-next/amis';
 import {formItemControl} from '../../component/BaseControl';
 import {
   resolveOptionEventDataSchame,

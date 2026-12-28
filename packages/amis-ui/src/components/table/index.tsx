@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import find from 'lodash/find';
 import isEqual from 'lodash/isEqual';
 import debounce from 'lodash/debounce';
@@ -22,10 +22,10 @@ import {
   offset,
   getScrollParent,
   position
-} from 'amis-core';
-import {resizeSensor} from 'amis-core';
-import {getStyleNumber} from 'amis-core';
-import {filterTree} from 'amis-core';
+} from '@amis-next/amis-core';
+import {resizeSensor} from '@amis-next/amis-core';
+import {getStyleNumber} from '@amis-next/amis-core';
+import {filterTree} from '@amis-next/amis-core';
 
 import Spinner, {SpinnerExtraProps} from '../Spinner';
 import ItemActionsWrapper from './ItemActionsWrapper';
@@ -43,7 +43,7 @@ import {
   getSortData
 } from './util';
 
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface ColumnProps {
   title: string | React.ReactNode | Function;

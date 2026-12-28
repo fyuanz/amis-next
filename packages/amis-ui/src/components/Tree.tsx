@@ -31,12 +31,12 @@ import {
   TestIdBuilder,
   resizeSensor,
   calculateHeight
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {Option, Options, value2array} from './Select';
-import {themeable, ThemeProps, highlight} from 'amis-core';
+import {themeable, ThemeProps, highlight} from '@amis-next/amis-core';
 import {Icon} from './icons';
 import Checkbox from './Checkbox';
-import {LocaleProps, localeable} from 'amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import Spinner, {SpinnerExtraProps} from './Spinner';
 import {ItemRenderStates} from './Selection';
 import VirtualList from './virtual-list';

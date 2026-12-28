@@ -1,5 +1,5 @@
 {
-  "name": "amis-editor-core",
+  "name": "@amis-next/amis-editor-core",
   "version": "6.13.0",
   "description": "amis 可视化编辑器",
   "main": "lib/index.js",
@@ -47,7 +47,7 @@
     "static"
   ],
   "dependencies": {
-    "amis-theme-editor-helper": "*",
+    "@amis-next/amis-theme-editor-helper": "*",
     "axios": "0.21.1",
     "deep-diff": "1.0.2",
     "json-ast-comments": "^1.1.0",
@@ -112,11 +112,11 @@
     "typescript": "^5.8.3"
   },
   "peerDependencies": {
-    "amis": "*",
-    "amis-core": "*",
-    "amis-formula": "*",
-    "amis-theme-editor-helper": "*",
-    "amis-ui": "*",
+    "@amis-next/amis": "*",
+    "@amis-next/amis-core": "*",
+    "@amis-next/amis-formula": "*",
+    "@amis-next/amis-theme-editor-helper": "*",
+    "@amis-next/amis-ui": "*",
     "i18n-runtime": "1.0.10",
     "react": ">=16.8.6",
     "react-dom": ">=16.8.6"

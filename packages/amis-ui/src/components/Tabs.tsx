@@ -12,17 +12,17 @@ import {
   Schema,
   filter,
   TestIdBuilder
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import Transition, {ENTERED, ENTERING} from 'react-transition-group/Transition';
-import {themeable, ThemeProps, noop} from 'amis-core';
-import {uncontrollable} from 'amis-core';
-import {isObjectShallowModified} from 'amis-core';
-import {autobind, guid} from 'amis-core';
+import {themeable, ThemeProps, noop} from '@amis-next/amis-core';
+import {uncontrollable} from '@amis-next/amis-core';
+import {isObjectShallowModified} from '@amis-next/amis-core';
+import {autobind, guid} from '@amis-next/amis-core';
 import {Icon} from './icons';
 import debounce from 'lodash/debounce';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import TooltipWrapper from './TooltipWrapper';
-import {resizeSensor} from 'amis-core';
+import {resizeSensor} from '@amis-next/amis-core';
 import PopOverContainer from './PopOverContainer';
 
 import Sortable from 'sortablejs';

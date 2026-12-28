@@ -1,15 +1,15 @@
 import React, {Suspense} from 'react';
 import cx from 'classnames';
 
-import {FormItem, FormControlProps, AMISFormItem} from 'amis-core';
-import type {PresetColor} from 'amis-ui';
-import {isMobile} from 'amis-core';
+import {FormItem, FormControlProps, AMISFormItem} from '@amis-next/amis-core';
+import type {PresetColor} from '@amis-next/amis-ui';
+import {isMobile} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 
 // todo amis-ui 里面组件直接改成按需加载
 export const ColorPicker = React.lazy(
-  () => import('amis-ui/lib/components/ColorPicker')
+  () => import('@amis-next/amis-ui/lib/components/ColorPicker')
 );
 
 /**

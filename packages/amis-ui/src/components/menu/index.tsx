@@ -20,8 +20,8 @@ import {
   findTree,
   getTreeAncestors,
   TestIdBuilder
-} from 'amis-core';
-import {ClassNamesFn, themeable} from 'amis-core';
+} from '@amis-next/amis-core';
+import {ClassNamesFn, themeable} from '@amis-next/amis-core';
 
 import {Icon} from '../icons';
 import {BadgeObject} from '../Badge';

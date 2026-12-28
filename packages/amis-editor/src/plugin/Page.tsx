@@ -1,22 +1,25 @@
-import {ContainerWrapper, JSONPipeOut} from 'amis-editor-core';
-import {registerEditorPlugin} from 'amis-editor-core';
+import {ContainerWrapper, JSONPipeOut} from '@amis-next/amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
   getSchemaTpl,
   defaultValue
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   getEventControlConfig,
   getActionCommonProps
 } from '../renderer/event-control/helper';
-import {RendererPluginAction, RendererPluginEvent} from 'amis-editor-core';
-import type {SchemaObject} from 'amis';
-import {tipedLabel} from 'amis-editor-core';
-import {jsonToJsonSchema, EditorNodeType} from 'amis-editor-core';
+import {
+  RendererPluginAction,
+  RendererPluginEvent
+} from '@amis-next/amis-editor-core';
+import type {SchemaObject} from '@amis-next/amis';
+import {tipedLabel} from '@amis-next/amis-editor-core';
+import {jsonToJsonSchema, EditorNodeType} from '@amis-next/amis-editor-core';
 import omit from 'lodash/omit';
 import {generateId} from '../util';
-import {InlineEditableElement} from 'amis-editor-core';
+import {InlineEditableElement} from '@amis-next/amis-editor-core';
 
 export class PagePlugin extends BasePlugin {
   static id = 'PagePlugin';

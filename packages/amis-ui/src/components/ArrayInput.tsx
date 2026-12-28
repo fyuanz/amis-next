@@ -1,13 +1,13 @@
 import React from 'react';
-import {ThemeProps, themeable} from 'amis-core';
-import {LocaleProps, localeable} from 'amis-core';
+import {ThemeProps, themeable} from '@amis-next/amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import InputBox from './InputBox';
 import {Icon} from './icons';
 import Button from './Button';
-import {autobind, guid} from 'amis-core';
-import {uncontrollable} from 'amis-core';
+import {autobind, guid} from '@amis-next/amis-core';
+import {uncontrollable} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 
 export interface ArrayInputProps extends ThemeProps, LocaleProps {
   value?: Array<any>;

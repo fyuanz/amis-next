@@ -8,14 +8,14 @@ import {
   CustomStyle,
   setThemeClassName,
   AMISSchemaBase
-} from 'amis-core';
-import {filter} from 'amis-core';
-import {autobind, createObject} from 'amis-core';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import {buildApi, isApiOutdated} from 'amis-core';
+} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {autobind, createObject} from '@amis-next/amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import {buildApi, isApiOutdated} from '@amis-next/amis-core';
 import {BaseSchema, SchemaUrlPath} from '../Schema';
 import {ActionSchema} from './Action';
-import {dataMapping, resolveVariableAndFilter} from 'amis-core';
+import {dataMapping, resolveVariableAndFilter} from '@amis-next/amis-core';
 
 /**
  * IFrame 渲染器

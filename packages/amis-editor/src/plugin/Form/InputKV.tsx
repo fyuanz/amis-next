@@ -10,7 +10,7 @@ import {
   getI18nEnabled,
   BaseEventContext,
   BasePlugin
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {getActionCommonProps} from '../../renderer/event-control/helper';
 export class KVControlPlugin extends BasePlugin {
   static id = 'KVControlPlugin';

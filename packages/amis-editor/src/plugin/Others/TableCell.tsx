@@ -1,11 +1,11 @@
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import React from 'react';
 import get from 'lodash/get';
 import {
   getI18nEnabled,
   registerEditorPlugin,
   tipedLabel
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   BasePlugin,
   BasicRendererInfo,
@@ -13,9 +13,9 @@ import {
   RendererInfoResolveEventContext,
   ReplaceEventContext,
   PluginEvent
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {getVariable, RendererProps} from 'amis-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {getVariable, RendererProps} from '@amis-next/amis-core';
 
 export class TableCellPlugin extends BasePlugin {
   static id = 'TableCellPlugin';

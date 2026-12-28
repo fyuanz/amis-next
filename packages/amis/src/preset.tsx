@@ -5,11 +5,11 @@ import {
   render,
   themeable,
   ThemeProps
-} from 'amis-core';
-import {HTMLFilterContext, ImageGallery} from 'amis-ui';
-import {setRenderSchemaFn} from 'amis-ui/lib/components/Alert';
-import {alert, confirm} from 'amis-ui/lib/components/Alert';
-import {toast} from 'amis-ui/lib/components/Toast';
+} from '@amis-next/amis-core';
+import {HTMLFilterContext, ImageGallery} from '@amis-next/amis-ui';
+import {setRenderSchemaFn} from '@amis-next/amis-ui/lib/components/Alert';
+import {alert, confirm} from '@amis-next/amis-ui/lib/components/Alert';
+import {toast} from '@amis-next/amis-ui/lib/components/Toast';
 import React from 'react';
 
 extendDefaultEnv({

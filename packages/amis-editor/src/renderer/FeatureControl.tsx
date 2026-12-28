@@ -3,15 +3,21 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
 import cx from 'classnames';
 import cloneDeep from 'lodash/cloneDeep';
 import remove from 'lodash/remove';
 import isPlainObject from 'lodash/isPlainObject';
-import {FormItem, Button, Icon, FormControlProps, autobind} from 'amis';
-import {Checkbox} from 'amis-ui';
-import {evalExpression} from 'amis-core';
+import {
+  FormItem,
+  Button,
+  Icon,
+  FormControlProps,
+  autobind
+} from '@amis-next/amis';
+import {Checkbox} from '@amis-next/amis-ui';
+import {evalExpression} from '@amis-next/amis-core';
 import {GoConfigControl} from './GoConfigControl';
 
 const klass = 'ae-FeatureControl';

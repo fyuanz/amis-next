@@ -8,8 +8,8 @@ import {
   RendererProps,
   resolveEventData,
   setThemeClassName
-} from 'amis-core';
-import {ActionObject, isGlobalVarExpression} from 'amis-core';
+} from '@amis-next/amis-core';
+import {ActionObject, isGlobalVarExpression} from '@amis-next/amis-core';
 import find from 'lodash/find';
 import {
   isVisible,
@@ -21,9 +21,9 @@ import {
   isObjectShallowModified,
   BaseSchemaWithoutType,
   AMISSchemaCollection
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import findIndex from 'lodash/findIndex';
-import {Tabs as CTabs, Tab} from 'amis-ui';
+import {Tabs as CTabs, Tab} from '@amis-next/amis-ui';
 import {
   BaseSchema,
   AMISClassName,
@@ -32,12 +32,12 @@ import {
   SchemaObject
 } from '../Schema';
 import {ActionSchema} from './Action';
-import {filter} from 'amis-core';
-import {resolveVariableAndFilter} from 'amis-core';
-import {FormHorizontal} from 'amis-core';
-import {str2AsyncFunction} from 'amis-core';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import type {TabsMode} from 'amis-ui/lib/components/Tabs';
+import {filter} from '@amis-next/amis-core';
+import {resolveVariableAndFilter} from '@amis-next/amis-core';
+import {FormHorizontal} from '@amis-next/amis-core';
+import {str2AsyncFunction} from '@amis-next/amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import type {TabsMode} from '@amis-next/amis-ui/lib/components/Tabs';
 import isNaN from 'lodash/isNaN';
 import debounce from 'lodash/debounce';
 

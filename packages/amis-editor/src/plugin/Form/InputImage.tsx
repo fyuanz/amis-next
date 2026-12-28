@@ -7,7 +7,7 @@ import {
   BaseEventContext,
   registerEditorPlugin,
   tipedLabel
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   getEventControlConfig,
   getActionCommonProps

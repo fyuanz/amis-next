@@ -6,8 +6,8 @@ import {
   tipedLabel,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
-import type {BaseEventContext} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import type {BaseEventContext} from '@amis-next/amis-editor-core';
 import {ValidatorTag} from '../../validator';
 import {
   getEventControlConfig,

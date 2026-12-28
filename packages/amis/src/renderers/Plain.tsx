@@ -1,10 +1,15 @@
 import React from 'react';
-import {autobind, createObject, Renderer, RendererProps} from 'amis-core';
-import {filter} from 'amis-core';
+import {
+  autobind,
+  createObject,
+  Renderer,
+  RendererProps
+} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
 import cx from 'classnames';
 import {BaseSchema, SchemaTpl} from '../Schema';
-import {getPropValue} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
+import {getPropValue} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * Plain 纯文本渲染器

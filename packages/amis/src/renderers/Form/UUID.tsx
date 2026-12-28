@@ -1,6 +1,10 @@
 import React from 'react';
-import {AMISFormItem, uuidv4} from 'amis-core';
-import {FormItem, FormControlProps, FormBaseControl} from 'amis-core';
+import {AMISFormItem, uuidv4} from '@amis-next/amis-core';
+import {
+  FormItem,
+  FormControlProps,
+  FormBaseControl
+} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
 
 /**

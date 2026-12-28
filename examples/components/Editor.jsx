@@ -1,7 +1,7 @@
 import React from 'react';
-import {Editor} from 'amis-ui';
-import {Switch} from 'amis-ui';
-import {Button} from 'amis-ui';
+import {Editor} from '@amis-next/amis-ui';
+import {Switch} from '@amis-next/amis-ui';
+import {Button} from '@amis-next/amis-ui';
 import schema from './Form/Test';
 import Portal from 'react-overlays/Portal';
 

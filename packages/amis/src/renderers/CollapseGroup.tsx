@@ -10,9 +10,9 @@ import {
   CustomStyle,
   AMISSchemaCollection,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema, SchemaObject} from '../Schema';
-import {CollapseGroup} from 'amis-ui';
+import {CollapseGroup} from '@amis-next/amis-ui';
 import cx from 'classnames';
 
 /**

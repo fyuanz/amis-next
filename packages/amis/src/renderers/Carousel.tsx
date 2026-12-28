@@ -10,8 +10,8 @@ import {
   Renderer,
   RendererProps,
   setThemeClassName
-} from 'amis-core';
-import {resolveVariableAndFilter} from 'amis-core';
+} from '@amis-next/amis-core';
+import {resolveVariableAndFilter} from '@amis-next/amis-core';
 import {
   autobind,
   createObject,
@@ -19,13 +19,13 @@ import {
   isArrayChildrenModified,
   getPropValue,
   CustomStyle
-} from 'amis-core';
-import {ActionObject, AMISSchemaCollection} from 'amis-core';
-import {Icon} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {ActionObject, AMISSchemaCollection} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import {BaseSchema, SchemaName} from '../Schema';
-import {Html} from 'amis-ui';
+import {Html} from '@amis-next/amis-ui';
 import Image from '../renderers/Image';
-import {ScopedContext, IScopedContext} from 'amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
 
 /**
  * 轮播图组件，用于图片或内容的轮播展示。支持自动播放、指示器、切换动画等。

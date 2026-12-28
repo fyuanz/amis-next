@@ -1,6 +1,6 @@
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import React from 'react';
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -10,14 +10,18 @@ import {
   RendererJSONSchemaResolveEventContext,
   VRendererConfig,
   ResizeMoveEventContext
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {EditorNodeType} from 'amis-editor-core';
-import {Schema} from 'amis';
-import {VRenderer} from 'amis-editor-core';
-import {RegionWrapper as Region} from 'amis-editor-core';
-import {JSONChangeInArray, JSONPipeIn, repeatArray} from 'amis-editor-core';
-import {Icon} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {EditorNodeType} from '@amis-next/amis-editor-core';
+import {Schema} from '@amis-next/amis';
+import {VRenderer} from '@amis-next/amis-editor-core';
+import {RegionWrapper as Region} from '@amis-next/amis-editor-core';
+import {
+  JSONChangeInArray,
+  JSONPipeIn,
+  repeatArray
+} from '@amis-next/amis-editor-core';
+import {Icon} from '@amis-next/amis-editor-core';
 
 export class HBoxPlugin extends BasePlugin {
   static id = 'HBoxPlugin';

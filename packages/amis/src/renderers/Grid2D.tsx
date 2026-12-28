@@ -1,9 +1,9 @@
 import React from 'react';
-import {Renderer, RendererProps} from 'amis-core';
-import {Api, SchemaNode, Schema, ActionObject} from 'amis-core';
-import {isVisible} from 'amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {Api, SchemaNode, Schema, ActionObject} from '@amis-next/amis-core';
+import {isVisible} from '@amis-next/amis-core';
 import {BaseSchema, SchemaObject} from '../Schema';
-import {AMISSchemaBase} from 'amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 export type GridObject = {
   /**

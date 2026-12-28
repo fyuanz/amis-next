@@ -9,8 +9,8 @@ import {
   BaseEventContext,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
-import type {Schema, SchemaType} from 'amis';
+} from '@amis-next/amis-editor-core';
+import type {Schema, SchemaType} from '@amis-next/amis';
 import {ValidatorTag} from '../../validator';
 import {
   getEventControlConfig,

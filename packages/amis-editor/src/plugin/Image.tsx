@@ -3,16 +3,20 @@ import {
   RendererPluginEvent,
   getI18nEnabled,
   registerEditorPlugin
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   ActiveEventContext,
   BaseEventContext,
   BasePlugin,
   PluginEvent,
   ResizeMoveEventContext
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl, tipedLabel} from 'amis-editor-core';
-import {mockValue} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  tipedLabel
+} from '@amis-next/amis-editor-core';
+import {mockValue} from '@amis-next/amis-editor-core';
 import {
   buildLinkActionDesc,
   getArgsWrapper,

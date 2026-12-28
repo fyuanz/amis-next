@@ -1,7 +1,11 @@
 import React from 'react';
-import {Renderer, RendererProps, AMISSchemaCollection} from 'amis-core';
-import {buildStyle} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
+import {
+  Renderer,
+  RendererProps,
+  AMISSchemaCollection
+} from '@amis-next/amis-core';
+import {buildStyle} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * Wrapper 容器渲染器。

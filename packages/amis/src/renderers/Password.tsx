@@ -2,9 +2,14 @@
  * @file Password
  */
 import React from 'react';
-import {AMISSchemaBase, autobind, Renderer, RendererProps} from 'amis-core';
+import {
+  AMISSchemaBase,
+  autobind,
+  Renderer,
+  RendererProps
+} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
-import {Icon} from 'amis-ui';
+import {Icon} from '@amis-next/amis-ui';
 
 /**
  * Password

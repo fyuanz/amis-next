@@ -1,6 +1,6 @@
-import {registerEditorPlugin, tipedLabel} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+import {registerEditorPlugin, tipedLabel} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 
 const dateFormatOptions = [
   {

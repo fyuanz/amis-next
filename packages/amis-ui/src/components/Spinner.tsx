@@ -7,7 +7,7 @@
 
 import React from 'react';
 import ReactDOM from 'react-dom';
-import {themeable, ThemeProps} from 'amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
 import Transition, {ENTERED, ENTERING} from 'react-transition-group/Transition';
 import {Icon, hasIcon} from './icons';
 import {types} from 'mobx-state-tree';

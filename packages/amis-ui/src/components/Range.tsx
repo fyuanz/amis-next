@@ -10,15 +10,15 @@ import isString from 'lodash/isString';
 import difference from 'lodash/difference';
 import React from 'react';
 import TooltipWrapper from './TooltipWrapper';
-import {uncontrollable} from 'amis-core';
+import {uncontrollable} from '@amis-next/amis-core';
 
-import {Overlay} from 'amis-core';
-import type {ThemeProps} from 'amis-core';
-import {themeable} from 'amis-core';
-import {autobind, camel} from 'amis-core';
-import {stripNumber} from 'amis-core';
-import {safeAdd, safeSub} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import type {ThemeProps} from '@amis-next/amis-core';
+import {themeable} from '@amis-next/amis-core';
+import {autobind, camel} from '@amis-next/amis-core';
+import {stripNumber} from '@amis-next/amis-core';
+import {safeAdd, safeSub} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {Icon} from './icons';
 
 type MarksType = {

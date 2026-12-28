@@ -1,6 +1,6 @@
 import React from 'react';
 import cx from 'classnames';
-import {Radios} from 'amis-ui';
+import {Radios} from '@amis-next/amis-ui';
 import {
   OptionsControl,
   OptionsControlProps,
@@ -13,12 +13,12 @@ import {
   CustomStyle,
   formateCheckThemeCss,
   AMISFormItemWithOptions
-} from 'amis-core';
-import {autobind, isEmpty, createObject} from 'amis-core';
-import {ActionObject} from 'amis-core';
+} from '@amis-next/amis-core';
+import {autobind, isEmpty, createObject} from '@amis-next/amis-core';
+import {ActionObject} from '@amis-next/amis-core';
 import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
-import {filter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
 
 /**
  * Radio 单选框。

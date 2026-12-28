@@ -1,9 +1,9 @@
 /**
  * @file 面包屑
  */
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
 
 export class BreadcrumbPlugin extends BasePlugin {
   static id = 'BreadcrumbPlugin';

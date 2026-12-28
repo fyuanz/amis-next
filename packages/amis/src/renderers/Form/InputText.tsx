@@ -21,14 +21,20 @@ import {
   ucFirst,
   isEffectiveApi,
   getVariable
-} from 'amis-core';
-import {Icon, SpinnerExtraProps, Input, Spinner, OverflowTpl} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {
+  Icon,
+  SpinnerExtraProps,
+  Input,
+  Spinner,
+  OverflowTpl
+} from '@amis-next/amis-ui';
 import {ActionSchema} from '../Action';
 import {FormOptionsSchema, SchemaApi, SchemaObject} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 
-import type {AMISFormItemWithOptions, Option} from 'amis-core';
-import type {ListenerAction} from 'amis-core';
+import type {AMISFormItemWithOptions, Option} from '@amis-next/amis-core';
+import type {ListenerAction} from '@amis-next/amis-core';
 
 // declare function matchSorter(items:Array<any>, input:any, options:any): Array<any>;
 
@@ -139,7 +145,7 @@ export type InputTextRendererEvent =
   | 'enter';
 
 export interface TextProps extends OptionsControlProps, SpinnerExtraProps {
-  placeholder?: string | { [propName: string]: string; };
+  placeholder?: string | {[propName: string]: string};
   addOn?: ActionObject & {
     position?: 'left' | 'right';
     label?: string;

@@ -1,13 +1,13 @@
 import React from 'react';
-import {themeable, ClassNamesFn, ThemeProps} from 'amis-core';
-import {Overlay} from 'amis-core';
-import {PopOver} from 'amis-core';
+import {themeable, ClassNamesFn, ThemeProps} from '@amis-next/amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
 import {Icon} from './icons';
-import {autobind} from 'amis-core';
+import {autobind} from '@amis-next/amis-core';
 import Alert2 from './Alert2';
 import BaiduMapPicker from './BaiduMapPicker';
 import GaodeMapPicker from './GaodeMapPicker';
-import {LocaleProps, localeable} from 'amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import PopUp from './PopUp';
 
 export interface LocationProps extends ThemeProps, LocaleProps {

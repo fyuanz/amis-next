@@ -3,9 +3,9 @@ import {createRoot} from 'react-dom/client';
 import type {Root} from 'react-dom/client';
 import memoize from 'lodash/memoize';
 import isString from 'lodash/isString';
-import {AMISSchemaBase, Renderer, RendererProps} from 'amis-core';
+import {AMISSchemaBase, Renderer, RendererProps} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
-import {FormControlProps} from 'amis-core';
+import {FormControlProps} from '@amis-next/amis-core';
 import isEqual from 'lodash/isEqual';
 
 /**

@@ -2,11 +2,15 @@ import React from 'react';
 import mergeWith from 'lodash/mergeWith';
 import cloneDeep from 'lodash/cloneDeep';
 import cx from 'classnames';
-import {FormItem, Icon} from 'amis';
-import {Input, PickerContainer, Spinner} from 'amis-ui';
+import {FormItem, Icon} from '@amis-next/amis';
+import {Input, PickerContainer, Spinner} from '@amis-next/amis-ui';
 
 import {getEnv} from 'mobx-state-tree';
-import {normalizeApi, isEffectiveApi, isApiOutdated} from 'amis-core';
+import {
+  normalizeApi,
+  isEffectiveApi,
+  isApiOutdated
+} from '@amis-next/amis-core';
 
 import {
   isObject,
@@ -15,12 +19,15 @@ import {
   tipedLabel,
   anyChanged,
   getSchemaTpl
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 
-import type {SchemaObject, SchemaApi} from 'amis';
-import type {Api, AMISButtonSchema} from 'amis';
-import type {AMISSchemaCollection, FormControlProps} from 'amis-core';
-import type {ActionSchema} from 'amis';
+import type {SchemaObject, SchemaApi} from '@amis-next/amis';
+import type {Api, AMISButtonSchema} from '@amis-next/amis';
+import type {
+  AMISSchemaCollection,
+  FormControlProps
+} from '@amis-next/amis-core';
+import type {ActionSchema} from '@amis-next/amis';
 import debounce from 'lodash/debounce';
 
 export type ApiObject = Api & {

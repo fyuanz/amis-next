@@ -1,6 +1,13 @@
-import {registerEditorPlugin, translateSchema} from 'amis-editor-core';
-import {BasePlugin, RegionConfig, BaseEventContext} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
+import {
+  registerEditorPlugin,
+  translateSchema
+} from '@amis-next/amis-editor-core';
+import {
+  BasePlugin,
+  RegionConfig,
+  BaseEventContext
+} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
 
 import {
   BUTTON_DEFAULT_ACTION,

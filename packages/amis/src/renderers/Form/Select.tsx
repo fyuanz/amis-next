@@ -21,14 +21,19 @@ import {
   setThemeClassName,
   AMISFormItemWithOptions,
   AMISSpinnerConfig
-} from 'amis-core';
-import {TransferDropDown, Spinner, Select, SpinnerExtraProps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {
+  TransferDropDown,
+  Spinner,
+  Select,
+  SpinnerExtraProps
+} from '@amis-next/amis-ui';
 import {FormOptionsSchema, SchemaApi} from '../../Schema';
 import {BaseTransferRenderer, AMISTransferSchema} from './Transfer';
 import {supportStatic} from './StaticHoc';
 
 import type {AMISClassName} from '../../Schema';
-import type {TooltipObject} from 'amis-ui/lib/components/TooltipWrapper';
+import type {TooltipObject} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
 
 /**
  * 下拉选择框，支持单选/多选、异步加载选项、搜索过滤等功能。

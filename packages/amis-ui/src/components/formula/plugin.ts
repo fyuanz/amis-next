@@ -3,9 +3,9 @@
  */
 
 import type CodeMirror from 'codemirror';
-import {findTree} from 'amis-core';
+import {findTree} from '@amis-next/amis-core';
 import {FuncGroup, VariableItem} from './CodeEditor';
-import {parse} from 'amis-formula';
+import {parse} from '@amis-next/amis-formula';
 import debounce from 'lodash/debounce';
 
 export function editorFactory(

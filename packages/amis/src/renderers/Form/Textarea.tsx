@@ -7,9 +7,9 @@ import {
   getVariable,
   CustomStyle,
   setThemeClassName
-} from 'amis-core';
-import {Textarea} from 'amis-ui';
-import type {AMISFormItem, ListenerAction} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Textarea} from '@amis-next/amis-ui';
+import type {AMISFormItem, ListenerAction} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 import cx from 'classnames';

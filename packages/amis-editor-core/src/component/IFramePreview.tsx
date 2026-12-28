@@ -10,7 +10,7 @@ import {
   findTree,
   render,
   resizeSensor
-} from 'amis';
+} from '@amis-next/amis';
 import {isAlive} from 'mobx-state-tree';
 
 /**

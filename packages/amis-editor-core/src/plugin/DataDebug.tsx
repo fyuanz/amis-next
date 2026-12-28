@@ -1,7 +1,7 @@
 import {registerEditorPlugin} from '../manager';
 import {BaseEventContext, BasePlugin, BasicToolbarItem} from '../plugin';
 import React from 'react';
-import {importLazyComponent} from 'amis-core';
+import {importLazyComponent} from '@amis-next/amis-core';
 export const JsonView = React.lazy(() =>
   import('react-json-view').then(importLazyComponent)
 );

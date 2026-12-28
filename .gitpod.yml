@@ -16,7 +16,7 @@ tasks:
   - name: SDK
     command: |
       npm i
-      npm run build --workspace amis --workspace amis-ui
+      npm run build --workspace @amis-next/amis --workspace @amis-next/amis-ui
       npx -y serve packages/amis/
   - name: Amis
     command: |

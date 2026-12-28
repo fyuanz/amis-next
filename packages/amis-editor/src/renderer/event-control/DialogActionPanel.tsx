@@ -11,10 +11,15 @@ import {
   getVariables,
   modalsToDefinitions,
   patchDiff
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import React from 'react';
 import {observer} from 'mobx-react';
-import {JSONTraverse, JSONValueMap, RendererProps, guid} from 'amis-core';
+import {
+  JSONTraverse,
+  JSONValueMap,
+  RendererProps,
+  guid
+} from '@amis-next/amis-core';
 import {
   Button,
   FormField,
@@ -22,8 +27,8 @@ import {
   InputJSONSchema,
   Select,
   Switch
-} from 'amis-ui';
-import type {EditorModalBody} from 'amis-editor-core/lib/store/editor';
+} from '@amis-next/amis-ui';
+import type {EditorModalBody} from '@amis-next/amis-editor-core/lib/store/editor';
 
 export interface DialogActionPanelProps extends RendererProps {
   manager: EditorManager;

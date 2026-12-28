@@ -1,41 +1,40 @@
-<div align="center">
-  <p>
-    <img width="284" src="https://github.com/baidu/amis/raw/master/examples/static/logo.png">
-  </p>
+# amis-next
 
-[文档（国内）](https://aisuda.bce.baidu.com/amis/) |
-[文档（国外）](https://baidu.github.io/amis/) |
-[可视化编辑器](https://aisuda.github.io/amis-editor-demo/) |
-[amis-admin](https://github.com/aisuda/amis-admin) |
-[爱速搭](https://aisuda.baidu.com/)
+amis-next 是 [baidu/amis](https://github.com/baidu/amis)（Apache License 2.0）的**非官方**延续分支，
+与百度 / 爱速搭无任何关联，也不代表官方；不做推广、不主张商标、不盈利，仅做维护性更新
+（React 19、Vite 8、monaco-editor 0.57 等）。
 
-</div>
+原 amis 的著作权归百度所有，本仓库保留原版权声明并继续按 Apache-2.0 分发；改动见 git 历史与 `docs/dev/changes/`。
 
-<div align="center">
-  如流群：3395342 |
-  如流群2：5511067|
-</div>
+## 安装
 
-<div align="center">
+```bash
+npm i @amis-next/amis
+# 可视化编辑器
+npm i @amis-next/amis-editor
+```
 
-![build](https://img.shields.io/github/actions/workflow/status/baidu/amis/gh-pages.yml)
-![license](https://img.shields.io/github/license/baidu/amis.svg)
-![version](https://img.shields.io/npm/v/amis)
-![language](https://img.shields.io/github/languages/top/baidu/amis)
-[![codecov](https://codecov.io/gh/baidu/amis/branch/master/graph/badge.svg?token=9LwimHGoE5)](https://codecov.io/gh/baidu/amis)
-![last](https://img.shields.io/github/last-commit/baidu/amis.svg)
+包统一发布在 `@amis-next` scope 下，后缀与原包名一致：
 
-</div>
+| 原包 | 本仓库 |
+| --- | --- |
+| `amis` | `@amis-next/amis` |
+| `amis-core` | `@amis-next/amis-core` |
+| `amis-ui` | `@amis-next/amis-ui` |
+| `amis-formula` | `@amis-next/amis-formula` |
+| `amis-editor` | `@amis-next/amis-editor` |
+| `amis-editor-core` | `@amis-next/amis-editor-core` |
+| `amis-theme-editor-helper` | `@amis-next/amis-theme-editor-helper` |
 
-前端低代码框架，通过 JSON 配置就能生成各种后台页面，极大减少开发成本，甚至可以不需要了解前端。
+从 amis 迁移：把 import 里的 `'amis'` / `'amis-core'` / `'amis-ui'` 等换成 `'@amis-next/…'`，API 不变。
+详见 `docs/dev/migrations/`。
 
 ## 开发指南
 
-以下是参与开发 amis 才需要看的，使用请看前面的文档。
+以下是参与开发 amis-next 才需要看的。
 
-> 如果 github 下载慢可以使用 [gitee](https://gitee.com/baidu/amis) 上的镜像。
 
-推荐使用 node 12/14/16。npm 7+， 因为用到了 workspaces 功能。
+推荐 Node 20+（CI 使用 20.x）；npm 7+（用到了 workspaces）。
 
 ```bash
 # 安装项目 npm 依赖，在 node 12 下会有报错但不影响正常使用。
@@ -63,7 +62,7 @@ npm test --workspaces
 
 # 测试某个用例
 # <spec-name>为用例名称，比如inputImage
-npm test --workspace amis -- -t <spec-name>
+npm test --workspace @amis-next/amis -- -t <spec-name>
 
 # 运行某个单测文件
 ./node_modules/.bin/jest packages/amis/__tests__/renderers/Form/buttonToolBar.test.tsx

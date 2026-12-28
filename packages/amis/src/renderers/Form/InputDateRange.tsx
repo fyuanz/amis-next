@@ -5,16 +5,16 @@ import {
   FormBaseControl,
   resolveEventData,
   getVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {filterDate, parseDuration} from 'amis-core';
-import {DateRangePicker} from 'amis-ui';
-import {isMobile, createObject, autobind} from 'amis-core';
-import {ActionObject} from 'amis-core';
-import type {ShortCuts} from 'amis-ui/lib/components/DatePicker';
+import {filterDate, parseDuration} from '@amis-next/amis-core';
+import {DateRangePicker} from '@amis-next/amis-ui';
+import {isMobile, createObject, autobind} from '@amis-next/amis-core';
+import {ActionObject} from '@amis-next/amis-core';
+import type {ShortCuts} from '@amis-next/amis-ui/lib/components/DatePicker';
 import {FormBaseControlSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
-import type {AMISFormItem, TestIdBuilder} from 'amis-core';
+import type {AMISFormItem, TestIdBuilder} from '@amis-next/amis-core';
 
 export interface AMISDateRangeSchemaBase extends AMISFormItem {
   /**

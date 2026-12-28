@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {
   ConditionBuilderFields,
   ConditionBuilderFuncs,
@@ -17,7 +17,7 @@ import {
   findTree,
   noop,
   getVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {Icon} from '../icons';
 
 import Expression from './Expression';
@@ -35,7 +35,7 @@ import type {
   AMISExpressionField,
   AMISExpressionComplex,
   TestIdBuilder
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 const option2value = (item: any) => item.value;
 

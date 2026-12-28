@@ -4,8 +4,8 @@
  */
 
 import React from 'react';
-import {TestIdBuilder, ThemeProps, themeable} from 'amis-core';
-import {autobind} from 'amis-core';
+import {TestIdBuilder, ThemeProps, themeable} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
 import Icon from './icons';
 
 const preventEvent = (e: any) => e.stopPropagation();

@@ -1,8 +1,12 @@
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import React from 'react';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin, RegionConfig} from 'amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {
+  BaseEventContext,
+  BasePlugin,
+  RegionConfig
+} from '@amis-next/amis-editor-core';
 import {generateId} from '../../util';
 
 export class FieldSetControlPlugin extends BasePlugin {

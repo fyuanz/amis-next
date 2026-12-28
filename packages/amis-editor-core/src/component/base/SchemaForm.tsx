@@ -10,7 +10,7 @@ import {
   IFormStore,
   render,
   toast
-} from 'amis';
+} from '@amis-next/amis';
 import omit from 'lodash/omit';
 import cx from 'classnames';
 

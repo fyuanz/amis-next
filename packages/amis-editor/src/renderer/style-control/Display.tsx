@@ -6,11 +6,11 @@
 import React from 'react';
 import pick from 'lodash/pick';
 import mapValues from 'lodash/mapValues';
-import {FormItem} from 'amis';
+import {FormItem} from '@amis-next/amis';
 
-import {isObject} from 'amis-editor-core';
+import {isObject} from '@amis-next/amis-editor-core';
 
-import type {FormControlProps} from 'amis-core';
+import type {FormControlProps} from '@amis-next/amis-core';
 import type {PlainObject} from './types';
 
 export interface DisplayProps extends FormControlProps {

@@ -1,6 +1,6 @@
 import React from 'react';
 import xor from 'lodash/xor';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {
   Overlay,
   PopOver,
@@ -15,10 +15,10 @@ import {
   resolveVariableAndFilter,
   noop,
   autobind
-} from 'amis-core';
-import {Checkbox, Icon, SearchBox} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Checkbox, Icon, SearchBox} from '@amis-next/amis-ui';
 
-import type {RendererProps, Option} from 'amis-core';
+import type {RendererProps, Option} from '@amis-next/amis-core';
 import {matchSorter} from 'match-sorter';
 
 export interface QuickFilterConfig {

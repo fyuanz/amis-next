@@ -1,10 +1,10 @@
-import {Button, isObject} from 'amis';
+import {Button, isObject} from '@amis-next/amis';
 import React from 'react';
 import {
   EditorNodeType,
   getI18nEnabled,
   registerEditorPlugin
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -14,9 +14,9 @@ import {
   ContextMenuItem,
   PluginInterface,
   RendererInfoResolveEventContext
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {diff, JSONPipeOut, repeatArray} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {diff, JSONPipeOut, repeatArray} from '@amis-next/amis-editor-core';
 import set from 'lodash/set';
 import {
   schemaArrayFormat,

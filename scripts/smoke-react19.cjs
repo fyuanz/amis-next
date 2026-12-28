@@ -158,8 +158,8 @@ async function mountCase(name, element, expectPattern, waitMs = 500) {
   console.log('amis-ui 产物:', require.resolve('amis-ui'));
   console.log('amis 产物:', require.resolve('amis'));
 
-  const amisUi = require('amis-ui');
-  const amis = require('amis');
+  const amisUi = require('@amis-next/amis-ui');
+  const amis = require('@amis-next/amis');
 
   const {
     Modal,

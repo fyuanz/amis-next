@@ -1,41 +1,40 @@
-<div align="center">
-  <p>
-    <img width="284" src="https://github.com/baidu/amis/raw/master/examples/static/logo.png">
-  </p>
+# amis-next
 
-[Documentation (China)](https://aisuda.bce.baidu.com/amis/) |
-[Documentation (Global)](https://baidu.github.io/amis/) |
-[Visual Editor](https://aisuda.github.io/amis-editor-demo/) |
-[amis-admin](https://github.com/aisuda/amis-admin) |
-[AiSuDa](https://aisuda.baidu.com/)
+**amis-next** is an unofficial continuation fork of [baidu/amis](https://github.com/baidu/amis) (Apache-2.0).
+It is not affiliated with, endorsed by, or connected to Baidu / AiSuDa, and makes no trademark claim.
+It only carries maintenance updates (React 19, Vite 8, monaco-editor 0.57, ...).
 
-</div>
+Original amis copyright belongs to Baidu; the original license and notices are kept.
 
-<div align="center">
-  Ruliu Group: 3395342 |
-  Ruliu Group 2: 5511067 |
-</div>
+## Install
 
-<div align="center">
+```bash
+npm i @amis-next/amis
+# visual editor
+npm i @amis-next/amis-editor
+```
 
-![build](https://img.shields.io/github/actions/workflow/status/baidu/amis/gh-pages.yml)
-![license](https://img.shields.io/github/license/baidu/amis.svg)
-![version](https://img.shields.io/npm/v/amis)
-![language](https://img.shields.io/github/languages/top/baidu/amis)
-[![codecov](https://codecov.io/gh/baidu/amis/branch/master/graph/badge.svg?token=9LwimHGoE5)](https://codecov.io/gh/baidu/amis)
-![last](https://img.shields.io/github/last-commit/baidu/amis.svg)
+All packages are published under the `@amis-next` scope, keeping the original suffix:
 
-</div>
+| Original | This repo |
+| --- | --- |
+| `amis` | `@amis-next/amis` |
+| `amis-core` | `@amis-next/amis-core` |
+| `amis-ui` | `@amis-next/amis-ui` |
+| `amis-formula` | `@amis-next/amis-formula` |
+| `amis-editor` | `@amis-next/amis-editor` |
+| `amis-editor-core` | `@amis-next/amis-editor-core` |
+| `amis-theme-editor-helper` | `@amis-next/amis-theme-editor-helper` |
 
-A low-code front-end framework that allows you to generate various backend pages using JSON configuration, greatly reducing development costs, and even eliminating the need for front-end expertise.
+Migration from amis: replace `'amis'` / `'amis-core'` / `'amis-ui'` imports with `'@amis-next/…'`; the API is unchanged.
+See `docs/dev/migrations/`.
 
 ## Development Guide
 
-The following is for those who want to contribute to the development of amis. For usage, refer to the documentation above.
+The following is for those who want to contribute to amis-next.
 
-> If GitHub downloads are slow, you can use the mirror on [gitee](https://gitee.com/baidu/amis).
 
-Node.js versions 12/14/16 are recommended. Use npm 7+ because the workspaces feature is required.
+Node.js 20+ is recommended (CI uses 20.x). Use npm 7+ (workspaces).
 
 ```bash
 # Install project dependencies. There may be errors with Node.js 12, but they don't affect normal use.
@@ -63,7 +62,7 @@ npm test --workspaces
 
 # Run a specific test case
 # <spec-name> is the name of the test case, e.g., inputImage
-npm test --workspace amis -- -t <spec-name>
+npm test --workspace @amis-next/amis -- -t <spec-name>
 
 # Run a specific test file
 ./node_modules/.bin/jest packages/amis/__tests__/renderers/Form/buttonToolBar.test.tsx

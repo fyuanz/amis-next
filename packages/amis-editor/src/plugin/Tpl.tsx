@@ -2,13 +2,17 @@ import {
   registerEditorPlugin,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl, setSchemaTpl} from 'amis-editor-core';
-import {tipedLabel} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  setSchemaTpl
+} from '@amis-next/amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
 import {getEventControlConfig} from '../renderer/event-control/helper';
 import {ValidatorTag} from '../validator';
-import {InlineEditableElement} from 'amis-editor-core';
+import {InlineEditableElement} from '@amis-next/amis-editor-core';
 
 setSchemaTpl('tpl:content', () =>
   getSchemaTpl('textareaFormulaControl', {

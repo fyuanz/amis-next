@@ -1,7 +1,14 @@
-import {FormItem, utils, Button, Overlay, PopOver, RendererProps} from 'amis';
+import {
+  FormItem,
+  utils,
+  Button,
+  Overlay,
+  PopOver,
+  RendererProps
+} from '@amis-next/amis';
 import React from 'react';
-import type {Schema} from 'amis';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import type {Schema} from '@amis-next/amis';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 
 interface ClassNameControlProps extends RendererProps {
   schema: Schema;

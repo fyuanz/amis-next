@@ -1,5 +1,9 @@
-import {JSONValueMap, findTree, resolveVariableAndFilter} from 'amis';
-import {EditorManager, guid} from 'amis-editor-core';
+import {
+  JSONValueMap,
+  findTree,
+  resolveVariableAndFilter
+} from '@amis-next/amis';
+import {EditorManager, guid} from '@amis-next/amis-editor-core';
 import isString from 'lodash/isString';
 
 /**

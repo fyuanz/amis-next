@@ -27,8 +27,13 @@ import {
   toNumber,
   evalExpression,
   getVariable
-} from 'amis-core';
-import {SpinnerExtraProps, Transfer, Spinner, ResultList} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {
+  SpinnerExtraProps,
+  Transfer,
+  Spinner,
+  ResultList
+} from '@amis-next/amis-ui';
 import {
   FormOptionsSchema,
   SchemaApi,
@@ -38,14 +43,14 @@ import {
 } from '../../Schema';
 import {supportStatic} from './StaticHoc';
 
-import type {ItemRenderStates} from 'amis-ui/lib/components/Selection';
+import type {ItemRenderStates} from '@amis-next/amis-ui/lib/components/Selection';
 import type {
   AMISFormItemWithOptions,
   AMISSpinnerConfig,
   Option
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import type {AMISPaginationSchema} from '../Pagination';
-import {AMISExpression} from 'amis-core';
+import {AMISExpression} from '@amis-next/amis-core';
 
 export interface AMISTransferSchemaBase
   extends AMISFormItemWithOptions,

@@ -1,13 +1,13 @@
 import React from 'react';
 import pick from 'lodash/pick';
-import {FormItem, FormControlProps, AMISFormItem} from 'amis-core';
-import {JSONSchemaEditor} from 'amis-ui';
-import {autobind, isObject} from 'amis-core';
+import {FormItem, FormControlProps, AMISFormItem} from '@amis-next/amis-core';
+import {JSONSchemaEditor} from '@amis-next/amis-ui';
+import {autobind, isObject} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
 
-import {schemaEditorItemPlaceholder} from 'amis-ui/lib/components/schema-editor/Common';
-import type {SchemaEditorItemPlaceholder} from 'amis-ui';
-import {isMobile} from 'amis-core';
+import {schemaEditorItemPlaceholder} from '@amis-next/amis-ui/lib/components/schema-editor/Common';
+import type {SchemaEditorItemPlaceholder} from '@amis-next/amis-ui';
+import {isMobile} from '@amis-next/amis-core';
 
 /**
  * JSON Schema Editor

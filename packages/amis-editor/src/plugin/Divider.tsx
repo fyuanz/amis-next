@@ -7,7 +7,7 @@ import {
   registerEditorPlugin,
   tipedLabel,
   valuePipeOut
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 
 export class DividerPlugin extends BasePlugin {
   static id = 'DividerPlugin';

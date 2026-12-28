@@ -4,15 +4,15 @@ import {
   resolveEventData,
   evalExpression,
   getVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import React from 'react';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {BaseTransferRenderer, AMISTransferSchemaBase} from './Transfer';
-import {TransferPicker} from 'amis-ui';
-import {autobind, createObject} from 'amis-core';
-import {ActionObject, toNumber} from 'amis-core';
+import {TransferPicker} from '@amis-next/amis-ui';
+import {autobind, createObject} from '@amis-next/amis-core';
+import {ActionObject, toNumber} from '@amis-next/amis-core';
 import {supportStatic} from './StaticHoc';
-import {isMobile} from 'amis-core';
+import {isMobile} from '@amis-next/amis-core';
 import pick from 'lodash/pick';
 
 /**

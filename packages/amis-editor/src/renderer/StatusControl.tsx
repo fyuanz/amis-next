@@ -4,13 +4,13 @@
 
 import React from 'react';
 import cx from 'classnames';
-import {FormItem, Switch, Option} from 'amis';
+import {FormItem, Switch, Option} from '@amis-next/amis';
 
-import {autobind, getSchemaTpl} from 'amis-editor-core';
+import {autobind, getSchemaTpl} from '@amis-next/amis-editor-core';
 
-import type {FormControlProps} from 'amis-core';
-import type {SchemaCollection} from 'amis';
-import type {FormSchema} from 'amis/lib/Schema';
+import type {FormControlProps} from '@amis-next/amis-core';
+import type {SchemaCollection} from '@amis-next/amis';
+import type {FormSchema} from '@amis-next/amis/lib/Schema';
 
 export interface StatusControlProps extends FormControlProps {
   name: string;

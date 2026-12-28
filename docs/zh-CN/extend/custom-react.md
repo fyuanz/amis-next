@@ -55,7 +55,7 @@ amis 的配置最终会转成 React 组件来执行，所以如果只是想在�
 
 ```jsx
 import * as React from 'react';
-import {Renderer} from 'amis';
+import {Renderer} from '@amis-next/amis';
 
 @Renderer({
   type: 'my-renderer',
@@ -97,7 +97,7 @@ Renderer({
 
 ```jsx
 import * as React from 'react';
-import {Renderer} from 'amis';
+import {Renderer} from '@amis-next/amis';
 
 @Renderer({
   type: 'my-renderer2'
@@ -176,7 +176,7 @@ class CustomRenderer extends React.Component {
 
 ```jsx
 import * as React from 'react';
-import {FormItem} from 'amis';
+import {FormItem} from '@amis-next/amis';
 
 @FormItem({
   type: 'custom'
@@ -250,7 +250,7 @@ class MyFormItem extends React.Component {
 
 ```jsx
 import * as React from 'react';
-import {FormItem} from 'amis';
+import {FormItem} from '@amis-next/amis';
 import * as cx from 'classnames';
 
 @FormItem({
@@ -289,7 +289,7 @@ export default class CustomCheckbox extends React.Component {
 
 ```js
 import * as React from 'react';
-import {Renderer, ScopedContext} from 'amis';
+import {Renderer, ScopedContext} from '@amis-next/amis';
 @Renderer({
   type: 'my-renderer'
 })

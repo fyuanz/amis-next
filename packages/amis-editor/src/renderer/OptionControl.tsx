@@ -3,7 +3,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import cx from 'classnames';
 import DeepDiff from 'deep-diff';
 import uniqBy from 'lodash/uniqBy';
@@ -16,17 +16,17 @@ import {
   Icon,
   RendererProps,
   normalizeApi
-} from 'amis';
-import {value2array} from 'amis-ui/lib/components/Select';
+} from '@amis-next/amis';
+import {value2array} from '@amis-next/amis-ui/lib/components/Select';
 
-import {autobind, getI18nEnabled} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
-import {tipedLabel} from 'amis-editor-core';
+import {autobind, getI18nEnabled} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
 
-import type {Option} from 'amis';
-import {createObject, FormControlProps} from 'amis-core';
-import type {OptionValue} from 'amis-core';
-import type {SchemaApi} from 'amis';
+import type {Option} from '@amis-next/amis';
+import {createObject, FormControlProps} from '@amis-next/amis-core';
+import type {OptionValue} from '@amis-next/amis-core';
+import type {SchemaApi} from '@amis-next/amis';
 import debounce from 'lodash/debounce';
 import {valueType} from './ValueFormatControl';
 import {getOwnValue} from '../util';

@@ -3,8 +3,8 @@
  */
 
 import {TextareaFormulaControlProps} from './TextareaFormulaControl';
-import {FormulaEditor} from 'amis-ui';
-import type {VariableItem, CodeMirror} from 'amis-ui';
+import {FormulaEditor} from '@amis-next/amis-ui';
+import type {VariableItem, CodeMirror} from '@amis-next/amis-ui';
 
 export function editorFactory(
   dom: HTMLElement,

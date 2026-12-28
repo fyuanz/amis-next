@@ -1,5 +1,5 @@
 import React from 'react';
-import {Button, Combo, Form, Controller, InputBox} from 'amis-ui';
+import {Button, Combo, Form, Controller, InputBox} from '@amis-next/amis-ui';
 
 export default function ButtonExamples() {
   const handleSubmit = React.useCallback((data: any) => {

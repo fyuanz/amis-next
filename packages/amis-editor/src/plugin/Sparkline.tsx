@@ -2,9 +2,9 @@
  * @file 走势图
  */
 
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BasePlugin, BaseEventContext} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BasePlugin, BaseEventContext} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 
 export class SparklinePlugin extends BasePlugin {
   static id = 'SparklinePlugin';

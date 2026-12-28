@@ -1,5 +1,5 @@
 {
-  "amis": [
+  "@amis-next/amis": [
     "AMISCRUD2Schema",
     "AMISCRUDCommonSchema",
     "AMISCRUDSchema",
@@ -40,7 +40,7 @@
     "setSvgIconList",
     "svgIcons"
   ],
-  "amis-core": [
+  "@amis-next/amis-core": [
     "AMISAction",
     "AMISActionBase",
     "AMISActionCollection",
@@ -622,7 +622,7 @@
     "wrapAdaptor",
     "wrapFetcher"
   ],
-  "amis-editor": [
+  "@amis-next/amis-editor": [
     "ACTION_TYPE_TREE",
     "ActionLeftPanelTree",
     "ActionPlugin",
@@ -856,7 +856,7 @@
     "unregisterGlobalVarPanel",
     "updateCommonUseActions"
   ],
-  "amis-editor-core": [
+  "@amis-next/amis-editor-core": [
     "ActiveEventContext",
     "AfterBuildPanelBody",
     "AvailableRenderersPanel",
@@ -1042,7 +1042,7 @@
     "valuePipeOut",
     "version"
   ],
-  "amis-formula": [
+  "@amis-next/amis-formula": [
     "ASTNode",
     "ASTNodeOrNull",
     "AsyncEvaluator",
@@ -1072,7 +1072,7 @@
     "registerFunction",
     "registerFunctionDoc"
   ],
-  "amis-theme-editor-helper": [
+  "@amis-next/amis-theme-editor-helper": [
     "Border",
     "ColorGenerator",
     "Colors",
@@ -1095,7 +1095,7 @@
     "styleBackground",
     "styleBorder"
   ],
-  "amis-ui": [
+  "@amis-next/amis-ui": [
     "Alert2",
     "AlertComponent",
     "AlphabetIndexer",

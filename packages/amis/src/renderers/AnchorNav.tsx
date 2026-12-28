@@ -1,8 +1,16 @@
 import React from 'react';
-import {Renderer, RendererProps, BaseSchemaWithoutType} from 'amis-core';
-import {AnchorNav as CAnchorNav, AnchorNavSection} from 'amis-ui';
-import {isVisible, autobind} from 'amis-core';
-import {filter, AMISSchemaCollection, AMISSchemaBase} from 'amis-core';
+import {
+  Renderer,
+  RendererProps,
+  BaseSchemaWithoutType
+} from '@amis-next/amis-core';
+import {AnchorNav as CAnchorNav, AnchorNavSection} from '@amis-next/amis-ui';
+import {isVisible, autobind} from '@amis-next/amis-core';
+import {
+  filter,
+  AMISSchemaCollection,
+  AMISSchemaBase
+} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName} from '../Schema';
 
 /**

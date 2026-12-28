@@ -10,15 +10,15 @@ import {
   FormItem,
   getVariable,
   resolveEventData
-} from 'amis-core';
-import {buildApi, isValidApi, isEffectiveApi} from 'amis-core';
-import {Checkbox, Spinner, SpinnerExtraProps} from 'amis-ui';
-import {setVariable, createObject} from 'amis-core';
-import {ApiObject, ActionObject, isMobile} from 'amis-core';
+} from '@amis-next/amis-core';
+import {buildApi, isValidApi, isEffectiveApi} from '@amis-next/amis-core';
+import {Checkbox, Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {setVariable, createObject} from '@amis-next/amis-core';
+import {ApiObject, ActionObject, isMobile} from '@amis-next/amis-core';
 import {FormBaseControlSchema, SchemaApi} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 
-import type {AMISFormItem, TestIdBuilder} from 'amis-core';
+import type {AMISFormItem, TestIdBuilder} from '@amis-next/amis-core';
 
 /**
  * Matrix 选择控件。适合做权限勾选。

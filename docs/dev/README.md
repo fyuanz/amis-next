@@ -1,6 +1,6 @@
-# amis-plus SDD 文档地图
+# amis-next SDD 文档地图
 
-本目录是 amis-plus 的 **SDD（Spec-Driven Development）** 工作区：工程决策、变更、契约、验证记录的**唯一**落点。
+本目录是 amis-next 的 **SDD（Spec-Driven Development）** 工作区：工程决策、变更、契约、验证记录的**唯一**落点。
 `docs/zh-CN/` 是面向用户的组件文档，不属于本体系（它是 T0 契约的「说明书」，不是规格本身）。
 
 ## 先读什么

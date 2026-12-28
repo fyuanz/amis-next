@@ -1,10 +1,19 @@
 import React from 'react';
-import {AMISFormItem, filter, Renderer, RendererProps} from 'amis-core';
-import {isVisible, getWidthRate, makeHorizontalDeeper} from 'amis-core';
-import {FormBaseControl, FormItemWrap} from 'amis-core';
+import {
+  AMISFormItem,
+  filter,
+  Renderer,
+  RendererProps
+} from '@amis-next/amis-core';
+import {
+  isVisible,
+  getWidthRate,
+  makeHorizontalDeeper
+} from '@amis-next/amis-core';
+import {FormBaseControl, FormItemWrap} from '@amis-next/amis-core';
 
 import {FormBaseControlSchema, AMISClassName, SchemaObject} from '../../Schema';
-import {FormHorizontal} from 'amis-core';
+import {FormHorizontal} from '@amis-next/amis-core';
 import {reaction} from 'mobx';
 
 export type AMISGroupSubItem = SchemaObject & {

@@ -7,23 +7,23 @@ import {
   AMISExpression,
   AMISApi,
   ApiObject
-} from 'amis-core';
-import {Renderer, RendererProps} from 'amis-core';
-import {ServiceStore, IServiceStore} from 'amis-core';
-import {Api, ActionObject} from 'amis-core';
-import {filter, evalExpression} from 'amis-core';
-import {toNumber} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {ServiceStore, IServiceStore} from '@amis-next/amis-core';
+import {Api, ActionObject} from '@amis-next/amis-core';
+import {filter, evalExpression} from '@amis-next/amis-core';
+import {toNumber} from '@amis-next/amis-core';
 import {
   createObject,
   until,
   isVisible,
   autobind,
   SkipOperation
-} from 'amis-core';
-import {isApiOutdated, isEffectiveApi} from 'amis-core';
-import {IFormStore} from 'amis-core';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
-import {Steps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {isApiOutdated, isEffectiveApi} from '@amis-next/amis-core';
+import {IFormStore} from '@amis-next/amis-core';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {Steps} from '@amis-next/amis-ui';
 import {
   BaseSchema,
   SchemaApi,
@@ -35,10 +35,13 @@ import {
 
 import {ActionSchema} from './Action';
 
-import {tokenize, evalExpressionWithConditionBuilderAsync} from 'amis-core';
+import {
+  tokenize,
+  evalExpressionWithConditionBuilderAsync
+} from '@amis-next/amis-core';
 import {StepSchema} from './Steps';
 import isEqual from 'lodash/isEqual';
-import {AMISButtonSchema} from 'amis-core';
+import {AMISButtonSchema} from '@amis-next/amis-core';
 
 export interface WizardStepSchema extends AMISFormBase, StepSchema {
   /**

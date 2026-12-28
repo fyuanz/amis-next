@@ -47,7 +47,7 @@ amisLib.addRule(
 在 React 的使用方法是类似的
 
 ```javascript
-import {addRule} from 'amis';
+import {addRule} from '@amis-next/amis';
 ```
 
 ### 更加灵活的提示错误

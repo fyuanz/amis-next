@@ -5,8 +5,8 @@
  */
 
 import React from 'react';
-import {themeable, ThemeProps} from 'amis-core';
-import {localeable, LocaleProps} from 'amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {localeable, LocaleProps} from '@amis-next/amis-core';
 import Transition, {
   ENTERED,
   EXITING,

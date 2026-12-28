@@ -6,25 +6,25 @@ import {
   RendererEnv,
   RendererProps,
   AMISSchemaCollection
-} from 'amis-core';
-import {Api, Payload} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Api, Payload} from '@amis-next/amis-core';
 import {
   BaseSchema,
   SchemaApi,
   SchemaTokenizeableString,
   SchemaTpl
 } from '../Schema';
-import {withStore} from 'amis-ui';
+import {withStore} from '@amis-next/amis-ui';
 import {flow, Instance, types} from 'mobx-state-tree';
-import {getPropValue, guid, isObject} from 'amis-core';
-import {StoreNode} from 'amis-core';
-import {isPureVariable, resolveVariableAndFilter} from 'amis-core';
+import {getPropValue, guid, isObject} from '@amis-next/amis-core';
+import {StoreNode} from '@amis-next/amis-core';
+import {isPureVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 import {
   isApiOutdated,
   isEffectiveApi,
   normalizeApi,
   normalizeApiResponseData
-} from 'amis-core';
+} from '@amis-next/amis-core';
 /**
  * Mapping 映射展示控件。
  * 文档：https://aisuda.bce.baidu.com/amis/zh-CN/components/mapping

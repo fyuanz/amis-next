@@ -5,9 +5,9 @@ import {
   FormBaseControl,
   autobind,
   AMISFormItem
-} from 'amis-core';
-import {InputJSONSchema} from 'amis-ui';
-import {withRemoteConfig} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {InputJSONSchema} from '@amis-next/amis-ui';
+import {withRemoteConfig} from '@amis-next/amis-ui';
 import {FormBaseControlSchema} from '../../Schema';
 import {AMISInputFormulaSchema} from './InputFormula';
 

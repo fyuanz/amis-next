@@ -1,6 +1,6 @@
 import React from 'react';
-import {Button, resolveVariable} from 'amis';
-import type {AMISSchema, DataScope, SchemaObject} from 'amis';
+import {Button, resolveVariable} from '@amis-next/amis';
+import type {AMISSchema, DataScope, SchemaObject} from '@amis-next/amis';
 import {
   getI18nEnabled,
   RendererPluginAction,
@@ -22,9 +22,9 @@ import {
   defaultValue,
   getSchemaTpl,
   tipedLabel
-} from 'amis-editor-core';
-import type {EditorManager} from 'amis-editor-core';
-import {setVariable, someTree} from 'amis-core';
+} from '@amis-next/amis-editor-core';
+import type {EditorManager} from '@amis-next/amis-editor-core';
+import {setVariable, someTree} from '@amis-next/amis-core';
 import {reaction} from 'mobx';
 import {DSBuilderManager} from '../builder/DSBuilderManager';
 import {

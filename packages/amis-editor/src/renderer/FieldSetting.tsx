@@ -8,20 +8,20 @@ import {reaction} from 'mobx';
 import pick from 'lodash/pick';
 import isEqual from 'lodash/isEqual';
 import debounce from 'lodash/debounce';
-import {isObject} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {isObject} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {
   FormItem,
   FormControlProps,
   autobind,
   isValidApi,
   normalizeApi
-} from 'amis-core';
-import {Button, toast} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Button, toast} from '@amis-next/amis-ui';
 import {DSFeatureEnum} from '../builder/constants';
 
 import type {IReactionDisposer} from 'mobx';
-import type {InputTableColumnProps} from 'amis-ui';
+import type {InputTableColumnProps} from '@amis-next/amis-ui';
 import type {DSFeatureType, ScaffoldField} from '../builder/type';
 
 interface FieldSettingProps extends FormControlProps {

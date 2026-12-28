@@ -4,7 +4,7 @@ import DeepDiff from 'deep-diff';
 import flatten from 'lodash/flatten';
 import cloneDeep from 'lodash/cloneDeep';
 import pick from 'lodash/pick';
-import {isObject, getRendererByName, setVariable} from 'amis-core';
+import {isObject, getRendererByName, setVariable} from '@amis-next/amis-core';
 import {
   BasePlugin,
   tipedLabel,
@@ -23,14 +23,14 @@ import {
   getI18nEnabled,
   registerEditorPlugin,
   JSONPipeOut
-} from 'amis-editor-core';
-import type {FormSchema} from 'amis';
+} from '@amis-next/amis-editor-core';
+import type {FormSchema} from '@amis-next/amis';
 import type {
   IFormStore,
   IFormItemStore,
   Schema,
   RendererConfig
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   DSFeatureType,
   DSBuilderManager,
@@ -45,7 +45,7 @@ import {
 } from '../../renderer/event-control/helper';
 import {FieldSetting} from '../../renderer/FieldSetting';
 import {_isModelComp, generateId} from '../../util';
-import {InlineEditableElement} from 'amis-editor-core';
+import {InlineEditableElement} from '@amis-next/amis-editor-core';
 
 import type {FormScaffoldConfig} from '../../builder';
 

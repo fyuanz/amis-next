@@ -8,8 +8,8 @@
  */
 
 import React, {useEffect, useRef, useState} from 'react';
-import {themeable, ThemeProps} from 'amis-core';
-import {resizeSensor} from 'amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {resizeSensor} from '@amis-next/amis-core';
 import TooltipWrapper, {type TooltipObject} from './TooltipWrapper';
 
 export interface AutoFoldedListProps extends ThemeProps {

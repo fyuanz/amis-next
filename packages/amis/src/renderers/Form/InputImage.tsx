@@ -10,28 +10,34 @@ import {
   PlainObject,
   localeFormatter,
   AMISFormItem
-} from 'amis-core';
+} from '@amis-next/amis-core';
 // import 'cropperjs/dist/cropper.css';
 const Cropper = React.lazy(() => import('react-cropper'));
 import DropZone from 'react-dropzone';
 import {FileRejection, ErrorCode, DropEvent} from 'react-dropzone';
 import 'blueimp-canvastoblob';
 import find from 'lodash/find';
-import {Payload, ActionObject} from 'amis-core';
+import {Payload, ActionObject} from '@amis-next/amis-core';
 import {
   buildApi,
   isEffectiveApi,
   normalizeApi,
   isApiOutdated,
   isApiOutdatedWithData
-} from 'amis-core';
-import {createObject, qsstringify, guid, isEmpty, qsparse} from 'amis-core';
-import {Icon, TooltipWrapper, Button} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {
+  createObject,
+  qsstringify,
+  guid,
+  isEmpty,
+  qsparse
+} from '@amis-next/amis-core';
+import {Icon, TooltipWrapper, Button} from '@amis-next/amis-ui';
 import accepts from 'attr-accept';
 import {getNameFromUrl} from './InputFile';
 import ImageComponent, {ImageThumbProps} from '../Image';
-import {TranslateFn} from 'amis-core';
-import {dataMapping} from 'amis-core';
+import {TranslateFn} from '@amis-next/amis-core';
+import {dataMapping} from '@amis-next/amis-core';
 import {
   FormBaseControlSchema,
   SchemaApi,
@@ -39,7 +45,7 @@ import {
   SchemaTokenizeableString,
   SchemaUrlPath
 } from '../../Schema';
-import {filter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
 import isPlainObject from 'lodash/isPlainObject';
 import merge from 'lodash/merge';
 import omit from 'lodash/omit';

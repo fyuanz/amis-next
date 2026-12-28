@@ -12,8 +12,8 @@ import {
   Renderer,
   RendererProps,
   resolveVariableAndFilter
-} from 'amis-core';
-import {Icon, SearchBox, VirtualList} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Icon, SearchBox, VirtualList} from '@amis-next/amis-ui';
 
 const foregroundColors = {
   '30': 'black',

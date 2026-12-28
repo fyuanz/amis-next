@@ -6,7 +6,7 @@ import {
   BasePlugin,
   BaseEventContext,
   tipedLabel
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {ValidatorTag} from '../../validator';
 import {generateId} from '../../util';
 

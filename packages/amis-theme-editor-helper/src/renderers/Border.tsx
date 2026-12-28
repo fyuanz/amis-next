@@ -5,10 +5,10 @@
 
 import cx from 'classnames';
 import React, {useEffect, useState} from 'react';
-import {FormItem} from 'amis-core';
-import type {FormControlProps} from 'amis-core';
+import {FormItem} from '@amis-next/amis-core';
+import type {FormControlProps} from '@amis-next/amis-core';
 import cloneDeep from 'lodash/cloneDeep';
-import {Select} from 'amis-ui';
+import {Select} from '@amis-next/amis-ui';
 import ColorPicker from './ColorPicker';
 import ThemeSelect from './ThemeSelect';
 import {i18n as _i18n} from 'i18n-runtime';

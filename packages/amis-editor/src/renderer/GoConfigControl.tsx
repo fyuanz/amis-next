@@ -4,10 +4,10 @@
 
 import React from 'react';
 import cx from 'classnames';
-import {Renderer, toast} from 'amis';
+import {Renderer, toast} from '@amis-next/amis';
 
-import {EditorManager} from 'amis-editor-core';
-import {autobind, FormControlProps} from 'amis-core';
+import {EditorManager} from '@amis-next/amis-editor-core';
+import {autobind, FormControlProps} from '@amis-next/amis-core';
 
 export interface GoCongigControlProps extends FormControlProps {
   label: string;

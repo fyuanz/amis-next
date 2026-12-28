@@ -4,12 +4,12 @@
  */
 
 import React from 'react';
-import {render, Renderer} from 'amis';
+import {render, Renderer} from '@amis-next/amis';
 import {Icon as ThemeIcon} from '../icons/index';
 import cx from 'classnames';
-import type {FormControlProps} from 'amis-core';
+import type {FormControlProps} from '@amis-next/amis-core';
 import {pick} from 'lodash';
-import {TooltipWrapper} from 'amis-ui';
+import {TooltipWrapper} from '@amis-next/amis-ui';
 
 interface ThemeWrapperProps {
   hasSenior?: boolean;

@@ -1,12 +1,12 @@
 import {isAlive} from 'mobx-state-tree';
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {EditorManager} from '../manager';
 import {RegionConfig, RendererInfo} from '../plugin';
 import {needFillPlaceholder} from '../util';
 import {EditorStoreType} from '../store/editor';
 import {EditorNodeContext, EditorNodeType} from '../store/node';
-import {RendererProps} from 'amis-core';
+import {RendererProps} from '@amis-next/amis-core';
 
 export interface RegionWrapperProps {
   name: string;

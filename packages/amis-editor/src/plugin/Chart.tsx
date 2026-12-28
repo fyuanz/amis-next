@@ -1,4 +1,4 @@
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import React from 'react';
 import {
   registerEditorPlugin,
@@ -11,7 +11,7 @@ import {
   CodeEditor as AmisCodeEditor,
   RendererPluginEvent,
   tipedLabel
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   getEventControlConfig,
   getActionCommonProps

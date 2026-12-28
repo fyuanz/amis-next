@@ -21,9 +21,9 @@
     "typeRoots": ["./node_modules/@types", "./types"],
     "skipLibCheck": true,
     "paths": {
-      "amis-core": ["../amis-core/src/index.tsx"],
-      "amis-formula": ["../amis-formula/src/index.ts"],
-      "amis-ui": ["../amis-ui/src/index.tsx"],
+      "@amis-next/amis-core": ["../amis-core/src/index.tsx"],
+      "@amis-next/amis-formula": ["../amis-formula/src/index.ts"],
+      "@amis-next/amis-ui": ["../amis-ui/src/index.tsx"],
       "monaco-editor": ["../../node_modules/monaco-editor/esm/vs/index.d.ts"]
     }
   },

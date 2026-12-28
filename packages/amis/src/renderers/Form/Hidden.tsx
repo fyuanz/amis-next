@@ -4,7 +4,7 @@ import {
   FormControlProps,
   FormBaseControl,
   AMISFormItem
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
 
 /**

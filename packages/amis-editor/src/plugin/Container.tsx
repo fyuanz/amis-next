@@ -1,6 +1,6 @@
 import React from 'react';
-import {Button} from 'amis';
-import {Icon} from 'amis-editor-core';
+import {Button} from '@amis-next/amis';
+import {Icon} from '@amis-next/amis-editor-core';
 import {
   ActiveEventContext,
   BaseEventContext,
@@ -12,7 +12,7 @@ import {
   defaultValue,
   getSchemaTpl,
   RendererPluginEvent
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {getEventControlConfig} from '../renderer/event-control';
 import {EditorNodeType} from 'packages/amis-editor-core/lib';
 import {defaultFlexColumnSchema} from './Layout/FlexPluginBase';

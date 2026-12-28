@@ -10,11 +10,11 @@ import {
   filter,
   getVariable,
   AMISFormItemWithOptions
-} from 'amis-core';
-import {Option, TestIdBuilder} from 'amis-core';
-import {ActionObject, isObject} from 'amis-core';
-import type {BadgeObject} from 'amis-ui';
-import {getLevelFromClassName, autobind, isEmpty} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Option, TestIdBuilder} from '@amis-next/amis-core';
+import {ActionObject, isObject} from '@amis-next/amis-core';
+import type {BadgeObject} from '@amis-next/amis-ui';
+import {getLevelFromClassName, autobind, isEmpty} from '@amis-next/amis-core';
 import {AMISButtonGroupSchemaBase} from '../ButtonGroup';
 import {supportStatic} from './StaticHoc';
 

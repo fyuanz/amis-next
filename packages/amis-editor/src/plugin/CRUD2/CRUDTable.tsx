@@ -5,14 +5,14 @@
 
 import React from 'react';
 import sortBy from 'lodash/sortBy';
-import {autobind} from 'amis';
+import {autobind} from '@amis-next/amis';
 import {
   EditorManager,
   JSONPipeIn,
   BuildPanelEventContext,
   EditorNodeType,
   registerEditorPlugin
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   DSBuilder,
   DSBuilderManager,

@@ -1,16 +1,16 @@
 import React from 'react';
-import {RendererProps, Renderer} from 'amis-core';
+import {RendererProps, Renderer} from '@amis-next/amis-core';
 import QuickEdit from '../QuickEdit';
 import Copyable from '../Copyable';
 import PopOverable from '../PopOver';
 import {observer} from 'mobx-react';
 import omit from 'lodash/omit';
-import {filter} from 'amis-core';
-import {Badge} from 'amis-ui';
-import {ColorScale} from 'amis-core';
-import {isPureVariable, resolveVariableAndFilter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
+import {Badge} from '@amis-next/amis-ui';
+import {ColorScale} from '@amis-next/amis-core';
+import {isPureVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface TableCellProps extends RendererProps {
   wrapperComponent?: React.ElementType;

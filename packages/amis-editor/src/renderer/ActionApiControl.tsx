@@ -2,11 +2,15 @@ import React from 'react';
 import mergeWith from 'lodash/mergeWith';
 import cloneDeep from 'lodash/cloneDeep';
 import cx from 'classnames';
-import {FormItem, InputBox} from 'amis';
-import {PickerContainer} from 'amis-ui';
+import {FormItem, InputBox} from '@amis-next/amis';
+import {PickerContainer} from '@amis-next/amis-ui';
 
 import {getEnv} from 'mobx-state-tree';
-import {normalizeApi, isEffectiveApi, isApiOutdated} from 'amis-core';
+import {
+  normalizeApi,
+  isEffectiveApi,
+  isApiOutdated
+} from '@amis-next/amis-core';
 
 import {
   autobind,
@@ -14,17 +18,17 @@ import {
   anyChanged,
   createObject,
   getSchemaTpl
-} from 'amis-editor-core';
-import {tipedLabel} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
 
-import type {SchemaObject, SchemaApi} from 'amis';
-import type {Api} from 'amis';
+import type {SchemaObject, SchemaApi} from '@amis-next/amis';
+import type {Api} from '@amis-next/amis';
 import type {
   FormControlProps,
   AMISButtonSchema,
   AMISSchemaCollection
-} from 'amis-core';
-import type {ActionSchema} from 'amis';
+} from '@amis-next/amis-core';
+import type {ActionSchema} from '@amis-next/amis';
 
 export interface APIControlProps extends FormControlProps {
   name?: string;

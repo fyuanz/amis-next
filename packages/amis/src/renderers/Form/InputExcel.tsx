@@ -15,11 +15,11 @@ import {
   isObject,
   resolveEventData,
   TestIdBuilder
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {FormBaseControlSchema, SchemaTokenizeableString} from '../../Schema';
 import type {CellRichTextValue, CellValue} from 'exceljs';
-import {Icon, TooltipWrapper} from 'amis-ui';
-import {AMISFormItem} from 'amis-core';
+import {Icon, TooltipWrapper} from '@amis-next/amis-ui';
+import {AMISFormItem} from '@amis-next/amis-core';
 
 /**
  * Excel 文件状态

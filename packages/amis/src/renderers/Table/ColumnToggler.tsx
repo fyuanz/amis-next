@@ -1,22 +1,22 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
 import cloneDeep from 'lodash/cloneDeep';
-import {RendererProps} from 'amis-core';
-import {Overlay} from 'amis-core';
-import {PopOver} from 'amis-core';
-import {Modal} from 'amis-ui';
-import {Button} from 'amis-ui';
-import {Checkbox} from 'amis-ui';
-import {TooltipWrapper} from 'amis-ui';
+import {RendererProps} from '@amis-next/amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
+import {Modal} from '@amis-next/amis-ui';
+import {Button} from '@amis-next/amis-ui';
+import {Checkbox} from '@amis-next/amis-ui';
+import {TooltipWrapper} from '@amis-next/amis-ui';
 
-import {noop, autobind, anyChanged, createObject} from 'amis-core';
-import {filter} from 'amis-core';
-import {Icon} from 'amis-ui';
-import {RootClose} from 'amis-core';
-import type {TooltipObject} from 'amis-ui/lib/components/TooltipWrapper';
-import {IColumn} from 'amis-core';
-import type {IColumn2} from 'amis-core';
+import {noop, autobind, anyChanged, createObject} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
+import {RootClose} from '@amis-next/amis-core';
+import type {TooltipObject} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
+import {IColumn} from '@amis-next/amis-core';
+import type {IColumn2} from '@amis-next/amis-core';
 
 export interface ColumnTogglerProps extends RendererProps {
   /**

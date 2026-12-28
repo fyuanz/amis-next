@@ -8,10 +8,10 @@ import {
   isPureVariable,
   setThemeClassName,
   AMISSchemaCollection
-} from 'amis-core';
-import {Schema} from 'amis-core';
-import {resolveVariable, resolveVariableAndFilter} from 'amis-core';
-import {createObject, getPropValue, isObject} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Schema} from '@amis-next/amis-core';
+import {resolveVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
+import {createObject, getPropValue, isObject} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
 
 export interface EachExtraProps extends RendererProps {

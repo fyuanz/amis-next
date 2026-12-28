@@ -1,5 +1,5 @@
 {
-  "name": "amis-theme-editor-helper",
+  "name": "@amis-next/amis-theme-editor-helper",
   "version": "2.0.26",
   "description": "amis主题编辑器通用方法",
   "main": "lib/index.js",
@@ -29,9 +29,9 @@
     ]
   },
   "dependencies": {
-    "amis": "*",
-    "amis-core": "*",
-    "amis-ui": "*",
+    "@amis-next/amis": "*",
+    "@amis-next/amis-core": "*",
+    "@amis-next/amis-ui": "*",
     "style-inject": "^0.3.0"
   },
   "devDependencies": {
@@ -65,9 +65,9 @@
     "typescript": "^5.8.3"
   },
   "peerDependencies": {
-    "amis": "*",
-    "amis-core": "*",
-    "amis-ui": "*",
+    "@amis-next/amis": "*",
+    "@amis-next/amis-core": "*",
+    "@amis-next/amis-ui": "*",
     "i18n-runtime": "1.0.10",
     "react": ">=16.8.6",
     "react-dom": ">=16.8.6"

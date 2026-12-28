@@ -1,12 +1,12 @@
 import React from 'react';
-import {AMISRemarkBase, Renderer, RendererProps} from 'amis-core';
-import {TooltipWrapper} from 'amis-ui';
-import {filter} from 'amis-core';
-import {ClassNamesFn, themeable} from 'amis-core';
-import {hasIcon, Icon} from 'amis-ui';
+import {AMISRemarkBase, Renderer, RendererProps} from '@amis-next/amis-core';
+import {TooltipWrapper} from '@amis-next/amis-ui';
+import {filter} from '@amis-next/amis-core';
+import {ClassNamesFn, themeable} from '@amis-next/amis-core';
+import {hasIcon, Icon} from '@amis-next/amis-ui';
 import {BaseSchema, AMISClassName, SchemaIcon, SchemaTpl} from '../Schema';
-import {autobind, AMISSchemaBase} from 'amis-core';
-import type {TooltipObject} from 'amis-ui/lib/components/TooltipWrapper';
+import {autobind, AMISSchemaBase} from '@amis-next/amis-core';
+import type {TooltipObject} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
 
 /**
  * 提示渲染器，默认会显示个小图标，鼠标放上来的时候显示配置的内容。

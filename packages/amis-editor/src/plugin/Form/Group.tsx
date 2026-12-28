@@ -1,14 +1,18 @@
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import React from 'react';
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BasePlugin,
   ContextMenuEventContext,
   ContextMenuItem,
   RegionConfig
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {JSONPipeIn, JSONUpdate, makeHorizontalDeeper} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {
+  JSONPipeIn,
+  JSONUpdate,
+  makeHorizontalDeeper
+} from '@amis-next/amis-editor-core';
 import {generateId} from '../../util';
 
 export class GroupControlPlugin extends BasePlugin {

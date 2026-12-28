@@ -9,7 +9,7 @@ import {
   registerEditorPlugin,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   getEventControlConfig,
   getActionCommonProps,

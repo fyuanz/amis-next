@@ -7,9 +7,9 @@ import {
   hasAbility,
   resolveEventData,
   setThemeClassName
-} from 'amis-core';
-import {PopOver} from 'amis-core';
-import {PopUp, SpinnerExtraProps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
+import {PopUp, SpinnerExtraProps} from '@amis-next/amis-ui';
 
 import {
   OptionsControl,
@@ -18,25 +18,33 @@ import {
   toNumber,
   CustomStyle,
   AMISSchemaCollection
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
-import {Tree as TreeSelector} from 'amis-ui';
+import {Tree as TreeSelector} from '@amis-next/amis-ui';
 import {matchSorter} from 'match-sorter';
 import debouce from 'lodash/debounce';
 import find from 'lodash/find';
-import {Api} from 'amis-core';
-import {isEffectiveApi} from 'amis-core';
-import {Spinner} from 'amis-ui';
-import {ResultBox} from 'amis-ui';
-import {autobind, getTreeAncestors, isMobile, createObject} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {normalizeOptions} from 'amis-core';
-import {ActionObject} from 'amis-core';
+import {Api} from '@amis-next/amis-core';
+import {isEffectiveApi} from '@amis-next/amis-core';
+import {Spinner} from '@amis-next/amis-ui';
+import {ResultBox} from '@amis-next/amis-ui';
+import {
+  autobind,
+  getTreeAncestors,
+  isMobile,
+  createObject
+} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {normalizeOptions} from '@amis-next/amis-core';
+import {ActionObject} from '@amis-next/amis-core';
 import {FormOptionsSchema, SchemaApi} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 import {AMISTooltipWrapperSchema} from '../TooltipWrapper';
-import type {ItemRenderStates} from 'amis-ui/lib/components/Selection';
-import type {AMISFormItemWithOptions, TestIdBuilder} from 'amis-core';
+import type {ItemRenderStates} from '@amis-next/amis-ui/lib/components/Selection';
+import type {
+  AMISFormItemWithOptions,
+  TestIdBuilder
+} from '@amis-next/amis-core';
 
 type NodeBehaviorType = 'unfold' | 'check';
 

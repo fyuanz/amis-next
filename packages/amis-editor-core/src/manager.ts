@@ -8,7 +8,13 @@ import {parse, stringify} from 'json-ast-comments';
 import debounce from 'lodash/debounce';
 import findIndex from 'lodash/findIndex';
 import omit from 'lodash/omit';
-import {openContextMenus, toast, alert, DataScope, DataSchema} from 'amis';
+import {
+  openContextMenus,
+  toast,
+  alert,
+  DataScope,
+  DataSchema
+} from '@amis-next/amis';
 import {
   getRenderers,
   RenderOptions,
@@ -17,7 +23,7 @@ import {
   GlobalVariableItem,
   setVariable,
   getTheme
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   PluginInterface,
   BasicPanelItem,
@@ -79,10 +85,15 @@ import {EditorProps} from './component/Editor';
 import {EditorDNDManager} from './dnd';
 import {VariableManager} from './variable';
 
-import type {IScopedContext} from 'amis';
-import type {SchemaObject, SchemaCollection} from 'amis';
-import type {Api, Payload, RendererConfig, RendererEnv} from 'amis-core';
-import {loadAsyncRenderer} from 'amis-core';
+import type {IScopedContext} from '@amis-next/amis';
+import type {SchemaObject, SchemaCollection} from '@amis-next/amis';
+import type {
+  Api,
+  Payload,
+  RendererConfig,
+  RendererEnv
+} from '@amis-next/amis-core';
+import {loadAsyncRenderer} from '@amis-next/amis-core';
 import {startInlineEdit} from './inlineEdit';
 
 export interface EditorManagerConfig

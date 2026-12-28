@@ -11,9 +11,9 @@ import {
   RendererProps,
   filterTarget,
   setThemeClassName
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {observer} from 'mobx-react';
-import {ServiceStore, IServiceStore} from 'amis-core';
+import {ServiceStore, IServiceStore} from '@amis-next/amis-core';
 import {
   Api,
   SchemaNode,
@@ -22,8 +22,8 @@ import {
   ApiObject,
   FunctionPropertyNames,
   CustomStyle
-} from 'amis-core';
-import {filter, evalExpression} from 'amis-core';
+} from '@amis-next/amis-core';
+import {filter, evalExpression} from '@amis-next/amis-core';
 import {
   isVisible,
   autobind,
@@ -32,11 +32,11 @@ import {
   createObject,
   AMISSchemaCollection,
   AMISSchema
-} from 'amis-core';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import {Alert2 as Alert, SpinnerExtraProps} from 'amis-ui';
-import {isApiOutdated, isEffectiveApi} from 'amis-core';
-import {Spinner} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import {Alert2 as Alert, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {isApiOutdated, isEffectiveApi} from '@amis-next/amis-core';
+import {Spinner} from '@amis-next/amis-ui';
 import {
   BaseSchema,
   SchemaDefaultData,
@@ -48,10 +48,14 @@ import {
 import {SchemaRemark, AMISRemarkObject} from './Remark';
 import {isAlive, onAction} from 'mobx-state-tree';
 import mapValues from 'lodash/mapValues';
-import {resolveVariable} from 'amis-core';
-import {buildStyle} from 'amis-core';
-import {PullRefresh} from 'amis-ui';
-import {AMISSchemaBase, AMISSpinnerConfig, AMISTemplate} from 'amis-core';
+import {resolveVariable} from '@amis-next/amis-core';
+import {buildStyle} from '@amis-next/amis-core';
+import {PullRefresh} from '@amis-next/amis-ui';
+import {
+  AMISSchemaBase,
+  AMISSpinnerConfig,
+  AMISTemplate
+} from '@amis-next/amis-core';
 
 /**
  * css 定义

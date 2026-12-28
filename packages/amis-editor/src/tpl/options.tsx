@@ -6,16 +6,16 @@ import {
   getI18nEnabled,
   tipedLabel,
   JSONPipeOut
-} from 'amis-editor-core';
-import {findObjectsWithKey} from 'amis-core';
-import {Button, Icon} from 'amis-ui';
-import type {SchemaObject} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {findObjectsWithKey} from '@amis-next/amis-core';
+import {Button, Icon} from '@amis-next/amis-ui';
+import type {SchemaObject} from '@amis-next/amis';
 import assign from 'lodash/assign';
 import cloneDeep from 'lodash/cloneDeep';
 import omit from 'lodash/omit';
 
-import type {RendererProps} from 'amis';
-import type {EditorManager} from 'amis-editor-core';
+import type {RendererProps} from '@amis-next/amis';
+import type {EditorManager} from '@amis-next/amis-editor-core';
 
 setSchemaTpl('options', () => {
   const i18nEnabled = getI18nEnabled();

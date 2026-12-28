@@ -1,6 +1,6 @@
 import React from 'react';
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BasePlugin, getSchemaTpl} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BasePlugin, getSchemaTpl} from '@amis-next/amis-editor-core';
 
 export class HiddenControlPlugin extends BasePlugin {
   static id = 'HiddenControlPlugin';

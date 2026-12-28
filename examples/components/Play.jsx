@@ -1,15 +1,15 @@
 import React from 'react';
-import {toast, render, makeTranslator} from 'amis';
-import {normalizeLink} from 'amis-core';
-import {isMobile} from 'amis-core';
-import {attachmentAdpator} from 'amis-core';
-import {alert, confirm} from 'amis-ui';
+import {toast, render, makeTranslator} from '@amis-next/amis';
+import {normalizeLink} from '@amis-next/amis-core';
+import {isMobile} from '@amis-next/amis-core';
+import {attachmentAdpator} from '@amis-next/amis-core';
+import {alert, confirm} from '@amis-next/amis-ui';
 import axios from 'axios';
 import JSON5 from 'json5';
-import {Editor as CodeEditor} from 'amis-ui';
+import {Editor as CodeEditor} from '@amis-next/amis-ui';
 import copy from 'copy-to-clipboard';
 import {matchPath} from 'react-router-dom';
-import {Drawer} from 'amis-ui';
+import {Drawer} from '@amis-next/amis-ui';
 
 const DEFAULT_CONTENT = `{
     "$schema": "/schemas/page.json#",

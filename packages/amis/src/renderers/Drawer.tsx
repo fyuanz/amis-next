@@ -10,27 +10,27 @@ import {
   RendererEvent,
   AMISSchema,
   AMISButtonSchema
-} from 'amis-core';
-import {Renderer, RendererProps} from 'amis-core';
-import {SchemaNode, Schema, ActionObject} from 'amis-core';
-import {Drawer as DrawerContainer, SpinnerExtraProps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {SchemaNode, Schema, ActionObject} from '@amis-next/amis-core';
+import {Drawer as DrawerContainer, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {
   guid,
   isVisible,
   autobind,
   createObject,
   isObjectShallowModified
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {reaction} from 'mobx';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {IModalStore, ModalStore} from 'amis-core';
-import {filter} from 'amis-core';
-import {Spinner} from 'amis-ui';
-import {IServiceStore, CustomStyle} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {IModalStore, ModalStore} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {Spinner} from '@amis-next/amis-ui';
+import {IServiceStore, CustomStyle} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName, SchemaName} from '../Schema';
 import {ActionSchema} from './Action';
 import {isAlive} from 'mobx-state-tree';
-import {AMISDrawerSchemaBase, AMISSchemaCollection} from 'amis-core';
+import {AMISDrawerSchemaBase, AMISSchemaCollection} from '@amis-next/amis-core';
 
 /**
  * 抽屉组件，用于侧边弹窗展示内容。支持从左右两侧滑出、自定义内容等。

@@ -1,14 +1,19 @@
 import React from 'react';
-import {ClassNamesFn, RendererEvent, autobind} from 'amis-core';
+import {ClassNamesFn, RendererEvent, autobind} from '@amis-next/amis-core';
 
-import {SchemaNode, ActionObject} from 'amis-core';
+import {SchemaNode, ActionObject} from '@amis-next/amis-core';
 import TableRow from './TableRow';
-import {filter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
 import {observer} from 'mobx-react';
-import {createObject} from 'amis-core';
-import {LocaleProps} from 'amis-core';
+import {createObject} from '@amis-next/amis-core';
+import {LocaleProps} from '@amis-next/amis-core';
 import {ActionSchema} from '../Action';
-import type {IColumn, IRow, ITableStore, TestIdBuilder} from 'amis-core';
+import type {
+  IColumn,
+  IRow,
+  ITableStore,
+  TestIdBuilder
+} from '@amis-next/amis-core';
 import flatten from 'lodash/flatten';
 import VirtualTableBody from './VirtualTableBody';
 

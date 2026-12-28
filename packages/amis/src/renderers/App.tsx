@@ -6,8 +6,8 @@ import {
   NotFound,
   Spinner,
   SpinnerExtraProps
-} from 'amis-ui';
-import {Layout} from 'amis-ui';
+} from '@amis-next/amis-ui';
+import {Layout} from '@amis-next/amis-ui';
 import {
   Renderer,
   RendererProps,
@@ -15,14 +15,14 @@ import {
   filter,
   replaceText,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema, SchemaApi, AMISClassName} from '../Schema';
-import {IScopedContext, ScopedContext} from 'amis-core';
-import {AppStore, IAppStore} from 'amis-core';
-import {isApiOutdated, isEffectiveApi} from 'amis-core';
-import {autobind} from 'amis-core';
-import type {AMISApi, AMISSchemaCollection} from 'amis-core';
-import {AMISDefinitions} from 'amis-core';
+import {IScopedContext, ScopedContext} from '@amis-next/amis-core';
+import {AppStore, IAppStore} from '@amis-next/amis-core';
+import {isApiOutdated, isEffectiveApi} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
+import type {AMISApi, AMISSchemaCollection} from '@amis-next/amis-core';
+import {AMISDefinitions} from '@amis-next/amis-core';
 
 export interface AMISAppPage extends SpinnerExtraProps {
   /**

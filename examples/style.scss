@@ -1,7 +1,7 @@
 @use 'sass:color';
-@import 'node_modules/amis-ui/scss/mixins';
-@import 'node_modules/amis-ui/scss/functions';
-@import 'node_modules/amis-ui/scss/variables';
+@import 'node_modules/@amis-next/amis-ui/scss/mixins';
+@import 'node_modules/@amis-next/amis-ui/scss/functions';
+@import 'node_modules/@amis-next/amis-ui/scss/variables';
 
 body {
   background-color: #fff !important;

@@ -9,8 +9,8 @@ import {
   tipedLabel,
   getSchemaTpl,
   defaultValue
-} from 'amis-editor-core';
-import type {Schema} from 'amis';
+} from '@amis-next/amis-editor-core';
+import type {Schema} from '@amis-next/amis';
 import {
   getEventControlConfig,
   getActionCommonProps

@@ -3,10 +3,10 @@
  */
 
 import React from 'react';
-import {autobind} from 'amis-editor-core';
-import {FormControlProps} from 'amis-core';
-import {FormItem} from 'amis';
-import {TooltipObject} from 'amis-ui/lib/components/TooltipWrapper';
+import {autobind} from '@amis-next/amis-editor-core';
+import {FormControlProps} from '@amis-next/amis-core';
+import {FormItem} from '@amis-next/amis';
+import {TooltipObject} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
 
 interface FuncParam {
   label: string;

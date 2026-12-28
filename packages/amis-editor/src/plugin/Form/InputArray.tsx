@@ -1,5 +1,8 @@
-import {Button} from 'amis';
-import {EditorNodeType, registerEditorPlugin} from 'amis-editor-core';
+import {Button} from '@amis-next/amis';
+import {
+  EditorNodeType,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -9,10 +12,14 @@ import {
   ContextMenuItem,
   RendererEventContext,
   SubRendererInfo
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl, valuePipeOut} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  valuePipeOut
+} from '@amis-next/amis-editor-core';
 import React from 'react';
-import {diff, JSONPipeOut} from 'amis-editor-core';
+import {diff, JSONPipeOut} from '@amis-next/amis-editor-core';
 import {generateId} from '../../util';
 
 export class ArrayControlPlugin extends BasePlugin {

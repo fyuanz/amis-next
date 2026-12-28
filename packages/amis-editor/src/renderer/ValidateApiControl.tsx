@@ -3,11 +3,11 @@
  */
 
 import React from 'react';
-import {FormItem} from 'amis';
+import {FormItem} from '@amis-next/amis';
 
-import {getSchemaTpl, tipedLabel} from 'amis-editor-core';
+import {getSchemaTpl, tipedLabel} from '@amis-next/amis-editor-core';
 
-import type {FormControlProps} from 'amis-core';
+import type {FormControlProps} from '@amis-next/amis-core';
 
 export interface ValidationApiControlProps extends FormControlProps {}
 

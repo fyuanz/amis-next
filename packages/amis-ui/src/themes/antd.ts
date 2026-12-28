@@ -1,4 +1,4 @@
-import {theme} from 'amis-core';
+import {theme} from '@amis-next/amis-core';
 
 theme('antd', {
   classPrefix: 'antd-',

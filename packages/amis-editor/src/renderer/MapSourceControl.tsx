@@ -4,15 +4,15 @@
 
 import React from 'react';
 import cx from 'classnames';
-import {FormItem} from 'amis';
+import {FormItem} from '@amis-next/amis';
 import {
   autobind,
   getSchemaTpl,
   getI18nEnabled,
   tipedLabel
-} from 'amis-editor-core';
-import {FormControlProps, isObject} from 'amis-core';
-import type {SchemaApi} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {FormControlProps, isObject} from '@amis-next/amis-core';
+import type {SchemaApi} from '@amis-next/amis';
 import debounce from 'lodash/debounce';
 
 enum MapType {

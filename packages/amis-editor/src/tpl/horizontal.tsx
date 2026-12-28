@@ -1,6 +1,10 @@
-import {setSchemaTpl, getSchemaTpl, defaultValue} from 'amis-editor-core';
+import {
+  setSchemaTpl,
+  getSchemaTpl,
+  defaultValue
+} from '@amis-next/amis-editor-core';
 import isObject from 'lodash/isObject';
-import {tipedLabel} from 'amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
 
 setSchemaTpl('horizontal-align', {
   type: 'button-group-select',

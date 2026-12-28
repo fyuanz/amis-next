@@ -3,17 +3,17 @@ import {
   OptionsControl,
   resolveEventData,
   getVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import React from 'react';
 import find from 'lodash/find';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {
   AMISTransferSchemaBase,
   BaseTransferRenderer,
   AMISTransferSchema
 } from './Transfer';
-import {TabsTransfer} from 'amis-ui';
-import {Option, optionValueCompare} from 'amis-core';
+import {TabsTransfer} from '@amis-next/amis-ui';
+import {Option, optionValueCompare} from '@amis-next/amis-core';
 import {
   autobind,
   string2regExp,
@@ -22,10 +22,10 @@ import {
   findTreeIndex,
   getTree,
   spliceTree
-} from 'amis-core';
-import {BaseSelection} from 'amis-ui/lib/components/Selection';
-import {ActionObject, toNumber} from 'amis-core';
-import type {ItemRenderStates} from 'amis-ui/lib/components/Selection';
+} from '@amis-next/amis-core';
+import {BaseSelection} from '@amis-next/amis-ui/lib/components/Selection';
+import {ActionObject, toNumber} from '@amis-next/amis-core';
+import type {ItemRenderStates} from '@amis-next/amis-ui/lib/components/Selection';
 import {supportStatic} from './StaticHoc';
 import {matchSorter} from 'match-sorter';
 

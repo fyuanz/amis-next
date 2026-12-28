@@ -1,6 +1,6 @@
 import * as React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {resizeSensor} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {resizeSensor} from '@amis-next/amis-core';
 
 export type Size = {
   height: number;

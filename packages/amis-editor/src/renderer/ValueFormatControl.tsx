@@ -6,8 +6,8 @@
  */
 
 import React from 'react';
-import {FormItem} from 'amis';
-import type {FormControlProps} from 'amis';
+import {FormItem} from '@amis-next/amis';
+import type {FormControlProps} from '@amis-next/amis';
 
 export interface valueFormatControlProps extends FormControlProps {
   supportNumberType: boolean; // 是否支持数字类型，默认支持

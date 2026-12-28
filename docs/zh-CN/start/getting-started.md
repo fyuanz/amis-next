@@ -15,7 +15,7 @@ SDK 版本适合对前端或 React 不了解的开发者，它不依赖 npm 及 
 下载方式：
 
 1. github 的 [releases](https://github.com/baidu/amis/releases)，文件是 sdk.tar.gz。
-1. 使用 `npm i amis` 来下载，在 `node_modules\amis\sdk` 目录里就能找到。
+1. 使用 `npm i @amis-next/amis` 来下载，在 `node_modules\amis\sdk` 目录里就能找到。
 
 新建一个 hello.html 文件，内容如下：
 
@@ -356,7 +356,7 @@ amis 1.6.5 及以上版本支持 React 17。
 ### 安装
 
 ```
-npm i amis
+npm i @amis-next/amis
 ```
 
 ### webpack 配置参考
@@ -490,8 +490,8 @@ import * as React from 'react';
 import axios from 'axios';
 import copy from 'copy-to-clipboard';
 
-import {render as renderAmis} from 'amis';
-import {ToastComponent, AlertComponent, alert, confirm, toast} from 'amis-ui';
+import {render as renderAmis} from '@amis-next/amis';
+import {ToastComponent, AlertComponent, alert, confirm, toast} from '@amis-next/amis-ui';
 
 class MyComponent extends React.Component<any, any> {
   render() {

@@ -56,8 +56,8 @@ amis 主要代码在 `src` 和 `scss` 目录下，这里主要介绍 `src` 下�
 
 ```tsx
 import React from 'react';
-import {Renderer, RendererProps, AMISSchemaBase} from 'amis-core';
-import {resolveVariable, resolveVariableAndFilter} from 'amis-core';
+import {Renderer, RendererProps, AMISSchemaBase} from '@amis-next/amis-core';
+import {resolveVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 
 // schema 是用来给编辑器提示用的，同时也作为组件 props 的类型定义
 export interface AvatarSchema extends AMISSchemaBase {

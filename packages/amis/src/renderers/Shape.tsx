@@ -12,8 +12,8 @@ import {
   filter,
   Renderer,
   RendererProps
-} from 'amis-core';
-import {Shape, IShapeType} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Shape, IShapeType} from '@amis-next/amis-ui';
 import cx from 'classnames';
 import {BaseSchema} from '../Schema';
 

@@ -1,16 +1,16 @@
-import {Button} from 'amis-ui';
+import {Button} from '@amis-next/amis-ui';
 import React from 'react';
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
   BasicPanelItem,
   BasicToolbarItem,
   BuildPanelEventContext
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {diff} from 'amis-editor-core';
-import type {SchemaCollection} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {diff} from '@amis-next/amis-editor-core';
+import type {SchemaCollection} from '@amis-next/amis';
 
 export class ActionPlugin extends BasePlugin {
   static id = 'ActionPlugin';

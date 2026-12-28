@@ -1,6 +1,6 @@
 import React from 'react';
-import {Layout, AsideNav, Spinner, NotFound} from 'amis-ui';
-import {eachTree, TreeArray, TreeItem} from 'amis-core';
+import {Layout, AsideNav, Spinner, NotFound} from '@amis-next/amis-ui';
+import {eachTree, TreeArray, TreeItem} from '@amis-next/amis-core';
 import {
   HashRouter as Router,
   Route,

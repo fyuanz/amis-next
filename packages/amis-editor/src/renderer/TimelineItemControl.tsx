@@ -2,17 +2,17 @@
  * @file Timeline组件节点的可视化编辑控件
  */
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import cx from 'classnames';
 import uniqBy from 'lodash/uniqBy';
 import Sortable from 'sortablejs';
-import {render as amisRender, FormItem, Icon} from 'amis';
-import {getI18nEnabled} from 'amis-editor-core';
-import {autobind} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
-import {isExpression} from 'amis-core';
-import type {FormControlProps} from 'amis-core';
-import type {SchemaApi} from 'amis';
+import {render as amisRender, FormItem, Icon} from '@amis-next/amis';
+import {getI18nEnabled} from '@amis-next/amis-editor-core';
+import {autobind} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
+import {isExpression} from '@amis-next/amis-core';
+import type {FormControlProps} from '@amis-next/amis-core';
+import type {SchemaApi} from '@amis-next/amis';
 
 type TimelineItem = {
   title: string;

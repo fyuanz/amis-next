@@ -11,12 +11,12 @@ import {
   RendererProps,
   resolveVariableAndFilter,
   ScopedContext
-} from 'amis-core';
-import {FormItem, FormControlProps} from 'amis-core';
-import {filter} from 'amis-core';
+} from '@amis-next/amis-core';
+import {FormItem, FormControlProps} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
 import {QRCode as QRCodeRender} from 'qrcode-react-next';
 import {BaseSchema, AMISClassName} from '../Schema';
-import {getPropValue} from 'amis-core';
+import {getPropValue} from '@amis-next/amis-core';
 import mapValues from 'lodash/mapValues';
 import {saveAs} from 'file-saver';
 

@@ -10,8 +10,8 @@ import {
   evalTrackExpression,
   TestIdBuilder,
   filterClassNameObject
-} from 'amis-core';
-import {BadgeObject, Checkbox, Icon, Spinner} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {BadgeObject, Checkbox, Icon, Spinner} from '@amis-next/amis-ui';
 import React from 'react';
 
 export interface CellProps extends ThemeProps {

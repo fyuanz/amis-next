@@ -12,15 +12,15 @@ import {
   PlaybackRateMenuButton
   // @ts-ignore
 } from 'video-react';
-import {autobind, getPropValue, padArr} from 'amis-core';
-import {Renderer, RendererProps} from 'amis-core';
-import {resolveVariable} from 'amis-core';
-import {filter} from 'amis-core';
-import {CustomStyle, setThemeClassName} from 'amis-core';
+import {autobind, getPropValue, padArr} from '@amis-next/amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {resolveVariable} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {CustomStyle, setThemeClassName} from '@amis-next/amis-core';
 // import css
 // import 'video-react/dist/video-react.css';
 import {BaseSchema, AMISClassName, SchemaUrlPath} from '../Schema';
-import {AMISSchemaBase} from 'amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * 视频播放器组件，用于播放视频内容。支持封面、自动播放、倍速、弹幕等配置。

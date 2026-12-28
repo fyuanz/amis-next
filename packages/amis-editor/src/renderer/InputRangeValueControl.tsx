@@ -4,9 +4,9 @@
  */
 
 import React, {useCallback} from 'react';
-import {FormItem} from 'amis';
+import {FormItem} from '@amis-next/amis';
 
-import type {FormControlProps} from 'amis-core';
+import type {FormControlProps} from '@amis-next/amis-core';
 
 export interface InputRangeValueProps extends FormControlProps {
   value?: any;

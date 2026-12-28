@@ -1,6 +1,9 @@
-import {RendererPluginAction, registerEditorPlugin} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+import {
+  RendererPluginAction,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 import React from 'react';
 import {buildLinkActionDesc} from '../renderer/event-control';
 

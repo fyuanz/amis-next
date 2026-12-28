@@ -12,11 +12,11 @@ import {
   labelToString,
   filter,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema, SchemaObject} from '../Schema';
-import {Tag} from 'amis-ui';
+import {Tag} from '@amis-next/amis-ui';
 import {AMISTagSchema} from './Tag';
-import {createObject} from 'amis-core';
+import {createObject} from '@amis-next/amis-core';
 
 type Words = string | string[];
 /**

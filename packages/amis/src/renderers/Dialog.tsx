@@ -9,23 +9,23 @@ import {
   setThemeClassName,
   ValidateError,
   RendererEvent
-} from 'amis-core';
-import {Renderer, RendererProps} from 'amis-core';
-import {SchemaNode, Schema, ActionObject} from 'amis-core';
-import {filter} from 'amis-core';
-import {Modal, SpinnerExtraProps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {SchemaNode, Schema, ActionObject} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {Modal, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {
   guid,
   isVisible,
   autobind,
   createObject,
   isObjectShallowModified
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {reaction} from 'mobx';
-import {Icon} from 'amis-ui';
-import {ModalStore, IModalStore} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {Spinner} from 'amis-ui';
+import {Icon} from '@amis-next/amis-ui';
+import {ModalStore, IModalStore} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {Spinner} from '@amis-next/amis-ui';
 import {
   IServiceStore,
   AMISDialogSchemaBase,
@@ -33,7 +33,7 @@ import {
   AMISSchemaCollection,
   CustomStyle,
   AMISButtonSchema
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName, SchemaName, SchemaTpl} from '../Schema';
 import {ActionSchema} from './Action';
 import {isAlive} from 'mobx-state-tree';

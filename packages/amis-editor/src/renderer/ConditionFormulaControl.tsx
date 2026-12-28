@@ -8,11 +8,16 @@ import {
   autobind,
   FormControlProps,
   flattenTree
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {FormItem, Button, PickerContainer, ConditionBuilderFields} from 'amis';
+import {
+  FormItem,
+  Button,
+  PickerContainer,
+  ConditionBuilderFields
+} from '@amis-next/amis';
 import {reaction} from 'mobx';
-import {getConditionVariables} from 'amis-editor-core';
+import {getConditionVariables} from '@amis-next/amis-editor-core';
 
 interface ConditionFormulaControlProps extends FormControlProps {
   /**

@@ -17,7 +17,7 @@ import {
   autobind,
   ucFirst,
   TestIdBuilder
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 export type ValueType = string | number;
 

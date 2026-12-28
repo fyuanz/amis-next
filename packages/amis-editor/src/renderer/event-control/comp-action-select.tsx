@@ -2,8 +2,8 @@
  * 组件专有动作选择器
  */
 
-import {Option, Select} from 'amis';
-import {RendererProps, getRendererByName} from 'amis-core';
+import {Option, Select} from '@amis-next/amis';
+import {RendererProps, getRendererByName} from '@amis-next/amis-core';
 import React from 'react';
 import {getActionsByRendererName} from './helper';
 

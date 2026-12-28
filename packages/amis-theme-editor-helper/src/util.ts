@@ -1,4 +1,4 @@
-import {PlainObject, filter} from 'amis-core';
+import {PlainObject, filter} from '@amis-next/amis-core';
 import cloneDeep from 'lodash/cloneDeep';
 
 const THEME_CSS_VAR = [

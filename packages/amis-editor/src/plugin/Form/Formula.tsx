@@ -1,6 +1,6 @@
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BasePlugin} from 'amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BasePlugin} from '@amis-next/amis-editor-core';
 
 export class FormulaControlPlugin extends BasePlugin {
   static id = 'FormulaControlPlugin';

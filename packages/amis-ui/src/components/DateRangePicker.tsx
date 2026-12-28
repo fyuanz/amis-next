@@ -5,7 +5,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import moment, {locale, unitOfTime} from 'moment';
 import omit from 'lodash/omit';
 import kebabCase from 'lodash/kebabCase';
@@ -21,7 +21,7 @@ import {
   ucFirst,
   localeable,
   str2function
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {Icon} from './icons';
 import {ShortCuts, ShortCutDateRange} from './DatePicker';
 import Calendar from './calendar/Calendar';
@@ -31,14 +31,14 @@ import Input from './Input';
 import Button from './Button';
 
 import type {Moment} from 'moment';
-import type {PlainObject, ThemeProps, LocaleProps} from 'amis-core';
+import type {PlainObject, ThemeProps, LocaleProps} from '@amis-next/amis-core';
 import type {
   ViewMode,
   ChangeEventViewMode,
   MutableUnitOfTime,
   ChangeEventViewStatus
 } from './calendar/Calendar';
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface DateRangePickerProps extends ThemeProps, LocaleProps {
   className?: string;

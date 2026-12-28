@@ -156,7 +156,9 @@ function getPlugins(format = 'esm') {
   ].reduce(
     (prev, current) => ({
       ...prev,
-      [current]: [
+      [current === 'monaco-editor' || current === 'office-viewer'
+        ? current
+        : '@amis-next/' + current]: [
         current === 'monaco-editor'
           ? path.resolve(
               __dirname,
@@ -214,27 +216,27 @@ function getPlugins(format = 'esm') {
             [
               'import',
               {
-                libraryName: 'amis-ui',
+                libraryName: '@amis-next/amis-ui',
                 libraryDirectory: 'lib',
                 camel2DashComponentName: false,
                 customName: (name, file) => {
                   if (
                     ['alert', 'confirm', 'setRenderSchemaFn'].includes(name)
                   ) {
-                    return `amis-ui/lib/components/Alert`;
+                    return `@amis-next/amis-ui/lib/components/Alert`;
                   } else if (['toast'].includes(name)) {
-                    return `amis-ui/lib/components/Toast`;
+                    return `@amis-next/amis-ui/lib/components/Toast`;
                   } else if ('NotFound' === name) {
-                    return `amis-ui/lib/components/404`;
+                    return `@amis-next/amis-ui/lib/components/404`;
                   } else if (['withStore', 'withRemoteConfig', 'HTMLFilterContext'].includes(name)) {
-                    return `amis-ui/lib/${name}`;
+                    return `@amis-next/amis-ui/lib/${name}`;
                   } /* else if (name[0].toUpperCase() === name[0]) {
-                    return `amis-ui/lib/components/${name}`;
+                    return `@amis-next/amis-ui/lib/components/${name}`;
                   }*/
-                  return `amis-ui/lib/components/${name}`;
+                  return `@amis-next/amis-ui/lib/components/${name}`;
                 }
               },
-              'amis-ui'
+              '@amis-next/amis-ui'
             ]
           ]
         }),

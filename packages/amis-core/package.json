@@ -1,5 +1,5 @@
 {
-  "name": "amis-core",
+  "name": "@amis-next/amis-core",
   "version": "6.13.0",
   "description": "amis-core",
   "main": "lib/index.js",
@@ -59,7 +59,7 @@
   ],
   "dependencies": {
     "@rc-component/mini-decimal": "^1.0.1",
-    "amis-formula": "^6.13.0",
+    "@amis-next/amis-formula": "^6.13.0",
     "classnames": "2.3.2",
     "cross-env": "^7.0.3",
     "file-saver": "^2.0.2",
@@ -81,7 +81,7 @@
     "react-is": ">=16.8.6"
   },
   "peerDependencies": {
-    "amis-formula": "*",
+    "@amis-next/amis-formula": "*",
     "react": ">=16.8.6",
     "react-dom": ">=16.8.6"
   },
@@ -109,8 +109,8 @@
     "moduleNameMapper": {
       "\\.(css|less|sass|scss)$": "<rootDir>/../../__mocks__/styleMock.js",
       "\\.(svg)$": "<rootDir>/../../__mocks__/svgMock.js",
-      "^amis\\-core$": "<rootDir>/../../packages/amis-core/src/index.tsx",
-      "^amis\\-formula$": "<rootDir>/../../packages/amis-formula/src/index.ts"
+      "^@amis-next/amis\\-core$": "<rootDir>/../../packages/amis-core/src/index.tsx",
+      "^@amis-next/amis\\-formula$": "<rootDir>/../../packages/amis-formula/src/index.ts"
     },
     "setupFilesAfterEnv": [
       "<rootDir>/../amis-core/__tests__/jest.setup.js"

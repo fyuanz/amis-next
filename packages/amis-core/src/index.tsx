@@ -120,8 +120,8 @@ import {
   parse,
   registerFilter,
   registerFunction
-} from 'amis-formula';
-import type {FilterContext} from 'amis-formula';
+} from '@amis-next/amis-formula';
+import type {FilterContext} from '@amis-next/amis-formula';
 import LazyComponent from './components/LazyComponent';
 import Overlay from './components/Overlay';
 import PopOver from './components/PopOver';

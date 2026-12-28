@@ -1,6 +1,6 @@
 import React from 'react';
-import {themeable, ThemeProps} from 'amis-core';
-import {autobind} from 'amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
 import {Icon} from './icons';
 
 export interface LinkProps

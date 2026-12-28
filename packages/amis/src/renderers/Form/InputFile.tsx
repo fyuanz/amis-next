@@ -5,23 +5,28 @@ import {
   prettyBytes,
   resolveEventData,
   AMISFormItem
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import find from 'lodash/find';
 import isPlainObject from 'lodash/isPlainObject';
-import {Payload, ApiObject, ApiString, ActionObject} from 'amis-core';
-import {qsstringify, createObject, guid, isEmpty} from 'amis-core';
+import {
+  Payload,
+  ApiObject,
+  ApiString,
+  ActionObject
+} from '@amis-next/amis-core';
+import {qsstringify, createObject, guid, isEmpty} from '@amis-next/amis-core';
 import {
   buildApi,
   isEffectiveApi,
   normalizeApi,
   isApiOutdated,
   isApiOutdatedWithData
-} from 'amis-core';
-import {Icon} from 'amis-ui';
-import {TooltipWrapper, Button} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
+import {TooltipWrapper, Button} from '@amis-next/amis-ui';
 import DropZone from 'react-dropzone';
 import {FileRejection} from 'react-dropzone';
-import {dataMapping} from 'amis-core';
+import {dataMapping} from '@amis-next/amis-core';
 import {
   FormBaseControlSchema,
   SchemaApi,
@@ -30,7 +35,7 @@ import {
 } from '../../Schema';
 import merge from 'lodash/merge';
 import omit from 'lodash/omit';
-import {filter} from 'amis-core';
+import {filter} from '@amis-next/amis-core';
 
 /**
  * File 文件上传控件

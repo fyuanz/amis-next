@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import isEqual from 'lodash/isEqual';
 
 import {
@@ -13,7 +13,7 @@ import {
   ClassNamesFn,
   LocaleProps,
   localeable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import HeadCellDropDown, {
   FilterDropdownProps,
   FilterPayload
@@ -21,7 +21,7 @@ import HeadCellDropDown, {
 import CheckBox from '../Checkbox';
 import Button from '../Button';
 import {Icon} from '../icons';
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface Props extends ThemeProps, LocaleProps {
   column: any;

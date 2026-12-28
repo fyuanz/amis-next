@@ -46,7 +46,7 @@ import {
   getMatchedEventTargets,
   loopTooMuch,
   filterClassNameObject
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   Button,
   Icon,
@@ -54,7 +54,7 @@ import {
   Checkbox,
   Spinner,
   SpinnerExtraProps
-} from 'amis-ui';
+} from '@amis-next/amis-ui';
 import {TableCell} from './TableCell';
 import type {AMISAutoGenerateFilterObject} from '../CRUD';
 import {HeadCellFilterDropDown} from './HeadCellFilterDropdown';
@@ -91,7 +91,7 @@ import type {
   AMISBadgeBase,
   AMISSchemaBase,
   AMISRemarkBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 /**
  * 表格列配置，不指定类型时默认为文本类型

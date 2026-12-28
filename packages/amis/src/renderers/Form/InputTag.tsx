@@ -5,27 +5,27 @@ import {
   Option,
   resolveEventData,
   getVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import Downshift from 'downshift';
 import find from 'lodash/find';
 import isInteger from 'lodash/isInteger';
 import unionWith from 'lodash/unionWith';
 import compact from 'lodash/compact';
 import uniq from 'lodash/uniq';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {PopUp, ResultBox, SpinnerExtraProps} from 'amis-ui';
-import {autobind, filterTree, createObject} from 'amis-core';
-import {Spinner} from 'amis-ui';
-import {Overlay} from 'amis-core';
-import {PopOver} from 'amis-core';
-import {ListMenu, Button} from 'amis-ui';
-import {ActionObject} from 'amis-core';
-import {isMobile} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {PopUp, ResultBox, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {autobind, filterTree, createObject} from '@amis-next/amis-core';
+import {Spinner} from '@amis-next/amis-ui';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
+import {ListMenu, Button} from '@amis-next/amis-ui';
+import {ActionObject} from '@amis-next/amis-core';
+import {isMobile} from '@amis-next/amis-core';
 import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 import {AMISTooltipWrapperSchema} from '../TooltipWrapper';
 import {matchSorter} from 'match-sorter';
-import {AMISFormItemWithOptions} from 'amis-core';
+import {AMISFormItemWithOptions} from '@amis-next/amis-core';
 
 /**
  * Tag 输入框

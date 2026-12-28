@@ -4,13 +4,13 @@ import {
   FormControlProps,
   FormBaseControl,
   AMISFormItem
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {TableCell} from '../Table';
 import PopOver, {SchemaPopOver} from '../PopOver';
 import QuickEdit, {SchemaQuickEdit} from '../QuickEdit';
 
 import Copyable, {SchemaCopyable} from '../Copyable';
-import {extendObject, ucFirst} from 'amis-core';
+import {extendObject, ucFirst} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
 import {
   FormBaseControlSchema,

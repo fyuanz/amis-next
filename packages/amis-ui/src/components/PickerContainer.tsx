@@ -6,11 +6,11 @@ import {
   ThemeProps,
   localeable,
   LocaleProps
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import Modal from './Modal';
 import Button from './Button';
 import ConfirmBox, {ConfirmBoxProps} from './ConfirmBox';
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface PickerContainerProps
   extends ThemeProps,

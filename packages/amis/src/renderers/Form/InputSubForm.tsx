@@ -1,18 +1,26 @@
 import React from 'react';
-import {FormItem, FormControlProps, FormBaseControl} from 'amis-core';
+import {
+  FormItem,
+  FormControlProps,
+  FormBaseControl
+} from '@amis-next/amis-core';
 import cx from 'classnames';
 import omit from 'lodash/omit';
 import pick from 'lodash/pick';
-import {createObject, guid} from 'amis-core';
-import {Icon} from 'amis-ui';
+import {createObject, guid} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import {FormBaseControlSchema, AMISClassName} from '../../Schema';
 import Sortable from 'sortablejs';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {isMobile} from 'amis-core';
-import {PopUp} from 'amis-ui';
-import {autobind} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {isMobile} from '@amis-next/amis-core';
+import {PopUp} from '@amis-next/amis-ui';
+import {autobind} from '@amis-next/amis-core';
 
-import type {AMISFormBase, AMISFormItem, TestIdBuilder} from 'amis-core';
+import type {
+  AMISFormBase,
+  AMISFormItem,
+  TestIdBuilder
+} from '@amis-next/amis-core';
 /**
  * SubForm 子表单
  * 文档：https://aisuda.bce.baidu.com/amis/zh-CN/components/form/subform

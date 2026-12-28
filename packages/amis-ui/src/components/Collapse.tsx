@@ -5,15 +5,15 @@
  */
 
 import React from 'react';
-import {ClassNamesFn, ThemeProps, themeable} from 'amis-core';
+import {ClassNamesFn, ThemeProps, themeable} from '@amis-next/amis-core';
 import Transition, {
   EXITED,
   ENTERING,
   EXITING
 } from 'react-transition-group/Transition';
-import {autobind} from 'amis-core';
-import {isClickOnInput} from 'amis-core';
-import {TranslateFn} from 'amis-core';
+import {autobind} from '@amis-next/amis-core';
+import {isClickOnInput} from '@amis-next/amis-core';
+import {TranslateFn} from '@amis-next/amis-core';
 import {Icon} from './icons';
 
 const collapseStyles: {

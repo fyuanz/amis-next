@@ -156,7 +156,7 @@ function getPlugins(format = 'esm') {
   const overridePaths = ['amis-formula'].reduce(
     (prev, current) => ({
       ...prev,
-      [current]: [getCompiledEntryPath(current, format)]
+      ['@amis-next/' + current]: [getCompiledEntryPath(current, format)]
     }),
     {}
   );

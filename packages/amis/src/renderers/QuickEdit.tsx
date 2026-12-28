@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {
   AMISFormSchema,
   AMISSchema,
@@ -14,12 +14,12 @@ import {
   getRendererByName,
   noop,
   setVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import hoistNonReactStatic from 'hoist-non-react-statics';
-import {ActionObject} from 'amis-core';
+import {ActionObject} from '@amis-next/amis-core';
 import keycode from 'keycode';
-import {Overlay} from 'amis-core';
-import {PopOver, AMISSchemaCollection} from 'amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver, AMISSchemaCollection} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
 import {AMISFormBase} from 'packages/amis-core/lib';
 import {SchemaApi} from '../Schema';

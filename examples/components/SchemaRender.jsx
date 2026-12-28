@@ -1,8 +1,8 @@
 import React from 'react';
-import {render, toast, makeTranslator, LazyComponent, Drawer} from 'amis';
+import {render, toast, makeTranslator, LazyComponent, Drawer} from '@amis-next/amis';
 import axios from 'axios';
 import Portal from 'react-overlays/Portal';
-import {normalizeLink} from 'amis-core';
+import {normalizeLink} from '@amis-next/amis-core';
 import {withRouter} from 'react-router-dom';
 import copy from 'copy-to-clipboard';
 import {
@@ -11,13 +11,13 @@ import {
   attachmentAdpator,
   supportsMjs,
   setGlobalOptions
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import isPlainObject from 'lodash/isPlainObject';
 import {pdfUrlLoad} from '../loadPdfjsWorker';
 
 function loadEditor() {
   return new Promise(resolve =>
-    import('amis-ui').then(component => resolve(component.Editor))
+    import('@amis-next/amis-ui').then(component => resolve(component.Editor))
   );
 }
 

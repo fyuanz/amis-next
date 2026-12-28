@@ -1,9 +1,9 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import BaseTextArea from 'react-textarea-autosize';
-import {localeable, LocaleProps, TestIdBuilder} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
-import {autobind, ucFirst} from 'amis-core';
+import {localeable, LocaleProps, TestIdBuilder} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {autobind, ucFirst} from '@amis-next/amis-core';
 import {Icon} from './icons';
 
 export interface TextAreaProps extends ThemeProps, LocaleProps {

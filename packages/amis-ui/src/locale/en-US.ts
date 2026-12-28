@@ -1,4 +1,4 @@
-import {registerLocale as register} from 'amis-core';
+import {registerLocale as register} from '@amis-next/amis-core';
 
 register('en-US', {
   'Action.countDown': 'Wait for ${timeLeft}s',

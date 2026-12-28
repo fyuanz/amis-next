@@ -1,7 +1,14 @@
-import {getI18nEnabled, registerEditorPlugin} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl, tipedLabel} from 'amis-editor-core';
-import {mockValue} from 'amis-editor-core';
+import {
+  getI18nEnabled,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  tipedLabel
+} from '@amis-next/amis-editor-core';
+import {mockValue} from '@amis-next/amis-editor-core';
 
 export class ImagesPlugin extends BasePlugin {
   static id = 'ImagesPlugin';

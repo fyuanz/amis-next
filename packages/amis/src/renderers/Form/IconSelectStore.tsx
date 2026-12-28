@@ -1,5 +1,9 @@
 import cloneDeep from 'lodash/cloneDeep';
-import {TranslateFn, makeTranslator, getDefaultLocale} from 'amis-core';
+import {
+  TranslateFn,
+  makeTranslator,
+  getDefaultLocale
+} from '@amis-next/amis-core';
 
 export interface SvgIcon {
   name: string;

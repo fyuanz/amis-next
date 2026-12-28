@@ -17,13 +17,13 @@ title: 可视化编辑器
 如果你没有使用 amis 内置渲染器，推荐只使用 `amis-editor-core`，否则推荐使用 `amis-editor`。这里主要介绍 `amis-editor`, `amis-editor-core` 的使用方式是一样的。
 
 ```
-npm i amis-editor
+npm i @amis-next/amis-editor
 ```
 
 通过 `npm` 安装完后，在 React 项目中这样使用：
 
 ```jsx
-import {Editor} from 'amis-editor';
+import {Editor} from '@amis-next/amis-editor';
 
 
 render() {
@@ -85,7 +85,7 @@ render() {
 
 ```jsx
 import React from 'react';
-import {Renderer} from 'amis';
+import {Renderer} from '@amis-next/amis';
 
 @Renderer({
   type: 'my-renderer',
@@ -114,7 +114,7 @@ export default class MyRenderer extends React.Component<MyRendererProps> {
 效果都一样，重点还是怎么写个 Plugin，示例：
 
 ```jsx
-import {BasePlugin} from 'amis-editor';
+import {BasePlugin} from '@amis-next/amis-editor';
 
 export class MyRendererPlugin extends BasePlugin {
   // 这里要跟对应的渲染器名字对应上
@@ -180,7 +180,7 @@ export class MyRendererPlugin extends BasePlugin {
 
 ```jsx
 // 方式 1，注册默认插件，所有编辑器实例都会自动实例话。
-import {registerEditorPlugin} from 'amis-editor';
+import {registerEditorPlugin} from '@amis-next/amis-editor';
 
 registerEditorPlugin(MyRendererPlugin);
 
@@ -596,7 +596,7 @@ export class MyRenderer extends React.Component {
 然后[插件](https://github.com/aisuda/amis-editor-demo?tab=readme-ov-file#%E6%89%A9%E5%85%85%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BC%96%E8%BE%91%E5%99%A8%E6%96%B0%E7%89%88)中修改继承类，即可完成拖拽调整宽高：
 
 ```tsx
-import {LayoutBasePlugin} from 'amis-editor';
+import {LayoutBasePlugin} from '@amis-next/amis-editor';
 
 export class MyRendererPlugin extends LayoutBasePlugin {
   // ...

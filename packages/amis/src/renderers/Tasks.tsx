@@ -1,15 +1,15 @@
 import React from 'react';
-import {Renderer, RendererProps} from 'amis-core';
-import {ServiceStore, IServiceStore} from 'amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {ServiceStore, IServiceStore} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {getExprProperties} from 'amis-core';
-import {Api, ApiObject, Payload} from 'amis-core';
+import {getExprProperties} from '@amis-next/amis-core';
+import {Api, ApiObject, Payload} from '@amis-next/amis-core';
 import update from 'immutability-helper';
-import {isEffectiveApi, isApiOutdated} from 'amis-core';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
+import {isEffectiveApi, isApiOutdated} from '@amis-next/amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {BaseSchema, SchemaApi, AMISClassName, SchemaName} from '../Schema';
-import {createObject} from 'amis-core';
+import {createObject} from '@amis-next/amis-core';
 
 /**
  * Tasks 渲染器，格式说明

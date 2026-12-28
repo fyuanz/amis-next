@@ -7,10 +7,10 @@ import {
   BaseEventContext,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
-import {getRendererByName} from 'amis-core';
+} from '@amis-next/amis-editor-core';
+import {getRendererByName} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
-import type {Schema} from 'amis';
+import type {Schema} from '@amis-next/amis';
 import {ValidatorTag} from '../../validator';
 import {
   getEventControlConfig,

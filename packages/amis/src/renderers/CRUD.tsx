@@ -23,15 +23,19 @@ import {
   AMISButton,
   AMISButtonSchema,
   AMISTemplate
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   SchemaNode,
   Schema,
   ActionObject,
   PlainObject,
   AMISExpression
-} from 'amis-core';
-import {CRUDStore, ICRUDStore, getMatchedEventTargets} from 'amis-core';
+} from '@amis-next/amis-core';
+import {
+  CRUDStore,
+  ICRUDStore,
+  getMatchedEventTargets
+} from '@amis-next/amis-core';
 import {
   createObject,
   extendObject,
@@ -45,20 +49,24 @@ import {
   isIntegerInRange,
   spliceTree,
   BaseSchemaWithoutType
-} from 'amis-core';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import {Button, SpinnerExtraProps, TooltipWrapper} from 'amis-ui';
-import {Select} from 'amis-ui';
-import {getExprProperties, isObject} from 'amis-core';
+} from '@amis-next/amis-core';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import {Button, SpinnerExtraProps, TooltipWrapper} from '@amis-next/amis-ui';
+import {Select} from '@amis-next/amis-ui';
+import {getExprProperties, isObject} from '@amis-next/amis-core';
 import pick from 'lodash/pick';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {evalExpression, filter} from 'amis-core';
-import {isEffectiveApi, isApiOutdated, str2function} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {evalExpression, filter} from '@amis-next/amis-core';
+import {
+  isEffectiveApi,
+  isApiOutdated,
+  str2function
+} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
 import find from 'lodash/find';
 import findIndex from 'lodash/findIndex';
-import {Html} from 'amis-ui';
-import {Icon, confirm} from 'amis-ui';
+import {Html} from '@amis-next/amis-ui';
+import {Icon, confirm} from '@amis-next/amis-ui';
 import {
   BaseSchema,
   SchemaApi,
@@ -83,14 +91,14 @@ import {
   parsePrimitiveQueryString,
   isMobile,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 import type {AMISPaginationSchema, PaginationProps} from './Pagination';
 import {isAlive} from 'mobx-state-tree';
 import isPlainObject from 'lodash/isPlainObject';
 import memoize from 'lodash/memoize';
-import {Spinner} from 'amis-ui';
-import {AutoFoldedList} from 'amis-ui';
+import {Spinner} from '@amis-next/amis-ui';
+import {AutoFoldedList} from '@amis-next/amis-ui';
 import {getQuickEditApi, type AMISQuickEditObject} from './QuickEdit';
 
 interface AMISLoadMoreConfig {

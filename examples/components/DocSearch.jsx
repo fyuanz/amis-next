@@ -3,7 +3,7 @@
  */
 import React from 'react';
 import axios from 'axios';
-import {Icon, Drawer, SearchBox} from 'amis';
+import {Icon, Drawer, SearchBox} from '@amis-next/amis';
 
 let ContextPath = '';
 

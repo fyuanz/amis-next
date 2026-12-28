@@ -9,9 +9,9 @@ import {
   filter,
   getPropValue,
   resolveVariableAndFilter
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
-import {MultilineText} from 'amis-ui';
+import {MultilineText} from '@amis-next/amis-ui';
 
 /**
  * MultilineText

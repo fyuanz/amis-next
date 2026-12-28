@@ -19,11 +19,14 @@ import type {
   RendererConfig,
   RendererProps,
   Schema
-} from 'amis-core';
-import type {MenuDivider, MenuItem} from 'amis-ui/lib/components/ContextMenu';
-import type {BaseSchema, SchemaCollection} from 'amis';
+} from '@amis-next/amis-core';
+import type {
+  MenuDivider,
+  MenuItem
+} from '@amis-next/amis-ui/lib/components/ContextMenu';
+import type {BaseSchema, SchemaCollection} from '@amis-next/amis';
 import type {AsyncLayerOptions} from './component/AsyncLayer';
-import type {SchemaType} from 'amis/lib/Schema';
+import type {SchemaType} from '@amis-next/amis/lib/Schema';
 
 /**
  * 区域的定义，容器渲染器都需要定义区域信息。

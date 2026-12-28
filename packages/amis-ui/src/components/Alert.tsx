@@ -8,10 +8,10 @@ import {flushSync} from 'react-dom';
 import {createRoot} from 'react-dom/client';
 import Modal from './Modal';
 import Button from './Button';
-import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
-import {LocaleProps, localeable} from 'amis-core';
+import {ClassNamesFn, themeable, ThemeProps} from '@amis-next/amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import Html from './Html';
-import type {PlainObject} from 'amis-core';
+import type {PlainObject} from '@amis-next/amis-core';
 export interface AlertProps extends ThemeProps, LocaleProps {
   container?: any;
   confirmText?: string;

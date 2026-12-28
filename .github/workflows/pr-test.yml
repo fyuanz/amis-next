@@ -29,19 +29,19 @@ jobs:
           npm i --legacy-peer-deps
           cd ../../
       - name: build amis-formula
-        run: npm run build --workspace amis-formula
+        run: npm run build --workspace @amis-next/amis-formula
       - name: build amis-core
-        run: npm run build --workspace amis-core
+        run: npm run build --workspace @amis-next/amis-core
       - name: build amis-ui
-        run: npm run build --workspace amis-ui
+        run: npm run build --workspace @amis-next/amis-ui
       - name: build amis
-        run: npm run build --workspace amis
+        run: npm run build --workspace @amis-next/amis
       - name: check schema.json
         run: cp ./packages/amis/schema.json .
       - name: build amis-editor-core
-        run: npm run build --workspace amis-editor-core
+        run: npm run build --workspace @amis-next/amis-editor-core
       - name: build amis-editor
-        run: npm run build --workspace amis-editor
+        run: npm run build --workspace @amis-next/amis-editor
       # known-red ratchet baseline (docs/dev/baseline.json) is the single source of pass/fail;
       # raw typecheck/test would be structurally red. See ADR-0001.
       - name: SDD verify (typecheck + jest workspaces, ratchet baseline)

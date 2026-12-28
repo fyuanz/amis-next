@@ -4,13 +4,17 @@
 import React from 'react';
 import cx from 'classnames';
 import Sortable from 'sortablejs';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {FormItem, Icon} from 'amis';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {FormItem, Icon} from '@amis-next/amis';
 
-import {FormControlProps, Option, optionValueCompare} from 'amis-core';
-import {BaseEventContext, getSchemaTpl} from 'amis-editor-core';
+import {
+  FormControlProps,
+  Option,
+  optionValueCompare
+} from '@amis-next/amis-core';
+import {BaseEventContext, getSchemaTpl} from '@amis-next/amis-editor-core';
 
-import {autobind} from 'amis-editor-core';
+import {autobind} from '@amis-next/amis-editor-core';
 import {FormulaDateType} from './FormulaControl';
 
 const DefaultValue = [

@@ -1,7 +1,12 @@
 import React from 'react';
 import cx from 'classnames';
 import {Circle} from 'rc-progress';
-import {ClassNamesFn, ClassName, themeable, ThemeProps} from 'amis-core';
+import {
+  ClassNamesFn,
+  ClassName,
+  themeable,
+  ThemeProps
+} from '@amis-next/amis-core';
 
 interface ColorProps {
   value: number;

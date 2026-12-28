@@ -3,18 +3,18 @@ import {
   OptionsControl,
   resolveEventData,
   getVariable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import React from 'react';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
 import {BaseTabsTransferRenderer} from './TabsTransfer';
-import {TabsTransferPicker} from 'amis-ui';
+import {TabsTransferPicker} from '@amis-next/amis-ui';
 import {AMISTransferSchemaBase} from './Transfer';
-import {autobind, createObject} from 'amis-core';
-import {Selection as BaseSelection} from 'amis-ui';
-import {ActionObject, toNumber} from 'amis-core';
-import type {ItemRenderStates} from 'amis-ui/lib/components/Selection';
+import {autobind, createObject} from '@amis-next/amis-core';
+import {Selection as BaseSelection} from '@amis-next/amis-ui';
+import {ActionObject, toNumber} from '@amis-next/amis-core';
+import type {ItemRenderStates} from '@amis-next/amis-ui/lib/components/Selection';
 import {supportStatic} from './StaticHoc';
-import {isMobile} from 'amis-core';
+import {isMobile} from '@amis-next/amis-core';
 
 /**
  * TabsTransferPicker 穿梭器的弹框形态

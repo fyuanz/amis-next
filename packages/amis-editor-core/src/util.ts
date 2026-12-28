@@ -1,16 +1,16 @@
 /**
  * @file 功能类函数集合。
  */
-import {hasIcon, mapObject, utils} from 'amis';
-import type {PlainObject, Schema, SchemaNode} from 'amis';
-import {getGlobalData} from 'amis-theme-editor-helper';
+import {hasIcon, mapObject, utils} from '@amis-next/amis';
+import type {PlainObject, Schema, SchemaNode} from '@amis-next/amis';
+import {getGlobalData} from '@amis-next/amis-theme-editor-helper';
 import {
   mapTree,
   isExpression,
   resolveVariableAndFilter,
   filterTree
-} from 'amis-core';
-import type {VariableItem} from 'amis-ui';
+} from '@amis-next/amis-core';
+import type {VariableItem} from '@amis-next/amis-ui';
 import {isObservable, reaction} from 'mobx';
 import DeepDiff, {Diff} from 'deep-diff';
 import assign from 'lodash/assign';
@@ -22,9 +22,9 @@ import debounce from 'lodash/debounce';
 import merge from 'lodash/merge';
 import {EditorModalBody} from './store/editor';
 import {filter} from 'lodash';
-import type {SchemaType} from 'amis/lib/Schema';
-import type {DialogSchema} from 'amis/lib/renderers/Dialog';
-import type {DrawerSchema} from 'amis/lib/renderers/Drawer';
+import type {SchemaType} from '@amis-next/amis/lib/Schema';
+import type {DialogSchema} from '@amis-next/amis/lib/renderers/Dialog';
+import type {DrawerSchema} from '@amis-next/amis/lib/renderers/Drawer';
 
 const {
   guid,

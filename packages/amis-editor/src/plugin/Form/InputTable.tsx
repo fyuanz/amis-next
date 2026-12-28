@@ -15,10 +15,10 @@ import {
   EditorNodeType,
   EditorManager,
   RAW_TYPE_MAP
-} from 'amis-editor-core';
-import {someTree} from 'amis-core';
-import type {SchemaType} from 'amis';
-import {isObject} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {someTree} from '@amis-next/amis-core';
+import type {SchemaType} from '@amis-next/amis';
+import {isObject} from '@amis-next/amis';
 import set from 'lodash/set';
 import {DSBuilderManager} from '../../builder/DSBuilderManager';
 import {ValidatorTag} from '../../validator';

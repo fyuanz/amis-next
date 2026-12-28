@@ -1,4 +1,4 @@
-import {render, RendererProps} from 'amis';
+import {render, RendererProps} from '@amis-next/amis';
 import {isAlive} from 'mobx-state-tree';
 import React from 'react';
 import {NodeWrapper} from './NodeWrapper';
@@ -13,12 +13,12 @@ import {EditorManager} from '../manager';
 import flatten from 'lodash/flatten';
 // React 19 移除了 ReactDOM.render / unmountComponentAtNode，此处原本的导入已无实际调用，移除。
 import {autobind, JSONGetById, JSONUpdate, appTranslate} from '../util';
-import {ErrorBoundary, LazyComponent} from 'amis-core';
+import {ErrorBoundary, LazyComponent} from '@amis-next/amis-core';
 import {CommonConfigWrapper} from './CommonConfigWrapper';
-import type {Schema} from 'amis';
-import type {DataScope} from 'amis-core';
-import type {RendererConfig} from 'amis-core';
-import type {SchemaCollection} from 'amis';
+import type {Schema} from '@amis-next/amis';
+import type {DataScope} from '@amis-next/amis-core';
+import type {RendererConfig} from '@amis-next/amis-core';
+import type {SchemaCollection} from '@amis-next/amis';
 import {SchemaForm} from './base/SchemaForm';
 import memoize from 'lodash/memoize';
 import {FormConfigWrapper} from './FormConfigWrapper';

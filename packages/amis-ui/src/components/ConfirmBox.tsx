@@ -2,11 +2,16 @@ import React from 'react';
 import Modal from './Modal';
 import Button from './Button';
 import Drawer from './Drawer';
-import {localeable, LocaleProps, themeable, ThemeProps} from 'amis-core';
+import {
+  localeable,
+  LocaleProps,
+  themeable,
+  ThemeProps
+} from '@amis-next/amis-core';
 import Spinner from './Spinner';
 import PopUp from './PopUp';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import type {TestIdBuilder} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface ConfirmBoxProps extends LocaleProps, ThemeProps {
   show?: boolean;

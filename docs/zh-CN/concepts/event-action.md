@@ -2649,8 +2649,8 @@ import {
   ListenerContext,
   registerAction,
   RendererAction
-} from 'amis-core';
-import {RendererEvent} from 'amis-core';
+} from '@amis-next/amis-core';
+import {RendererEvent} from '@amis-next/amis-core';
 
 // 动作定义
 interface IMyAction extends ListenerAction {

@@ -1,10 +1,10 @@
-import {registerEditorPlugin} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   LayoutBasePlugin,
   RegionConfig,
   BaseEventContext
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
 
 export class WrapperPlugin extends LayoutBasePlugin {
   static id = 'WrapperPlugin';

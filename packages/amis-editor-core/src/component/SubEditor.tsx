@@ -1,8 +1,8 @@
 import React from 'react';
 import {EditorManager} from '../manager';
 import {EditorStoreType} from '../store/editor';
-import {render} from 'amis';
-import {createObject, RenderOptions} from 'amis-core';
+import {render} from '@amis-next/amis';
+import {createObject, RenderOptions} from '@amis-next/amis-core';
 
 import {observer} from 'mobx-react';
 import Editor from './Editor';

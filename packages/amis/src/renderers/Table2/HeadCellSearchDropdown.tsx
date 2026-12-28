@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {observer} from 'mobx-react';
 import {
   RendererProps,
@@ -8,9 +8,9 @@ import {
   createObject,
   ClassNamesFn,
   ITableStore2
-} from 'amis-core';
-import {Icon, HeadCellDropDown} from 'amis-ui';
-import type {FilterDropdownProps} from 'amis-ui/lib/components/table/HeadCellDropDown';
+} from '@amis-next/amis-core';
+import {Icon, HeadCellDropDown} from '@amis-next/amis-ui';
+import type {FilterDropdownProps} from '@amis-next/amis-ui/lib/components/table/HeadCellDropDown';
 
 export interface QuickSearchConfig {
   type?: string;

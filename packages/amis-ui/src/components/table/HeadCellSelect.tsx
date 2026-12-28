@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 
 import {
   themeable,
@@ -12,7 +12,7 @@ import {
   ClassNamesFn,
   LocaleProps,
   localeable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import HeadCellDropDown, {
   FilterPayload,
   FilterDropdownProps

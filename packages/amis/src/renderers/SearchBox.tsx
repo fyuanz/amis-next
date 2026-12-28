@@ -11,13 +11,13 @@ import {
   getPropValue,
   setVariable,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 import {BaseSchema, AMISClassName} from '../Schema';
-import {SearchBox} from 'amis-ui';
+import {SearchBox} from '@amis-next/amis-ui';
 
-import {ListenerAction, TestIdBuilder} from 'amis-core';
-import type {SpinnerExtraProps} from 'amis-ui';
+import {ListenerAction, TestIdBuilder} from '@amis-next/amis-core';
+import type {SpinnerExtraProps} from '@amis-next/amis-ui';
 
 /**
  * 搜索框渲染器

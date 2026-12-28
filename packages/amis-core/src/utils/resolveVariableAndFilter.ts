@@ -1,4 +1,4 @@
-import {Evaluator, parse} from 'amis-formula';
+import {Evaluator, parse} from '@amis-next/amis-formula';
 import {memoParse} from './tokenize';
 
 export const resolveVariableAndFilter = (

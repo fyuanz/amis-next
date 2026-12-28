@@ -116,7 +116,7 @@ import {
   type CustomVendorFn,
   getCustomVendor,
   type TestIdBuilder
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 // 兼容原来的用法，后续不直接试用。
 

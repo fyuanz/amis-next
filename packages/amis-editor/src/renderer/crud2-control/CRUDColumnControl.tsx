@@ -4,16 +4,24 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
-import {FormItem, Button, Icon, toast, Tag, Spinner, autobind} from 'amis';
-import {TooltipWrapper} from 'amis-ui';
-import {JSONPipeIn} from 'amis-editor-core';
+import {
+  FormItem,
+  Button,
+  Icon,
+  toast,
+  Tag,
+  Spinner,
+  autobind
+} from '@amis-next/amis';
+import {TooltipWrapper} from '@amis-next/amis-ui';
+import {JSONPipeIn} from '@amis-next/amis-editor-core';
 import AddColumnModal from './AddColumnModal';
 
-import type {FormControlProps} from 'amis';
+import type {FormControlProps} from '@amis-next/amis';
 import type {SortableEvent} from 'sortablejs';
-import type {ColumnSchema} from 'amis/lib/renderers/Table2';
+import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2';
 import type {DSBuilderInterface} from '../../builder';
 
 interface Option {

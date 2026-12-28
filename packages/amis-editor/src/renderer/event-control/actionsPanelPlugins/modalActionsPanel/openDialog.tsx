@@ -1,8 +1,8 @@
 import React from 'react';
-import {modalsToDefinitions} from 'amis-editor-core';
+import {modalsToDefinitions} from '@amis-next/amis-editor-core';
 import {registerActionPanel} from '../../actionsPanelManager';
 import DialogActionPanel from '../../DialogActionPanel';
-import {TooltipWrapper} from 'amis';
+import {TooltipWrapper} from '@amis-next/amis';
 
 const modalDescDetail: (info: any, context: any, props: any) => any = (
   info,

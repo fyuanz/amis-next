@@ -1,5 +1,5 @@
 {
-  "name": "amis",
+  "name": "@amis-next/amis",
   "version": "6.13.0",
   "description": "一种MIS页面生成工具",
   "main": "lib/index.js",
@@ -37,8 +37,8 @@
     }
   ],
   "dependencies": {
-    "amis-core": "^6.13.0",
-    "amis-ui": "^6.13.0",
+    "@amis-next/amis-core": "^6.13.0",
+    "@amis-next/amis-ui": "^6.13.0",
     "attr-accept": "2.2.2",
     "blueimp-canvastoblob": "2.1.0",
     "classnames": "2.3.2",
@@ -236,10 +236,10 @@
       "\\.(css|less|sass|scss)$": "<rootDir>/../../__mocks__/styleMock.js",
       "\\.(svg)$": "<rootDir>/../../__mocks__/svgMock.js",
       "\\.svg\\.js$": "<rootDir>/../../__mocks__/svgJsMock.js",
-      "^amis\\-core$": "<rootDir>/../amis-core/src/index.tsx",
-      "^amis\\-ui$": "<rootDir>/../amis-ui/src/index.tsx",
-      "^amis\\-ui/lib/(.*)$": "<rootDir>/../amis-ui/src/$1",
-      "^amis\\-formula$": "<rootDir>/../amis-formula/src/index.ts"
+      "^@amis-next/amis\\-core$": "<rootDir>/../amis-core/src/index.tsx",
+      "^@amis-next/amis\\-ui$": "<rootDir>/../amis-ui/src/index.tsx",
+      "^@amis-next/amis\\-ui/lib/(.*)$": "<rootDir>/../amis-ui/src/$1",
+      "^@amis-next/amis\\-formula$": "<rootDir>/../amis-formula/src/index.ts"
     },
     "setupFilesAfterEnv": [
       "<rootDir>/../amis-core/__tests__/jest.setup.js"
@@ -254,8 +254,8 @@
     }
   },
   "peerDependencies": {
-    "amis-core": "*",
-    "amis-ui": "*",
+    "@amis-next/amis-core": "*",
+    "@amis-next/amis-ui": "*",
     "office-viewer": "*",
     "react": ">=16.8.6",
     "react-dom": ">=16.8.6"

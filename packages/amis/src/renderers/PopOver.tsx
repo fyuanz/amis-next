@@ -4,14 +4,14 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {RendererProps} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {RendererProps} from '@amis-next/amis-core';
 import cx from 'classnames';
 import hoistNonReactStatic from 'hoist-non-react-statics';
-import {PopOver} from 'amis-core';
-import {Overlay} from 'amis-core';
-import {Icon} from 'amis-ui';
-import {RootClose, AMISPopOverBase} from 'amis-core';
+import {PopOver} from '@amis-next/amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
+import {RootClose, AMISPopOverBase} from '@amis-next/amis-core';
 
 export interface AMISPopOver extends AMISPopOverBase {
   type: 'popOver';

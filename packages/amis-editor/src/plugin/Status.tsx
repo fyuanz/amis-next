@@ -1,12 +1,12 @@
 import React from 'react';
-import {render} from 'amis';
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BasePlugin, BaseEventContext} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {Icon, TooltipWrapper} from 'amis-ui';
+import {render} from '@amis-next/amis';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BasePlugin, BaseEventContext} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {Icon, TooltipWrapper} from '@amis-next/amis-ui';
 import cloneDeep from 'lodash/cloneDeep';
 import pick from 'lodash/pick';
-import {getI18nEnabled} from 'amis-editor-core';
+import {getI18nEnabled} from '@amis-next/amis-editor-core';
 
 export class StatusPlugin extends BasePlugin {
   static id = 'StatusPlugin';

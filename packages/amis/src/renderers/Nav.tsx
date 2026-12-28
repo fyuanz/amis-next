@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {matchSorter} from 'match-sorter';
 import isEqual from 'lodash/isEqual';
 import isString from 'lodash/isString';
@@ -16,7 +16,7 @@ import {
   evalExpression,
   insertStyle,
   isObjectShallowModified
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   guid,
   autobind,
@@ -31,24 +31,24 @@ import {
   noop,
   AMISSchemaCollection,
   str2function
-} from 'amis-core';
-import {isEffectiveApi} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
-import {Icon, SpinnerExtraProps, SearchBox} from 'amis-ui';
-import {BadgeObject} from 'amis-ui';
-import {RemoteOptionsProps, withRemoteConfig} from 'amis-ui';
-import {Spinner, Menu} from 'amis-ui';
-import {ScopedContext, IScopedContext} from 'amis-core';
-import type {NavigationItem} from 'amis-ui/lib/components/menu/index';
-import type {MenuItemProps} from 'amis-ui/lib/components/menu/MenuItem';
-import {HorizontalScroll} from 'amis-ui/lib/components/HorizontalScroll';
+} from '@amis-next/amis-core';
+import {isEffectiveApi} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {Icon, SpinnerExtraProps, SearchBox} from '@amis-next/amis-ui';
+import {BadgeObject} from '@amis-next/amis-ui';
+import {RemoteOptionsProps, withRemoteConfig} from '@amis-next/amis-ui';
+import {Spinner, Menu} from '@amis-next/amis-ui';
+import {ScopedContext, IScopedContext} from '@amis-next/amis-core';
+import type {NavigationItem} from '@amis-next/amis-ui/lib/components/menu/index';
+import type {MenuItemProps} from '@amis-next/amis-ui/lib/components/menu/MenuItem';
+import {HorizontalScroll} from '@amis-next/amis-ui/lib/components/HorizontalScroll';
 
 import type {
   AMISFunction,
   AMISSchemaBase,
   BaseSchemaWithoutType,
   Payload
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import type {
   BaseSchema,
   SchemaObject,

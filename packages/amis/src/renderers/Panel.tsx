@@ -8,12 +8,12 @@ import {
   setThemeClassName,
   AMISSchemaCollection,
   AMISButtonSchema
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName, SchemaTpl} from '../Schema';
 import {ActionSchema} from './Action';
-import {FormHorizontal} from 'amis-core';
+import {FormHorizontal} from '@amis-next/amis-core';
 import omit from 'lodash/omit';
-import {Icon} from 'amis-ui';
+import {Icon} from '@amis-next/amis-ui';
 
 /**
  * Panel渲染器。

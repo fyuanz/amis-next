@@ -1,8 +1,13 @@
 import React, {startTransition} from 'react';
-import {ITableStore, localeable, themeable, ThemeProps} from 'amis-core';
-import {getScrollParent} from 'amis-core';
-import {resizeSensor} from 'amis-core';
-import type {IRow} from 'amis-core/lib/store/table';
+import {
+  ITableStore,
+  localeable,
+  themeable,
+  ThemeProps
+} from '@amis-next/amis-core';
+import {getScrollParent} from '@amis-next/amis-core';
+import {resizeSensor} from '@amis-next/amis-core';
+import type {IRow} from '@amis-next/amis-core/lib/store/table';
 export interface VirtualTableBodyProps extends ThemeProps {
   className?: string;
   rows: React.ReactNode[];
@@ -99,7 +104,9 @@ function VirtualTableBody(props: VirtualTableBodyProps) {
     const wrap = table.parentElement!;
     const rootDom = wrap.closest(`.${classPrefix}Table`)!;
 
-    const fixedHeader = rootDom?.querySelector(`:scope > .${classPrefix}Table-fixedTop`);
+    const fixedHeader = rootDom?.querySelector(
+      `:scope > .${classPrefix}Table-fixedTop`
+    );
     const header = fixedHeader || table.querySelector(':scope > thead')!;
     const firstRow = leadingPlaceholderRef.current!;
     const isAutoFill = rootDom.classList.contains(
@@ -116,9 +123,11 @@ function VirtualTableBody(props: VirtualTableBodyProps) {
         scrollTop = rect.bottom - rect2.top;
       } else {
         // 普通 thead：直接读取滚动容器的 scrollTop
-        const scrollContainer: any = isAutoFill ? wrap : 
-          (getScrollParent(rootDom as HTMLElement) === document.body ? 
-            document.documentElement : getScrollParent(rootDom as HTMLElement));
+        const scrollContainer: any = isAutoFill
+          ? wrap
+          : getScrollParent(rootDom as HTMLElement) === document.body
+          ? document.documentElement
+          : getScrollParent(rootDom as HTMLElement);
         scrollTop = scrollContainer.scrollTop || 0;
       }
       setScrollTop(scrollTop);

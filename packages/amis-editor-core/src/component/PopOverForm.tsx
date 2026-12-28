@@ -10,10 +10,10 @@ import {
   Button,
   Overlay,
   PopOver
-} from 'amis';
+} from '@amis-next/amis';
 import {observer} from 'mobx-react';
 import {diff} from '../util';
-import {createObject} from 'amis-core';
+import {createObject} from '@amis-next/amis-core';
 
 export interface PopOverFormProps {
   store: EditorStoreType;

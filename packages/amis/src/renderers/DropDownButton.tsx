@@ -8,21 +8,26 @@ import {
   setThemeClassName,
   AMISSchemaCollection,
   AMISButtonSchema
-} from 'amis-core';
-import {Overlay} from 'amis-core';
-import {PopOver} from 'amis-core';
-import {TooltipWrapper} from 'amis-ui';
-import {isDisabled, isVisible, noop, filterClassNameObject} from 'amis-core';
-import {filter} from 'amis-core';
-import {Icon} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
+import {TooltipWrapper} from '@amis-next/amis-ui';
+import {
+  isDisabled,
+  isVisible,
+  noop,
+  filterClassNameObject
+} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import {AMISClassName, SchemaIcon} from '../Schema';
 import {AMISDividerSchema} from './Divider';
-import {RootClose} from 'amis-core';
+import {RootClose} from '@amis-next/amis-core';
 import type {
   TooltipObject,
   Trigger
-} from 'amis-ui/lib/components/TooltipWrapper';
-import {resolveVariableAndFilter} from 'amis-core';
+} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
+import {resolveVariableAndFilter} from '@amis-next/amis-core';
 
 export type DropdownNestedButton = AMISButtonSchema & {
   children?: Array<DropdownButton>;

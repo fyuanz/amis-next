@@ -1,7 +1,12 @@
 import React from 'react';
 import cx from 'classnames';
 import {matchSorter} from 'match-sorter';
-import {FormItem, FormControlProps, autobind, AMISFormItem} from 'amis-core';
+import {
+  FormItem,
+  FormControlProps,
+  autobind,
+  AMISFormItem
+} from '@amis-next/amis-core';
 import {
   Modal,
   Button,
@@ -9,7 +14,7 @@ import {
   SearchBox,
   Icon,
   SpinnerExtraProps
-} from 'amis-ui';
+} from '@amis-next/amis-ui';
 
 import debounce from 'lodash/debounce';
 import find from 'lodash/find';

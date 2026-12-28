@@ -1,4 +1,4 @@
-import {registerCustomVendor} from 'amis-core';
+import {registerCustomVendor} from '@amis-next/amis-core';
 
 function guid() {
   return (

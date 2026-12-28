@@ -4,17 +4,17 @@ import {
   FormBaseControl,
   FormControlProps,
   AMISFormItem
-} from 'amis-core';
-import {FormulaPicker} from 'amis-ui';
-import {autobind} from 'amis-core';
+} from '@amis-next/amis-core';
+import {FormulaPicker} from '@amis-next/amis-ui';
+import {autobind} from '@amis-next/amis-core';
 
 import type {FormBaseControlSchema, SchemaIcon} from '../../Schema';
-import {isPureVariable, resolveVariableAndFilter} from 'amis-core';
+import {isPureVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 import type {
   FuncGroup,
   VariableItem
-} from 'amis-ui/lib/components/formula/CodeEditor';
-import type {FormulaPickerInputSettings} from 'amis-ui/lib/components/formula/Picker';
+} from '@amis-next/amis-ui/lib/components/formula/CodeEditor';
+import type {FormulaPickerInputSettings} from '@amis-next/amis-ui/lib/components/formula/Picker';
 
 /**
  * InputFormula 公式编辑器

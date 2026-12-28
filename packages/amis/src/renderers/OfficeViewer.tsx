@@ -15,11 +15,11 @@ import {
   resolveVariable,
   resolveVariableAndFilter,
   ScopedContext
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import type {Word, Excel} from 'office-viewer';
-import {Spinner} from 'amis-ui';
+import {Spinner} from '@amis-next/amis-ui';
 import {Payload} from '../types';
-import {AMISSchemaBase} from 'amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * Office 文档查看器组件，用于预览 Word/Excel/PPT 等文档。

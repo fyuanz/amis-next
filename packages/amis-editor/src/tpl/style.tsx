@@ -3,11 +3,15 @@ import {
   getSchemaTpl,
   defaultValue,
   tipedLabel
-} from 'amis-editor-core';
-import {createAnimationStyle, formateId, type SchemaCollection} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {
+  createAnimationStyle,
+  formateId,
+  type SchemaCollection
+} from '@amis-next/amis';
 import kebabCase from 'lodash/kebabCase';
-import {styleManager} from 'amis-core';
-import {MixedInput} from 'amis-ui';
+import {styleManager} from '@amis-next/amis-core';
+import {MixedInput} from '@amis-next/amis-ui';
 
 const animationOptions = {
   enter: [

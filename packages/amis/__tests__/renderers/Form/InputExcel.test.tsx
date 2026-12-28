@@ -2,7 +2,7 @@ import React from 'react';
 import {render, fireEvent, waitFor} from '@testing-library/react';
 import {render as amisRender} from '../../../src';
 import {makeEnv} from '../../helper';
-import type {RenderOptions} from 'amis-core';
+import type {RenderOptions} from '@amis-next/amis-core';
 
 // InputExcel 在解析时会 `await import('exceljs')`，这是异步的。若解析没跑完就进入
 // jest teardown，会报 "trying to import a file after the Jest environment has been

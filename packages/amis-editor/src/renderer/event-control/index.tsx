@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import cx from 'classnames';
 import Sortable from 'sortablejs';
 import {
@@ -12,7 +12,7 @@ import {
   PopOverContainer,
   Tree,
   Button
-} from 'amis';
+} from '@amis-next/amis';
 import cloneDeep from 'lodash/cloneDeep';
 import groupBy from 'lodash/groupBy';
 import {
@@ -24,7 +24,7 @@ import {
   findTree,
   getRendererByName,
   guid
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import ActionDialog from './action-config-dialog';
 import {
   getEventDesc,
@@ -54,12 +54,12 @@ import {
   RendererPluginEvent,
   SubRendererPluginAction,
   IGlobalEvent
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 export * from './helper';
 import {i18n as _i18n} from 'i18n-runtime';
 import {reaction} from 'mobx';
-import {updateComponentContext} from 'amis-editor-core';
-import type {VariableItem} from 'amis-ui';
+import {updateComponentContext} from '@amis-next/amis-editor-core';
+import type {VariableItem} from '@amis-next/amis-ui';
 
 interface EventControlProps extends FormControlProps {
   manager: EditorManager;

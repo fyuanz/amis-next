@@ -3,15 +3,21 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import cx from 'classnames';
 import get from 'lodash/get';
 import Sortable from 'sortablejs';
-import {FormItem, Button, Icon, render as amisRender, toast} from 'amis';
-import {autobind} from 'amis-editor-core';
-import type {Option} from 'amis';
-import {createObject, FormControlProps} from 'amis-core';
-import type {SchemaApi} from 'amis';
+import {
+  FormItem,
+  Button,
+  Icon,
+  render as amisRender,
+  toast
+} from '@amis-next/amis';
+import {autobind} from '@amis-next/amis-editor-core';
+import type {Option} from '@amis-next/amis';
+import {createObject, FormControlProps} from '@amis-next/amis-core';
+import type {SchemaApi} from '@amis-next/amis';
 import type {PlainObject} from './style-control/types';
 
 export type valueType = 'text' | 'boolean' | 'number';

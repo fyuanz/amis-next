@@ -9,9 +9,9 @@ import {
   anyChanged,
   AMISFormItem,
   AMISSchemaCollection
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
-import {isMobile} from 'amis-core';
+import {isMobile} from '@amis-next/amis-core';
 
 /**
  * InputGroup

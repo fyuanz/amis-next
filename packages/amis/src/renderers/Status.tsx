@@ -7,11 +7,11 @@ import {
   Renderer,
   RendererProps,
   resolveVariableAndFilter
-} from 'amis-core';
-import {filter} from 'amis-core';
-import {Icon} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import {BaseSchema} from '../Schema';
-import {getPropValue} from 'amis-core';
+import {getPropValue} from '@amis-next/amis-core';
 
 export interface StatusSource {
   /**

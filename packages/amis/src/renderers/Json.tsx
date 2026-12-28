@@ -1,14 +1,14 @@
 import React from 'react';
-import {AMISSchemaBase, Renderer, RendererProps} from 'amis-core';
+import {AMISSchemaBase, Renderer, RendererProps} from '@amis-next/amis-core';
 
 import type {InteractionProps} from 'react-json-view';
-import {autobind, getPropValue, noop} from 'amis-core';
+import {autobind, getPropValue, noop} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
 import {
   resolveVariableAndFilter,
   isPureVariable,
   importLazyComponent
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 export const JsonView = React.lazy(() =>
   import('react-json-view').then(importLazyComponent)

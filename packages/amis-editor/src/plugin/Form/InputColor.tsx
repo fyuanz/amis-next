@@ -1,7 +1,11 @@
-import {registerEditorPlugin} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl, tipedLabel} from 'amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {
+  defaultValue,
+  getSchemaTpl,
+  tipedLabel
+} from '@amis-next/amis-editor-core';
 import {ValidatorTag} from '../../validator';
-import {BasePlugin, BaseEventContext} from 'amis-editor-core';
+import {BasePlugin, BaseEventContext} from '@amis-next/amis-editor-core';
 import {getEventControlConfig} from '../../renderer/event-control/helper';
 import tinyColor from 'tinycolor2';
 

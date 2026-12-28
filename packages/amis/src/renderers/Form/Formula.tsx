@@ -1,9 +1,17 @@
 import React from 'react';
-import {FormItem, FormControlProps, FormBaseControl} from 'amis-core';
-import {evalJS, filter} from 'amis-core';
-import {autobind, isObjectShallowModified, setVariable} from 'amis-core';
+import {
+  FormItem,
+  FormControlProps,
+  FormBaseControl
+} from '@amis-next/amis-core';
+import {evalJS, filter} from '@amis-next/amis-core';
+import {
+  autobind,
+  isObjectShallowModified,
+  setVariable
+} from '@amis-next/amis-core';
 import {FormBaseControlSchema} from '../../Schema';
-import {AMISFormItem} from 'amis-core';
+import {AMISFormItem} from '@amis-next/amis-core';
 
 /**
  * 公式功能控件。

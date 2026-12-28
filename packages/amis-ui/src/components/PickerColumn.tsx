@@ -12,11 +12,11 @@ import React, {
 } from 'react';
 import isObject from 'lodash/isObject';
 import cloneDeep from 'lodash/cloneDeep';
-import {uncontrollable, highlight, labelToString} from 'amis-core';
+import {uncontrollable, highlight, labelToString} from '@amis-next/amis-core';
 
 import {useSetState, useUpdateEffect} from '../hooks';
-import {range} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
+import {range} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
 import useTouch from '../hooks/use-touch';
 
 export interface PickerColumnItem {

@@ -16,11 +16,11 @@ import {
   ScopedContext,
   getGlobalOptions,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
 
 export const PdfView = React.lazy(
-  () => import('amis-ui/lib/components/PdfViewer')
+  () => import('@amis-next/amis-ui/lib/components/PdfViewer')
 );
 
 /**

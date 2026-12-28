@@ -13,10 +13,10 @@ import Transition, {
 } from 'react-transition-group/Transition';
 import Portal from 'react-overlays/Portal';
 import {current, addModal, removeModal} from './ModalManager';
-import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
+import {ClassNamesFn, themeable, ThemeProps} from '@amis-next/amis-core';
 import {Icon} from './icons';
-import {LocaleProps, localeable} from 'amis-core';
-import {autobind, getScrollbarWidth} from 'amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
+import {autobind, getScrollbarWidth} from '@amis-next/amis-core';
 import {
   DraggableCore,
   type DraggableBounds,

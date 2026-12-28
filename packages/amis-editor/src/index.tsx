@@ -1,6 +1,6 @@
-import 'amis';
+import '@amis-next/amis';
 export * from './locale/index';
-export * from 'amis-editor-core';
+export * from '@amis-next/amis-editor-core';
 export * from './builder';
 import './tpl/index';
 export * from './plugin';
@@ -63,7 +63,7 @@ import './renderer/InputRangeValueControl';
 import './renderer/FunctionEditorControl';
 import './renderer/ListItemControl';
 
-import 'amis-theme-editor-helper';
+import '@amis-next/amis-theme-editor-helper';
 
 export * from './component/BaseControl';
 export {OptionAutoFill} from './component/OptionAutoFill';

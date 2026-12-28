@@ -1,6 +1,6 @@
-# AGENTS.md — amis-plus
+# AGENTS.md — amis-next
 
-amis-plus 是 amis 低代码框架的独立延续（上游 baidu/amis 已停止维护）。
+amis-next 是 amis 低代码框架的独立延续（上游 baidu/amis 已停止维护）。
 **我们自己是语义权威**：契约就是仓库本身 —— 类型、测试、快照、`docs/dev/`。
 
 动手前先读：
@@ -14,9 +14,9 @@ amis-plus 是 amis 低代码框架的独立延续（上游 baidu/amis 已停止�
 ```bash
 npm i --legacy-peer-deps                    # 安装（npm workspaces）
 npm run typecheck                           # tsc --noEmit -p tsconfig.typecheck.json
-npm test --workspace amis -- --runInBand    # amis 包测试（必须串行）
+npm test --workspace @amis-next/amis -- --runInBand    # amis 包测试（必须串行）
 npm test --workspaces                       # 全部 workspace 测试
-npm run build --workspace amis-formula      # 构建顺序：formula → core → ui → amis → editor-core → editor
+npm run build --workspace @amis-next/amis-formula      # 构建顺序：formula → core → ui → amis → editor-core → editor
 npm run sdd:check                           # SDD 门禁：契约快照 + 文档模板
 npm run sdd:verify                          # typecheck + amis 测试 + 基线对比
 npm run sdd:contracts                       # 重新生成 docs/dev/contracts/ 快照
@@ -48,7 +48,7 @@ node tools/sdd/diffgate.mjs --base <ref> # CI diff 门禁：非平凡改动必�
 ## 验证清单（每次提交前）
 
 - [ ] `npm run typecheck` 不新增错误（known-red 基线 152，见 `docs/dev/baseline.json`）
-- [ ] 受影响的测试通过（amis：`npm test --workspace amis -- --runInBand`）
+- [ ] 受影响的测试通过（amis：`npm test --workspace @amis-next/amis -- --runInBand`）
 - [ ] `npm run sdd:check` exit 0
 - [ ] 契约快照 diff 与 change 的 `Declared Delta` 一致（或为空）
 - [ ] 动到 T0/T1/T2 的，有 accepted 的 RFC + migration 文档

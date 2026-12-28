@@ -1,6 +1,10 @@
 import React from 'react';
-import {FormItem, FormControlProps} from 'amis-core';
-import {ComboStore, IComboStore, AMISSchemaCollection} from 'amis-core';
+import {FormItem, FormControlProps} from '@amis-next/amis-core';
+import {
+  ComboStore,
+  IComboStore,
+  AMISSchemaCollection
+} from '@amis-next/amis-core';
 import Combo, {AMISComboSchemaBase} from './Combo';
 
 /**

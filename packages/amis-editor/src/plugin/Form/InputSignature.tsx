@@ -1,9 +1,12 @@
-import {EditorNodeType, getSchemaTpl} from 'amis-editor-core';
-import {registerEditorPlugin} from 'amis-editor-core';
-import {BasePlugin, BaseEventContext} from 'amis-editor-core';
+import {EditorNodeType, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
+import {BasePlugin, BaseEventContext} from '@amis-next/amis-editor-core';
 import {ValidatorTag} from '../../validator';
 import {getEventControlConfig} from '../../renderer/event-control/helper';
-import {RendererPluginAction, RendererPluginEvent} from 'amis-editor-core';
+import {
+  RendererPluginAction,
+  RendererPluginEvent
+} from '@amis-next/amis-editor-core';
 
 export class SignaturePlugin extends BasePlugin {
   static id = 'SignaturePlugin';

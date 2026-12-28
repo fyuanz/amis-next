@@ -1,7 +1,7 @@
 import React from 'react';
-import {autobind, PopOver, Overlay, toNumber} from 'amis-core';
+import {autobind, PopOver, Overlay, toNumber} from '@amis-next/amis-core';
 import PopUp from './PopUp';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import isNumber from 'lodash/isNumber';
 
 export type OverlayAlignType = 'left' | 'center' | 'right';

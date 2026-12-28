@@ -16,14 +16,14 @@ import {
   Modal,
   toast,
   render as amisRender
-} from 'amis';
+} from '@amis-next/amis';
 
-import {autobind, getI18nEnabled} from 'amis-editor-core';
-import {getSchemaTpl, tipedLabel} from 'amis-editor-core';
+import {autobind, getI18nEnabled} from '@amis-next/amis-editor-core';
+import {getSchemaTpl, tipedLabel} from '@amis-next/amis-editor-core';
 
-import type {Option} from 'amis';
-import type {FormControlProps} from 'amis-core';
-import type {SchemaApi} from 'amis';
+import type {Option} from '@amis-next/amis';
+import type {FormControlProps} from '@amis-next/amis-core';
+import type {SchemaApi} from '@amis-next/amis';
 
 export type OptionControlItem = Option & {checked?: boolean; _key?: string};
 

@@ -1,6 +1,11 @@
 import React from 'react';
-import {anyChanged, autobind, localeable, LocaleProps} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
+import {
+  anyChanged,
+  autobind,
+  localeable,
+  LocaleProps
+} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
 import Button from './Button';
 
 export interface MultilineTextProps extends ThemeProps, LocaleProps {

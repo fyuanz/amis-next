@@ -1,8 +1,8 @@
 import React, {StrictMode} from 'react';
 import get from 'lodash/get';
 import flattenDeep from 'lodash/flattenDeep';
-import {Button, Icon} from 'amis';
-import {dataMapping, getVariable, isObject} from 'amis-core';
+import {Button, Icon} from '@amis-next/amis';
+import {dataMapping, getVariable, isObject} from '@amis-next/amis-core';
 import {
   BasePlugin,
   BasicRendererInfo,
@@ -15,7 +15,7 @@ import {
   getSchemaTpl,
   tipedLabel,
   BaseEventContext
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {remarkTpl} from '../component/BaseControl';
 
 import type {DSField} from '../builder';

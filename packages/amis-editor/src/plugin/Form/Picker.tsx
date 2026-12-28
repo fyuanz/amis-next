@@ -1,5 +1,5 @@
 import React from 'react';
-import {Button} from 'amis';
+import {Button} from '@amis-next/amis';
 import omit from 'lodash/omit';
 import uniq from 'lodash/uniq';
 import get from 'lodash/get';
@@ -10,8 +10,8 @@ import {
   getSchemaTpl,
   RendererPluginAction,
   RendererPluginEvent
-} from 'amis-editor-core';
-import {registerEditorPlugin} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {registerEditorPlugin} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -20,10 +20,10 @@ import {
   ContextMenuItem,
   defaultValue,
   tipedLabel
-} from 'amis-editor-core';
-import {diff} from 'amis-editor-core';
-import {isPureVariable} from 'amis-core';
-import type {Schema} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {diff} from '@amis-next/amis-editor-core';
+import {isPureVariable} from '@amis-next/amis-core';
+import type {Schema} from '@amis-next/amis';
 import {getEventControlConfig} from '../../renderer/event-control/helper';
 import {resolveOptionEventDataSchame, resolveOptionType} from '../../util';
 import {ValidatorTag} from '../../validator';

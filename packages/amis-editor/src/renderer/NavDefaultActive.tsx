@@ -3,9 +3,9 @@
  */
 
 import React from 'react';
-import {FormItem} from 'amis';
-import {tipedLabel} from 'amis-editor-core';
-import type {FormControlProps} from 'amis-core';
+import {FormItem} from '@amis-next/amis';
+import {tipedLabel} from '@amis-next/amis-editor-core';
+import type {FormControlProps} from '@amis-next/amis-core';
 import set from 'lodash/set';
 import get from 'lodash/get';
 

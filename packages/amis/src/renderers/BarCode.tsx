@@ -2,11 +2,13 @@
  * @file 用来条形码
  */
 import React, {Suspense} from 'react';
-import {Renderer, RendererProps} from 'amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
 import {BaseSchema} from '../Schema';
-import {getPropValue} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
-const BarCode = React.lazy(() => import('amis-ui/lib/components/BarCode'));
+import {getPropValue} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
+const BarCode = React.lazy(
+  () => import('@amis-next/amis-ui/lib/components/BarCode')
+);
 
 /**
  * BarCode 显示渲染器，格式说明。

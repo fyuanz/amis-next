@@ -8,13 +8,13 @@ import {
   setThemeClassName,
   AMISSchemaCollection,
   AMISSchema
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import pick from 'lodash/pick';
 import {BaseSchema, AMISClassName} from '../Schema';
 
-import {ucFirst} from 'amis-core';
-import {Spinner, SpinnerExtraProps} from 'amis-ui';
-import {AMISSchemaBase} from 'amis-core';
+import {ucFirst} from '@amis-next/amis-core';
+import {Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 export const ColProps = ['lg', 'md', 'sm', 'xs'];
 

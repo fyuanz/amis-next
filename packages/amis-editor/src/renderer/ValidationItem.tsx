@@ -4,12 +4,16 @@
 
 import React from 'react';
 import cx from 'classnames';
-import {render, Button, Switch} from 'amis';
+import {render, Button, Switch} from '@amis-next/amis';
 
-import {autobind, getI18nEnabled} from 'amis-editor-core';
+import {autobind, getI18nEnabled} from '@amis-next/amis-editor-core';
 import {Validator} from '../validator';
-import {tipedLabel} from 'amis-editor-core';
-import type {ConditionBuilderFields, Schema, SchemaCollection} from 'amis';
+import {tipedLabel} from '@amis-next/amis-editor-core';
+import type {
+  ConditionBuilderFields,
+  Schema,
+  SchemaCollection
+} from '@amis-next/amis';
 
 export type ValidatorData = {
   name: string;

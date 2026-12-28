@@ -1,7 +1,7 @@
 import React from 'react';
 import {Switch} from 'react-router-dom';
 
-import {flattenTree, filterTree, mapTree} from 'amis-core';
+import {flattenTree, filterTree, mapTree} from '@amis-next/amis-core';
 import {navigations2route} from './App';
 
 import DocNavCN from './DocNavCN';

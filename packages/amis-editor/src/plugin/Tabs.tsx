@@ -1,5 +1,8 @@
 import React from 'react';
-import {getI18nEnabled, registerEditorPlugin} from 'amis-editor-core';
+import {
+  getI18nEnabled,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -9,14 +12,14 @@ import {
   RegionConfig,
   RendererInfo,
   VRendererConfig
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {mapReactElement} from 'amis-editor-core';
-import {VRenderer} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {mapReactElement} from '@amis-next/amis-editor-core';
+import {VRenderer} from '@amis-next/amis-editor-core';
 import findIndex from 'lodash/findIndex';
-import {RegionWrapper as Region} from 'amis-editor-core';
-import {Tab} from 'amis';
-import {tipedLabel} from 'amis-editor-core';
+import {RegionWrapper as Region} from '@amis-next/amis-editor-core';
+import {Tab} from '@amis-next/amis';
+import {tipedLabel} from '@amis-next/amis-editor-core';
 import {
   buildLinkActionDesc,
   getArgsWrapper,

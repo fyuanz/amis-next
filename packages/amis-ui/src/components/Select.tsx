@@ -10,14 +10,14 @@ import {
   getOptionValueBindField,
   labelToString,
   uncontrollable
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import React from 'react';
 import isInteger from 'lodash/isInteger';
 import omit from 'lodash/omit';
 import merge from 'lodash/merge';
 import VirtualList from './virtual-list';
-import {Overlay} from 'amis-core';
-import {PopOver} from 'amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
 import TooltipWrapper from './TooltipWrapper';
 import Downshift, {ControllerStateAndHelpers} from 'downshift';
 import {closeIcon, Icon} from './icons';
@@ -29,18 +29,18 @@ import {
   autobind,
   ucFirst,
   normalizeNodePath
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import find from 'lodash/find';
 import isPlainObject from 'lodash/isPlainObject';
 import union from 'lodash/union';
-import {highlight} from 'amis-core';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
+import {highlight} from '@amis-next/amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {ClassNamesFn, themeable, ThemeProps} from '@amis-next/amis-core';
 import Checkbox from './Checkbox';
 import Input from './Input';
-import {LocaleProps, localeable} from 'amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import Spinner, {SpinnerExtraProps} from './Spinner';
-import type {Option, Options, TestIdBuilder} from 'amis-core';
+import type {Option, Options, TestIdBuilder} from '@amis-next/amis-core';
 import {RemoteOptionsProps, withRemoteConfig} from './WithRemoteConfig';
 import Picker from './Picker';
 import PopUp from './PopUp';

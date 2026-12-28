@@ -4,10 +4,14 @@
 
 import React from 'react';
 import isEqual from 'lodash/isEqual';
-import {toast} from 'amis';
-import {TableViewSchema, TrObject} from 'amis';
-import {EditorManager} from 'amis-editor-core';
-import {autobind, JSONGetById, EditorStoreType} from 'amis-editor-core';
+import {toast} from '@amis-next/amis';
+import {TableViewSchema, TrObject} from '@amis-next/amis';
+import {EditorManager} from '@amis-next/amis-editor-core';
+import {
+  autobind,
+  JSONGetById,
+  EditorStoreType
+} from '@amis-next/amis-editor-core';
 
 interface TableViewEditorProps {
   schema: TableViewSchema;

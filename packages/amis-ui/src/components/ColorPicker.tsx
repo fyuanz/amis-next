@@ -5,16 +5,16 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {SketchPicker, GithubPicker, ColorResult} from 'react-color';
 import {Icon} from './icons';
-import {Overlay} from 'amis-core';
-import {uncontrollable} from 'amis-core';
-import {PopOver} from 'amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {uncontrollable} from '@amis-next/amis-core';
+import {PopOver} from '@amis-next/amis-core';
 import PopUp from './PopUp';
-import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
-import {autobind, isObject} from 'amis-core';
-import {localeable, LocaleProps} from 'amis-core';
+import {ClassNamesFn, themeable, ThemeProps} from '@amis-next/amis-core';
+import {autobind, isObject} from '@amis-next/amis-core';
+import {localeable, LocaleProps} from '@amis-next/amis-core';
 
 export type PresetColor = {color: string; title: string} | string;
 

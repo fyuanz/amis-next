@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {reaction} from 'mobx';
 import {isAlive} from 'mobx-state-tree';
 import cloneDeep from 'lodash/cloneDeep';
@@ -35,8 +35,8 @@ import {
   getPropValue,
   CustomStyle,
   setThemeClassName
-} from 'amis-core';
-import {Icon, Table, BadgeObject, SpinnerExtraProps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Icon, Table, BadgeObject, SpinnerExtraProps} from '@amis-next/amis-ui';
 import type {
   SortProps,
   ColumnProps,
@@ -45,7 +45,7 @@ import type {
   RowSelectionProps,
   ExpandableProps,
   AutoFillHeightObject
-} from 'amis-ui/lib/components/table/index';
+} from '@amis-next/amis-ui/lib/components/table/index';
 import {
   BaseSchema,
   SchemaObject,
@@ -59,7 +59,11 @@ import './TableCell';
 import './ColumnToggler';
 import {SchemaQuickEdit} from '../QuickEdit';
 
-import type {AMISButtonSchema, AMISSchemaBase, TestIdBuilder} from 'amis-core';
+import type {
+  AMISButtonSchema,
+  AMISSchemaBase,
+  TestIdBuilder
+} from '@amis-next/amis-core';
 
 /**
  * Table 表格2渲染器。

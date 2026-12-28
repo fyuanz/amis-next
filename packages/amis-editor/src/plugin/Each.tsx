@@ -1,8 +1,11 @@
-import {isObject} from 'amis';
+import {isObject} from '@amis-next/amis';
 import React from 'react';
-import {EditorNodeType, registerEditorPlugin} from 'amis-editor-core';
-import {BaseEventContext, BasePlugin} from 'amis-editor-core';
-import {getSchemaTpl} from 'amis-editor-core';
+import {
+  EditorNodeType,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
+import {BaseEventContext, BasePlugin} from '@amis-next/amis-editor-core';
+import {getSchemaTpl} from '@amis-next/amis-editor-core';
 import {escapeFormula, generateId} from '../util';
 import merge from 'lodash/merge';
 import set from 'lodash/set';

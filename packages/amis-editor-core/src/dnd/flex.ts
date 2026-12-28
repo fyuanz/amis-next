@@ -1,4 +1,4 @@
-import {isMobile} from 'amis-core';
+import {isMobile} from '@amis-next/amis-core';
 /**
  * 支持上下左右拖拽模式
  */

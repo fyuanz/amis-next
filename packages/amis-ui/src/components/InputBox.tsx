@@ -1,7 +1,7 @@
 import React from 'react';
-import {TestIdBuilder, ThemeProps, themeable} from 'amis-core';
+import {TestIdBuilder, ThemeProps, themeable} from '@amis-next/amis-core';
 import Input from './Input';
-import {autobind, ucFirst} from 'amis-core';
+import {autobind, ucFirst} from '@amis-next/amis-core';
 import {Icon} from './icons';
 
 export interface InputBoxProps

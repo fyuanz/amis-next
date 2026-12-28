@@ -4,22 +4,22 @@
  */
 
 import React from 'react';
-import {eachTree, Payload, themeable, ThemeProps} from 'amis-core';
-import {LocaleProps, localeable} from 'amis-core';
+import {eachTree, Payload, themeable, ThemeProps} from '@amis-next/amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import ResultBox from './ResultBox';
-import type {Option} from 'amis-core';
+import type {Option} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
 import PopUp from './PopUp';
 import InputBox from './InputBox';
 import {Icon} from './icons';
 import debounce from 'lodash/debounce';
-import {autobind, findTree} from 'amis-core';
+import {autobind, findTree} from '@amis-next/amis-core';
 import Checkbox from './Checkbox';
 import {optionValueCompare, value2array} from './Select';
 import Spinner, {SpinnerExtraProps} from './Spinner';
 import flatten from 'lodash/flatten';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {Api, PlainObject} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {Api, PlainObject} from '@amis-next/amis-core';
 
 export interface UserSelectProps
   extends ThemeProps,

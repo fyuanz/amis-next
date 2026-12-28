@@ -1,6 +1,6 @@
-import {render} from 'amis';
+import {render} from '@amis-next/amis';
 import React from 'react';
-import {TooltipWrapper} from 'amis-ui';
+import {TooltipWrapper} from '@amis-next/amis-ui';
 import {
   registerEditorPlugin,
   BasePlugin,
@@ -9,7 +9,7 @@ import {
   RendererPluginEvent,
   RendererPluginAction,
   tipedLabel
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import {
   getEventControlConfig,
   getActionCommonProps,

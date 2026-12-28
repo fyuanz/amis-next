@@ -9,14 +9,14 @@ import {
   createObject,
   evalExpression,
   AMISConditionRule
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   FormBaseControlSchema,
   SchemaApi,
   SchemaTokenizeableString
 } from '../../Schema';
 
-import {autobind} from 'amis-core';
+import {autobind} from '@amis-next/amis-core';
 import {
   ConditionBuilderFields,
   ConditionBuilderFuncs,
@@ -24,12 +24,12 @@ import {
   withRemoteConfig,
   RemoteOptionsProps,
   ConditionBuilder
-} from 'amis-ui';
+} from '@amis-next/amis-ui';
 
 import {AMISIconSchema} from '../Icon';
-import {isMobile} from 'amis-core';
+import {isMobile} from '@amis-next/amis-core';
 import type {AMISInputFormulaSchemaBase} from './InputFormula';
-import {AMISFormItem} from 'amis-core';
+import {AMISFormItem} from '@amis-next/amis-core';
 
 /**
  * 条件组合控件

@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
 import omit from 'lodash/omit';
 import {
@@ -8,8 +8,14 @@ import {
   getMatchedEventTargets,
   getPropValue,
   BaseSchemaWithoutType
-} from 'amis-core';
-import {Button, Spinner, Checkbox, Icon, SpinnerExtraProps} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {
+  Button,
+  Spinner,
+  Checkbox,
+  Icon,
+  SpinnerExtraProps
+} from '@amis-next/amis-ui';
 import {
   ListStore,
   IListStore,
@@ -32,7 +38,7 @@ import {
   AMISRemarkBase,
   noop,
   isClickOnInput
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 import QuickEdit, {SchemaQuickEdit} from './QuickEdit';
 import PopOver, {SchemaPopOver} from './PopOver';
@@ -59,10 +65,14 @@ import type {
   AMISUrlPath,
   IItem,
   IScopedContext
-} from 'amis-core';
-import type {OnEventProps, AMISSchema, AMISPopOverBase} from 'amis-core';
+} from '@amis-next/amis-core';
+import type {
+  OnEventProps,
+  AMISSchema,
+  AMISPopOverBase
+} from '@amis-next/amis-core';
 import find from 'lodash/find';
-import {AlphabetIndexer} from 'amis-ui';
+import {AlphabetIndexer} from '@amis-next/amis-ui';
 import {AMISQuickEdit} from './QuickEdit';
 
 /**

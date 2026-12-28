@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {BaseSelection, BaseSelectionProps} from './Selection';
 import {SpinnerExtraProps} from './Spinner';
 import PopOverContainer from './PopOverContainer';
@@ -14,13 +14,13 @@ import {
   findTree,
   filterTree,
   noop
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {matchSorter} from 'match-sorter';
 
 import {Icon} from './icons';
 import SearchBox from './SearchBox';
 import {Option} from './Select';
-import type {TestIdBuilder} from 'amis-core';
+import type {TestIdBuilder} from '@amis-next/amis-core';
 
 export interface DropDownSelectionProps
   extends ThemeProps,

@@ -1,7 +1,13 @@
-import {Icon, InputBox, FormulaPicker, FormItem, DataSchema} from 'amis';
-import type {FormControlProps} from 'amis-core';
+import {
+  Icon,
+  InputBox,
+  FormulaPicker,
+  FormItem,
+  DataSchema
+} from '@amis-next/amis';
+import type {FormControlProps} from '@amis-next/amis-core';
 import React from 'react';
-import {autobind} from 'amis-editor-core';
+import {autobind} from '@amis-next/amis-editor-core';
 
 class DataPickerControl extends React.Component<FormControlProps> {
   @autobind

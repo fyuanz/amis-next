@@ -6,12 +6,12 @@ import {
   resolveEventData,
   getVariable,
   AMISFormItem
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {Checkbox} from 'amis-ui';
-import {withBadge, BadgeObject} from 'amis-ui';
-import {autobind, createObject} from 'amis-core';
-import {ActionObject} from 'amis-core';
+import {Checkbox} from '@amis-next/amis-ui';
+import {withBadge, BadgeObject} from '@amis-next/amis-ui';
+import {autobind, createObject} from '@amis-next/amis-core';
+import {ActionObject} from '@amis-next/amis-core';
 import {BaseSchema, FormBaseControlSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
 

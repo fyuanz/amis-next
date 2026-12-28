@@ -5,8 +5,8 @@
  */
 
 import React from 'react';
-import {TestIdBuilder, mapTree} from 'amis-core';
-import {ClassNamesFn, themeable} from 'amis-core';
+import {TestIdBuilder, mapTree} from '@amis-next/amis-core';
+import {ClassNamesFn, themeable} from '@amis-next/amis-core';
 
 export type LinkItem = LinkItemProps;
 interface LinkItemProps {

@@ -9,14 +9,18 @@ import Sortable from 'sortablejs';
 import set from 'lodash/set';
 import get from 'lodash/get';
 import cloneDeep from 'lodash/cloneDeep';
-import {render as renderAmis} from 'amis-core';
+import {render as renderAmis} from '@amis-next/amis-core';
 
-import {FormItem, Button, InputBox, Icon, Modal, toast} from 'amis';
-import {TooltipWrapper} from 'amis-ui';
+import {FormItem, Button, InputBox, Icon, Modal, toast} from '@amis-next/amis';
+import {TooltipWrapper} from '@amis-next/amis-ui';
 
-import {autobind, getI18nEnabled, getSchemaTpl} from 'amis-editor-core';
-import type {FormControlProps} from 'amis-core';
-import type {SchemaApi} from 'amis';
+import {
+  autobind,
+  getI18nEnabled,
+  getSchemaTpl
+} from '@amis-next/amis-editor-core';
+import type {FormControlProps} from '@amis-next/amis-core';
+import type {SchemaApi} from '@amis-next/amis';
 import {getOwnValue} from '../util';
 
 export type SourceType = 'custom' | 'api' | '';

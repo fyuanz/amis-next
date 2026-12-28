@@ -1,6 +1,6 @@
 import React from 'react';
-import {TitleBar} from 'amis-ui';
-import {render} from 'amis';
+import {TitleBar} from '@amis-next/amis-ui';
+import {render} from '@amis-next/amis';
 
 const Schema = {
   title: 'Person',

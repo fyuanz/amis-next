@@ -3,11 +3,11 @@ import {
   OptionsControl,
   OptionsControlProps,
   FormOptionsControl
-} from 'amis-core';
-import {autobind} from 'amis-core';
+} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
 import {FormOptionsSchema} from '../../Schema';
 import {supportStatic} from './StaticHoc';
-import {AMISFormItemWithOptions} from 'amis-core';
+import {AMISFormItemWithOptions} from '@amis-next/amis-core';
 
 /**
  * 图表 Radio 单选框。

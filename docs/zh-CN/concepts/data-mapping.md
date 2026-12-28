@@ -1853,7 +1853,7 @@ amis npm 包里面暴露了 `registerFilter` 方法，通过它可以添加自�
 如：
 
 ```ts
-import {registerFilter} from 'amis';
+import {registerFilter} from '@amis-next/amis';
 
 registerFilter('count', (input: string) =>
   typeof input === 'string' ? input.length : 0
@@ -1865,7 +1865,7 @@ registerFilter('count', (input: string) =>
 如果你的过滤器还要支持参数，可以参考这个例子。
 
 ```ts
-import {registerFilter} from 'amis';
+import {registerFilter} from '@amis-next/amis';
 
 registerFilter('my_replace', (input: string, search: string, repalceWith) =>
   typeof input === 'string' ? input.replace(search, repalceWith) : input

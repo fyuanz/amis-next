@@ -4,11 +4,15 @@
 
 import React from 'react';
 import cx from 'classnames';
-import {autobind, getSchemaTpl, setSchemaTpl} from 'amis-editor-core';
-import {tipedLabel} from 'amis-editor-core';
-import {FormControlProps} from 'amis-core';
-import {FormItem, Icon, TooltipWrapper} from 'amis';
-import {TooltipObject} from 'amis-ui/lib/components/TooltipWrapper';
+import {
+  autobind,
+  getSchemaTpl,
+  setSchemaTpl
+} from '@amis-next/amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
+import {FormControlProps} from '@amis-next/amis-core';
+import {FormItem, Icon, TooltipWrapper} from '@amis-next/amis';
+import {TooltipObject} from '@amis-next/amis-ui/lib/components/TooltipWrapper';
 
 interface AdaptorFuncParam {
   label: string;

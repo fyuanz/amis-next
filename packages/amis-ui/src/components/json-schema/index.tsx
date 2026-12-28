@@ -5,7 +5,7 @@ import {
   LocaleProps,
   themeable,
   ThemeProps
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import InputJSONSchemaItem from './Item';
 import {FormulaPickerProps} from '../formula/Picker';
 

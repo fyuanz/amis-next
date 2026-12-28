@@ -2,9 +2,9 @@ import {observer} from 'mobx-react';
 import React from 'react';
 import {EditorManager} from '../../manager';
 import {EditorStoreType} from '../../store/editor';
-import {Drawer} from 'amis';
+import {Drawer} from '@amis-next/amis';
 import {autobind} from '../../util';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {EditorNodeType} from '../../store/node';
 
 export interface PanelsProps {

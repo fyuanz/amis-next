@@ -11,7 +11,7 @@
       }
     },
     "test:amis": {
-      "command": "npm test --workspace amis -- --runInBand",
+      "command": "npm test --workspace @amis-next/amis -- --runInBand",
       "expect": {
         "exit": 0,
         "suites": 166,
@@ -20,7 +20,7 @@
       }
     },
     "test:formula": {
-      "command": "npm test --workspace amis-formula",
+      "command": "npm test --workspace @amis-next/amis-formula",
       "expect": {
         "exit": 0,
         "suites": 9,
@@ -29,7 +29,7 @@
       }
     },
     "test:core": {
-      "command": "npm test --workspace amis-core",
+      "command": "npm test --workspace @amis-next/amis-core",
       "expect": {
         "exit": 0,
         "suites": 14,
@@ -38,7 +38,7 @@
       }
     },
     "test:ui": {
-      "command": "npm test --workspace amis-ui",
+      "command": "npm test --workspace @amis-next/amis-ui",
       "expect": {
         "exit": 0,
         "suites": 1,

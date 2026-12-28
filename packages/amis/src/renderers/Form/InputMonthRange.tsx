@@ -1,11 +1,11 @@
 import React from 'react';
-import {FormItem} from 'amis-core';
+import {FormItem} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {filterDate, parseDuration} from 'amis-core';
+import {filterDate, parseDuration} from '@amis-next/amis-core';
 import InputDateRange, {AMISDateRangeSchemaBase} from './InputDateRange';
-import {DateRangePicker} from 'amis-ui';
+import {DateRangePicker} from '@amis-next/amis-ui';
 import {supportStatic} from './StaticHoc';
-import {isMobile} from 'amis-core';
+import {isMobile} from '@amis-next/amis-core';
 
 /**
  * MonthRange 月范围控件

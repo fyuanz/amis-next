@@ -5,12 +5,12 @@ import {
   normalizeDate,
   CustomStyle,
   setThemeClassName
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import moment, {Moment} from 'moment';
 import 'moment-timezone';
 import {BaseSchema} from '../Schema';
-import {getPropValue} from 'amis-core';
-import {AMISSchemaBase} from 'amis-core';
+import {getPropValue} from '@amis-next/amis-core';
+import {AMISSchemaBase} from '@amis-next/amis-core';
 
 /**
  * Date 展示渲染器。

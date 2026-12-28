@@ -7,9 +7,9 @@
 import React from 'react';
 import moment from 'moment';
 import Calendar from './calendar/Calendar';
-import {themeable, ThemeProps} from 'amis-core';
-import {LocaleProps, localeable} from 'amis-core';
-import {autobind} from 'amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
+import {autobind} from '@amis-next/amis-core';
 import {ShortCuts} from './DatePicker';
 import type {ViewMode} from './calendar/Calendar';
 import PopUp from './PopUp';

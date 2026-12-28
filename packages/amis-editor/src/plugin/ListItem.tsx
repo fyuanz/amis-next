@@ -1,5 +1,8 @@
 import React from 'react';
-import {getI18nEnabled, registerEditorPlugin} from 'amis-editor-core';
+import {
+  getI18nEnabled,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -10,9 +13,9 @@ import {
   RendererInfo,
   RendererInfoResolveEventContext,
   VRendererConfig
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {VRenderer} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {VRenderer} from '@amis-next/amis-editor-core';
 
 export class ListItemPlugin extends BasePlugin {
   static id = 'ListItemPlugin';

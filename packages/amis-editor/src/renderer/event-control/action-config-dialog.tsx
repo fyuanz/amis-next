@@ -9,13 +9,13 @@ import {
   getSchemaTpl,
   defaultValue,
   persistGet
-} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
 import React from 'react';
 import {ActionConfig, ComponentInfo} from './types';
 import ActionConfigPanel from './action-config-panel';
 import {BASE_ACTION_PROPS} from './comp-action-select';
 import {findActionNode} from './eventControlConfigHelper';
-import {PlainObject, SchemaNode, Option} from 'amis-core';
+import {PlainObject, SchemaNode, Option} from '@amis-next/amis-core';
 import {i18n as _i18n} from 'i18n-runtime';
 import './actionsPanelPlugins';
 

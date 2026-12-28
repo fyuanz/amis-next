@@ -46,20 +46,25 @@ export default defineConfig({
     // 会在运行期「二次发现依赖」并重建缓存。重建要删 deps_temp_*，在本机
     // （注入了 safe-delete shim）会中断，所以把已知的延迟依赖显式列出来。
     include: [
-      'amis-formula/lib/doc',
+      '@amis-next/amis-formula/lib/doc',
       'hotkeys-js',
       'lodash/omitBy',
       'lodash/partition',
       'lodash/pickBy'
     ],
-    exclude: ['amis-core', 'amis-formula', 'amis', 'amis-ui']
+    exclude: [
+      '@amis-next/amis-core',
+      '@amis-next/amis-formula',
+      '@amis-next/amis',
+      '@amis-next/amis-ui'
+    ]
     // vite 8 用 rolldown 做依赖预构建，esbuildOptions 已不存在（传了会告警）
   },
   css: {
     preprocessorOptions: {
       scss: {
         silenceDeprecations: ['legacy-js-api'],
-        // amis 的 scss 用 `@import 'node_modules/amis-ui/scss/mixins'` 这种
+        // amis 的 scss 用 `@import 'node_modules/@amis-next/amis-ui/scss/mixins'` 这种
         // 相对项目根的写法（配合 sass 的 _partial 约定解析到 _mixins.scss）。
         // vite 4 默认把 root 放进 includePaths，vite 8 不再默认，必须显式给 loadPaths。
         loadPaths: [__dirname]
@@ -77,43 +82,43 @@ export default defineConfig({
         replacement: 'moment/dist/locale'
       },
       {
-        find: 'amis-formula/lib',
+        find: '@amis-next/amis-formula/lib',
         replacement: path.resolve(__dirname, './packages/amis-formula/src')
       },
       {
-        find: 'amis-formula',
+        find: '@amis-next/amis-formula',
         replacement: path.resolve(__dirname, './packages/amis-formula/src')
       },
       {
-        find: 'amis-ui/lib',
+        find: '@amis-next/amis-ui/lib',
         replacement: path.resolve(__dirname, './packages/amis-ui/src')
       },
       {
-        find: 'amis-ui',
+        find: '@amis-next/amis-ui',
         replacement: path.resolve(__dirname, './packages/amis-ui/src')
       },
       {
-        find: 'amis-core',
+        find: '@amis-next/amis-core',
         replacement: path.resolve(__dirname, './packages/amis-core/src')
       },
       {
-        find: 'amis/lib',
+        find: '@amis-next/amis/lib',
         replacement: path.resolve(__dirname, './packages/amis/src')
       },
       {
-        find: 'amis/schema.json',
+        find: '@amis-next/amis/schema.json',
         replacement: path.resolve(__dirname, './packages/amis/schema.json')
       },
       {
-        find: 'amis',
+        find: '@amis-next/amis',
         replacement: path.resolve(__dirname, './packages/amis/src')
       },
       {
-        find: 'amis-editor',
+        find: '@amis-next/amis-editor',
         replacement: path.resolve(__dirname, './packages/amis-editor/src')
       },
       {
-        find: 'amis-editor-core',
+        find: '@amis-next/amis-editor-core',
         replacement: path.resolve(__dirname, './packages/amis-editor-core/src')
       },
       {
@@ -121,7 +126,7 @@ export default defineConfig({
         replacement: path.resolve(__dirname, './packages/office-viewer/src')
       },
       {
-        find: 'amis-theme-editor-helper',
+        find: '@amis-next/amis-theme-editor-helper',
         replacement: path.resolve(
           __dirname,
           './packages/amis-theme-editor-helper/src'

@@ -12,8 +12,8 @@ import {
   setThemeClassName,
   CustomStyle,
   AMISSchemaBase
-} from 'amis-core';
-import {Collapse as BasicCollapse, Icon} from 'amis-ui';
+} from '@amis-next/amis-core';
+import {Collapse as BasicCollapse, Icon} from '@amis-next/amis-ui';
 import {BaseSchema, SchemaTpl, SchemaObject} from '../Schema';
 import classNames from 'classnames';
 

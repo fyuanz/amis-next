@@ -1,7 +1,7 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {localeable, LocaleProps} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {localeable, LocaleProps} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
 // @ts-ignore
 import {matchSorter} from 'match-sorter';
 import PopOverContainer from './PopOverContainer';

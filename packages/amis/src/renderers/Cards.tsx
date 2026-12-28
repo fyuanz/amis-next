@@ -1,5 +1,5 @@
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import {
   Renderer,
   RendererProps,
@@ -7,10 +7,10 @@ import {
   buildStyle,
   getMatchedEventTargets,
   getPropValue
-} from 'amis-core';
-import {SchemaNode, Schema, ActionObject} from 'amis-core';
-import {Button, Spinner, SpinnerExtraProps} from 'amis-ui';
-import {ListStore, IListStore} from 'amis-core';
+} from '@amis-next/amis-core';
+import {SchemaNode, Schema, ActionObject} from '@amis-next/amis-core';
+import {Button, Spinner, SpinnerExtraProps} from '@amis-next/amis-ui';
+import {ListStore, IListStore} from '@amis-next/amis-core';
 import {Action} from '../types';
 import {
   anyChanged,
@@ -21,15 +21,15 @@ import {
   createObject,
   CustomStyle,
   setThemeClassName
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import {
   isPureVariable,
   resolveVariableAndFilter,
   filterClassNameObject
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import Sortable from 'sortablejs';
-import {filter} from 'amis-core';
-import {Icon} from 'amis-ui';
+import {filter} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import {
   BaseSchema,
   AMISClassName,
@@ -47,7 +47,7 @@ import type {
   AMISSchemaCollection,
   AMISLocalSource,
   AMISExpression
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import find from 'lodash/find';
 
 /**

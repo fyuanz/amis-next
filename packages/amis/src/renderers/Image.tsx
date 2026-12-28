@@ -11,18 +11,18 @@ import {
   resolveVariableAndFilter,
   isPureVariable,
   AMISSchemaBase
-} from 'amis-core';
-import {filter} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
-import {autobind, getPropValue} from 'amis-core';
-import {Icon} from 'amis-ui';
-import {LocaleProps, localeable} from 'amis-core';
+} from '@amis-next/amis-core';
+import {filter} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
+import {autobind, getPropValue} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
+import {LocaleProps, localeable} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName, SchemaTpl, SchemaUrlPath} from '../Schema';
-import {handleAction} from 'amis-core';
+import {handleAction} from '@amis-next/amis-core';
 import type {
   ImageAction,
   ImageActionKey
-} from 'amis-ui/lib/components/ImageGallery';
+} from '@amis-next/amis-ui/lib/components/ImageGallery';
 
 export interface ImageToolbarAction {
   /**

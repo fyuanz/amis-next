@@ -5,17 +5,24 @@
  */
 
 import React from 'react';
-import {findDomCompat as findDOMNode} from 'amis-core';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
 import cx from 'classnames';
-import {FormItem, Button, Overlay, PopOver, Icon, Switch} from 'amis';
+import {
+  FormItem,
+  Button,
+  Overlay,
+  PopOver,
+  Icon,
+  Switch
+} from '@amis-next/amis';
 
-import {isObject, autobind} from 'amis-editor-core';
+import {isObject, autobind} from '@amis-next/amis-editor-core';
 
-import type {Action} from 'amis';
-import type {SchemaCollection} from 'amis';
-import type {IScopedContext} from 'amis-core';
-import type {FormSchema} from 'amis';
-import type {FormControlProps} from 'amis-core';
+import type {Action} from '@amis-next/amis';
+import type {SchemaCollection} from '@amis-next/amis';
+import type {IScopedContext} from '@amis-next/amis-core';
+import type {FormSchema} from '@amis-next/amis';
+import type {FormControlProps} from '@amis-next/amis-core';
 import fromPairs from 'lodash/fromPairs';
 import some from 'lodash/some';
 import pick from 'lodash/pick';

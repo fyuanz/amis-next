@@ -9,11 +9,11 @@ import {
   AMISIcon,
   AMISLegacyActionSchema,
   AMISButtonSchema
-} from 'amis-core';
-import {Alert2 as Alert} from 'amis-ui';
-import {isPureVariable, resolveVariableAndFilter} from 'amis-core';
+} from '@amis-next/amis-core';
+import {Alert2 as Alert} from '@amis-next/amis-ui';
+import {isPureVariable, resolveVariableAndFilter} from '@amis-next/amis-core';
 
-import type {AlertProps} from 'amis-ui/lib/components/Alert2';
+import type {AlertProps} from '@amis-next/amis-ui/lib/components/Alert2';
 
 /**
  * 信息提示组件，用于展示通知、警告或成功/失败消息。支持标题、图标、操作按钮。

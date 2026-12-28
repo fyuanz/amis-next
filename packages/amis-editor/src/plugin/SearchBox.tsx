@@ -5,8 +5,8 @@ import {
   RendererPluginEvent,
   RendererPluginAction,
   getSchemaTpl
-} from 'amis-editor-core';
-import {type Schema} from 'amis-core';
+} from '@amis-next/amis-editor-core';
+import {type Schema} from '@amis-next/amis-core';
 import {
   getEventControlConfig,
   getActionCommonProps

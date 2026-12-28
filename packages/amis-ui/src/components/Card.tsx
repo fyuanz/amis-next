@@ -1,7 +1,7 @@
 import React from 'react';
-import {isClickOnInput} from 'amis-core';
-import {ClassNamesFn, themeable, ThemeProps} from 'amis-core';
-import {buildStyle} from 'amis-core';
+import {isClickOnInput} from '@amis-next/amis-core';
+import {ClassNamesFn, themeable, ThemeProps} from '@amis-next/amis-core';
+import {buildStyle} from '@amis-next/amis-core';
 export interface CardProps extends ThemeProps {
   className?: string;
   headerClassName?: string;

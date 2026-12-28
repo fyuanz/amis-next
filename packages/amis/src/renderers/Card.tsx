@@ -1,11 +1,22 @@
 import React from 'react';
 import omit from 'lodash/omit';
 import extend from 'lodash/extend';
-import {Renderer, RendererProps} from 'amis-core';
-import {SchemaNode, Schema, ActionObject, PlainObject} from 'amis-core';
-import {filter, evalExpression} from 'amis-core';
-import {Checkbox} from 'amis-ui';
-import {padArr, isVisible, isDisabled, noop, hashCode} from 'amis-core';
+import {Renderer, RendererProps} from '@amis-next/amis-core';
+import {
+  SchemaNode,
+  Schema,
+  ActionObject,
+  PlainObject
+} from '@amis-next/amis-core';
+import {filter, evalExpression} from '@amis-next/amis-core';
+import {Checkbox} from '@amis-next/amis-ui';
+import {
+  padArr,
+  isVisible,
+  isDisabled,
+  noop,
+  hashCode
+} from '@amis-next/amis-core';
 import {
   resolveVariable,
   resolveVariableAndFilter,
@@ -13,7 +24,7 @@ import {
   AMISSchemaCollection,
   AMISSchemaBase,
   AMISSchema
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import QuickEdit, {SchemaQuickEdit} from './QuickEdit';
 import PopOver, {SchemaPopOver} from './PopOver';
 import {TableCell} from './Table';
@@ -27,16 +38,16 @@ import {
   SchemaUrlPath
 } from '../Schema';
 import {ActionSchema} from './Action';
-import {Card} from 'amis-ui';
-import {findDomCompat as findDOMNode} from 'amis-core';
-import {Icon} from 'amis-ui';
+import {Card} from '@amis-next/amis-ui';
+import {findDomCompat as findDOMNode} from '@amis-next/amis-core';
+import {Icon} from '@amis-next/amis-ui';
 import type {
   AMISButtonSchema,
   AMISExpression,
   AMISFormItem,
   AMISTemplate,
   IItem
-} from 'amis-core';
+} from '@amis-next/amis-core';
 
 export type AMISCardFieldBase = {
   /**

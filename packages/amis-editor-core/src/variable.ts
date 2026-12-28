@@ -14,8 +14,8 @@ import {
   findTree,
   eachTree,
   DATASCHEMA_TYPE_MAP
-} from 'amis-core';
-import type {Option} from 'amis-core';
+} from '@amis-next/amis-core';
+import type {Option} from '@amis-next/amis-core';
 
 export interface VariableGroup {
   /** 变量命名空间 */

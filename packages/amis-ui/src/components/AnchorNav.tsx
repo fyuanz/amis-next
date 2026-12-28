@@ -5,12 +5,12 @@
  */
 
 import React from 'react';
-import {ThemeProps, themeable} from 'amis-core';
+import {ThemeProps, themeable} from '@amis-next/amis-core';
 
-import {autobind} from 'amis-core';
-import {uncontrollable} from 'amis-core';
+import {autobind} from '@amis-next/amis-core';
+import {uncontrollable} from '@amis-next/amis-core';
 import find from 'lodash/find';
-import type {Schema} from 'amis-core';
+import type {Schema} from '@amis-next/amis-core';
 
 export interface AnchorNavSectionProps extends ThemeProps {
   title?: string; // 标题

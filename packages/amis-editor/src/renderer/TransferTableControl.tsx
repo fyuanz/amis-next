@@ -3,14 +3,14 @@
  */
 
 import React from 'react';
-import {render as amisRender, FormItem} from 'amis';
-import type {SchemaApi} from 'amis';
-import {autobind, getSchemaTpl} from 'amis-editor-core';
+import {render as amisRender, FormItem} from '@amis-next/amis';
+import type {SchemaApi} from '@amis-next/amis';
+import {autobind, getSchemaTpl} from '@amis-next/amis-editor-core';
 import cx from 'classnames';
-import {tipedLabel} from 'amis-editor-core';
+import {tipedLabel} from '@amis-next/amis-editor-core';
 
-import type {FormControlProps} from 'amis-core';
-import type {Option} from 'amis';
+import type {FormControlProps} from '@amis-next/amis-core';
+import type {Option} from '@amis-next/amis';
 
 interface OptionControlProps extends FormControlProps {
   className?: string;

@@ -1,4 +1,7 @@
-import {registerEditorPlugin, RendererPluginEvent} from 'amis-editor-core';
+import {
+  registerEditorPlugin,
+  RendererPluginEvent
+} from '@amis-next/amis-editor-core';
 
 import {TransferPlugin} from './Transfer';
 

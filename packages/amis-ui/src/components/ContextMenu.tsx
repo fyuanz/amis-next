@@ -1,8 +1,8 @@
-import {ClassNamesFn, themeable} from 'amis-core';
+import {ClassNamesFn, themeable} from '@amis-next/amis-core';
 import React from 'react';
 import {flushSync} from 'react-dom';
 import {createRoot} from 'react-dom/client';
-import {autobind, calculatePosition} from 'amis-core';
+import {autobind, calculatePosition} from '@amis-next/amis-core';
 import Transition, {
   ENTERED,
   ENTERING,

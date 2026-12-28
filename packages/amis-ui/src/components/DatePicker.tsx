@@ -15,19 +15,23 @@ import {
   filterDate,
   string2regExp,
   autobind
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import PopUp from './PopUp';
-import {Overlay} from 'amis-core';
-import {themeable, ThemeProps} from 'amis-core';
+import {Overlay} from '@amis-next/amis-core';
+import {themeable, ThemeProps} from '@amis-next/amis-core';
 import Calendar from './calendar/Calendar';
-import {localeable, LocaleProps, TranslateFn} from 'amis-core';
-import {ucFirst} from 'amis-core';
+import {localeable, LocaleProps, TranslateFn} from '@amis-next/amis-core';
+import {ucFirst} from '@amis-next/amis-core';
 import CalendarMobile from './CalendarMobile';
 import Input from './Input';
 import Button from './Button';
 
 import type {Moment} from 'moment';
-import type {PlainObject, RendererEnv, TestIdBuilder} from 'amis-core';
+import type {
+  PlainObject,
+  RendererEnv,
+  TestIdBuilder
+} from '@amis-next/amis-core';
 import type {ChangeEventViewMode, MutableUnitOfTime} from './calendar/Calendar';
 
 const availableShortcuts: {[propName: string]: any} = {

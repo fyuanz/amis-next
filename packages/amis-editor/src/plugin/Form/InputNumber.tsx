@@ -10,9 +10,9 @@ import {
   defaultValue,
   getSchemaTpl,
   tipedLabel
-} from 'amis-editor-core';
-import {Schema} from 'amis-core';
-import type {SchemaType} from 'amis';
+} from '@amis-next/amis-editor-core';
+import {Schema} from '@amis-next/amis-core';
+import type {SchemaType} from '@amis-next/amis';
 import {ValidatorTag} from '../../validator';
 import {
   getEventControlConfig,

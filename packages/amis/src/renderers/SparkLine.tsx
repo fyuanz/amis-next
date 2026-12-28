@@ -1,4 +1,4 @@
-import {SparkLine} from 'amis-ui';
+import {SparkLine} from '@amis-next/amis-ui';
 import {
   Renderer,
   RendererProps,
@@ -7,9 +7,9 @@ import {
   getPropValue,
   CustomStyle,
   AMISSchemaBase
-} from 'amis-core';
+} from '@amis-next/amis-core';
 import React from 'react';
-import {resolveVariableAndFilter} from 'amis-core';
+import {resolveVariableAndFilter} from '@amis-next/amis-core';
 import {BaseSchema, AMISClassName} from '../Schema';
 import {ActionSchema} from './Action';
 

@@ -1,6 +1,9 @@
-import {Button, JSONValueMap, isObject} from 'amis';
+import {Button, JSONValueMap, isObject} from '@amis-next/amis';
 import React from 'react';
-import {EditorNodeType, registerEditorPlugin} from 'amis-editor-core';
+import {
+  EditorNodeType,
+  registerEditorPlugin
+} from '@amis-next/amis-editor-core';
 import {
   BaseEventContext,
   BasePlugin,
@@ -14,9 +17,9 @@ import {
   RendererInfo,
   getI18nEnabled,
   RendererInfoResolveEventContext
-} from 'amis-editor-core';
-import {defaultValue, getSchemaTpl} from 'amis-editor-core';
-import {diff, JSONPipeOut, repeatArray} from 'amis-editor-core';
+} from '@amis-next/amis-editor-core';
+import {defaultValue, getSchemaTpl} from '@amis-next/amis-editor-core';
+import {diff, JSONPipeOut, repeatArray} from '@amis-next/amis-editor-core';
 import set from 'lodash/set';
 import merge from 'lodash/merge';
 import {escapeFormula, generateId, resolveArrayDatasource} from '../util';
