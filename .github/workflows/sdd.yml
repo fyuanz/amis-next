@@ -19,7 +19,7 @@ jobs:
       - name: Install deps (TypeScript AST for contract snapshots)
         env:
           NODE_OPTIONS: '--max-old-space-size=8192'
-        run: npm i --legacy-peer-deps
+        run: npm ci --legacy-peer-deps
       - name: SDD gate (contract snapshots + doc templates)
         run: node tools/sdd/check.mjs
       - name: SDD diff gate (ownership -> change spec)
