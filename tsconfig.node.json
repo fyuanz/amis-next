@@ -1,0 +1,36 @@
+{
+  // Node 侧工具链专用程序：vite.config.ts、scripts/**、examples/loadMonacoEditor.ts、
+  // 以及强依赖 vite 类型的 packages/vite-plugin-amisr/src。
+  //
+  // 这几处 import 了 vite 8，而 vite 8 的 exports map 只有 "." -> ./dist/node/index.js
+  // （没有 types 字段，类型在同目录的 index.d.ts）。根 tsconfig 的 moduleResolution=node
+  // （node10）读不到 exports map，以前靠 paths 把 "vite" 硬指到 index.d.ts 绕过；
+  // 这里改成 moduleResolution=bundler，走 exports map 的正规解析。
+  //
+  // 这些文件在 tsconfig.json / tsconfig.typecheck.json 里被 exclude 掉，
+  // 否则同一文件会同时落到两个 moduleResolution 不同的程序里。
+  // （examples/monaco-worker.ts 不在本程序：它被 examples/index.jsx 引用，
+  //   而 index.jsx 属于根程序；它的 `?worker` 后缀由 types/vite-worker.d.ts 提供声明。）
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "allowJs": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "strictNullChecks": true,
+    "types": ["node"]
+  },
+  "include": [
+    "vite.config.ts",
+    "scripts/**/*.ts",
+    "examples/loadMonacoEditor.ts",
+    "packages/vite-plugin-amisr/src/**/*.ts"
+  ]
+}

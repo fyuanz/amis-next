@@ -13,8 +13,7 @@
       "@amis-next/amis-theme-editor-helper": [
         "./packages/amis-theme-editor-helper/src/index.ts"
       ],
-      "monaco-editor": ["./node_modules/monaco-editor/esm/vs/index.d.ts"],
-      "vite": ["./node_modules/vite/dist/node/index.d.ts"]
+      "monaco-editor": ["./node_modules/monaco-editor/esm/vs/index.d.ts"]
     }
   },
   "exclude": [
@@ -22,6 +21,10 @@
     "node_modules/**/*",
     "lib/**/*",
     "dist/**/*",
-    "esm/**/*"
+    "esm/**/*",
+    "scripts/**/*",
+    "vite.config.ts",
+    "examples/loadMonacoEditor.ts",
+    "packages/vite-plugin-amisr/**/*"
   ]
 }
