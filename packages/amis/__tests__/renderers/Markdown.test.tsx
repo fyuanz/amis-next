@@ -17,8 +17,12 @@ test('Renderer:markdown', async () => {
     )
   );
 
-  await waitFor(() => {
-    expect(getByTestId('markdown-body')).toBeInTheDocument();
-  });
+  // markdown 正文是 lazy 组件：全量跑的负载下 1s 默认超时偶发不够（曾全量 flake 1 次）
+  await waitFor(
+    () => {
+      expect(getByTestId('markdown-body')).toBeInTheDocument();
+    },
+    {timeout: 5000}
+  );
   expect(container).toMatchSnapshot();
 });

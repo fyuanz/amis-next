@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updatedAt": "2026-12-29",
-  "notes": "2026-12-22 实测（feat/react19，build 产物在场，CHG-20261222-02）。typecheck 147 errors（React 19 类型残留；干净 checkout 未 build 时会更多，verify 以 CI 的 build→verify 顺序为前提）。test:amis 已全绿：166 suites / 925 tests / 580 snapshots（原 known-red CRUD 用例已愈）。test:formula / test:core / test:ui 全绿。office-viewer 是 root workspace（依赖由根部安装覆盖，见 CHG-20261229-15/16），其 test 仍保留 CI 独立 step、不入基线。棘轮：errors 只能降不能升；suites/tests/snapshots 只能升不能降；降级须在 change 的 Declared Delta 声明。 2026-12-29（CHG-20261229-01..04）：typecheck 145→29 errors，packages/** 的 React 19 类型错误清零，余下 29 条为 scripts/examples/vite-plugin-amisr/vite.config 既有工具链错误。",
+  "notes": "2026-12-22 实测（feat/react19，build 产物在场，CHG-20261222-02）。typecheck 147 errors（React 19 类型残留；干净 checkout 未 build 时会更多，verify 以 CI 的 build→verify 顺序为前提）。test:amis 已全绿：166 suites / 925 tests / 580 snapshots（原 known-red CRUD 用例已愈）。test:formula / test:core / test:ui 全绿。office-viewer 是 root workspace（依赖由根部安装覆盖，见 CHG-20261229-15/16），其 test 仍保留 CI 独立 step、不入基线。棘轮：errors 只能降不能升；suites/tests/snapshots 只能升不能降；降级须在 change 的 Declared Delta 声明。 2026-12-29（CHG-20261229-01..04）：typecheck 145→29 errors，packages/** 的 React 19 类型错误清零，余下 29 条为 scripts/examples/vite-plugin-amisr/vite.config 既有工具链错误。 2026-12-29（CHG-20261229-20/21）：amis 166→167 suites / 925→929 tests（+react19-strictmode 4 tests），core 14→15 suites / 150→170 tests（+findDomCompat 20 tests）。",
   "checks": {
     "typecheck": {
       "command": "npm run typecheck",
@@ -14,8 +14,8 @@
       "command": "npm test --workspace @amis-next/amis -- --runInBand",
       "expect": {
         "exit": 0,
-        "suites": 166,
-        "tests": 925,
+        "suites": 167,
+        "tests": 929,
         "snapshots": 580
       }
     },
@@ -32,8 +32,8 @@
       "command": "npm test --workspace @amis-next/amis-core",
       "expect": {
         "exit": 0,
-        "suites": 14,
-        "tests": 150,
+        "suites": 15,
+        "tests": 170,
         "snapshots": 6
       }
     },

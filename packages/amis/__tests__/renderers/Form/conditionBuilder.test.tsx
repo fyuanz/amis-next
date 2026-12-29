@@ -479,11 +479,17 @@ test('Renderer:condition-builder with custom field', async () => {
   fireEvent.click(await findByText('请选择操作'));
   fireEvent.click(await findByText('等于（自定义）'));
 
-  await wait(1000);
-  const colorInputs = container.querySelectorAll(
-    '.cxd-CBValue .cxd-ColorPicker-input'
-  )!;
-  expect(colorInputs.length).toBe(2);
+  // ColorPicker 的渲染时机不稳定（大负载下可能超过 1s），改为等到条件成立再断言
+  const colorInputs = await waitFor(
+    () => {
+      const els = container.querySelectorAll(
+        '.cxd-CBValue .cxd-ColorPicker-input'
+      );
+      expect(els).toHaveLength(2);
+      return els;
+    },
+    {timeout: 5000}
+  );
 
   fireEvent.change(colorInputs[0], {
     target: {value: '#101'}
@@ -1075,18 +1081,26 @@ describe('Renderer: condition-builder with formula', () => {
     fireEvent.click(opControl);
     await wait(100);
     fireEvent.click(await findByText('包含'));
-    await wait(100);
-    expect(
-      container.querySelector('.cxd-Select-placeholder')
-    ).toBeInTheDocument();
+    await waitFor(
+      () => {
+        expect(
+          container.querySelector('.cxd-Select-placeholder')
+        ).toBeInTheDocument();
+      },
+      {timeout: 5000}
+    );
     fieldValueControl = container.querySelector(
       '.cxd-FormulaPicker-input-select'
     )!;
     fireEvent.click(fieldValueControl);
-    await wait(100);
-    expect(
-      container.querySelectorAll('.cxd-Select-option-checkbox').length
-    ).toEqual(3);
+    await waitFor(
+      () => {
+        expect(
+          container.querySelectorAll('.cxd-Select-option-checkbox').length
+        ).toEqual(3);
+      },
+      {timeout: 5000}
+    );
   });
 
   test('condition-builder with field type change', async () => {
@@ -1167,29 +1181,40 @@ describe('Renderer: condition-builder with formula', () => {
     fireEvent.click(fieldControl);
     await wait(100);
     fireEvent.click(await findByText('选项'));
-    await wait(100);
-    let selectValueControl = container.querySelector(
-      '.cxd-FormulaPicker-input-select'
-    )!;
-    expect(selectValueControl).toBeInTheDocument();
+    let selectValueControl = await waitFor(
+      () => {
+        const el = container.querySelector('.cxd-FormulaPicker-input-select');
+        expect(el).toBeInTheDocument();
+        return el!;
+      },
+      {timeout: 5000}
+    );
 
     // 切换操作符，下拉选项变成多选
     const opControl = container.querySelector('.cxd-CBGroup-operatorInput')!;
     fireEvent.click(opControl);
     await wait(100);
     fireEvent.click(await findByText('包含'));
-    await wait(100);
-    expect(
-      container.querySelector('.cxd-Select-placeholder')
-    ).toBeInTheDocument();
+    await waitFor(
+      () => {
+        expect(
+          container.querySelector('.cxd-Select-placeholder')
+        ).toBeInTheDocument();
+      },
+      {timeout: 5000}
+    );
     selectValueControl = container.querySelector(
       '.cxd-FormulaPicker-input-select'
     )!;
     fireEvent.click(selectValueControl);
-    await wait(100);
-    expect(
-      container.querySelectorAll('.cxd-Select-option-checkbox').length
-    ).toEqual(3);
+    await waitFor(
+      () => {
+        expect(
+          container.querySelectorAll('.cxd-Select-option-checkbox').length
+        ).toEqual(3);
+      },
+      {timeout: 5000}
+    );
 
     // 选择2个选项，绑定值变化
     fireEvent.click(await findByText('A'));
