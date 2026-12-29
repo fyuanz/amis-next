@@ -20,14 +20,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-      - name: npm install
+      - name: npm ci
         env:
           NODE_OPTIONS: '--max-old-space-size=8192'
-        run: |
-          npm i --legacy-peer-deps
-          cd packages/office-viewer
-          npm i --legacy-peer-deps
-          cd ../../
+        run: npm ci --legacy-peer-deps
       - name: build office-viewer
         run: npm run build --workspace @amis-next/office-viewer
       - name: build amis-formula
