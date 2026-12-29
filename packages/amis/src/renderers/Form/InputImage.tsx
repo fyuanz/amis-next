@@ -469,9 +469,6 @@ export default class ImageControl extends React.Component<
     executor: () => void;
   }> = [];
   cropper: Cropper;
-  // React 19 的类型定义移除了 Component.refs（历史 string ref 残留，仅 handleClick 里引用到）。
-  // 这里只补类型声明，不改运行行为。
-  declare refs: any;
   dropzone = React.createRef<any>();
   frameImageRef = React.createRef<any>();
   current: FileValue | FileX | null = null;
@@ -516,7 +513,6 @@ export default class ImageControl extends React.Component<
     this.sendFile = this.sendFile.bind(this);
     this.removeFile = this.removeFile.bind(this);
     this.handleDrop = this.handleDrop.bind(this);
-    this.handleClick = this.handleClick.bind(this);
     this.handleClick = this.handleClick.bind(this);
     this.handleCrop = this.handleCrop.bind(this);
     this.handleDropRejected = this.handleDropRejected.bind(this);
@@ -1436,7 +1432,7 @@ export default class ImageControl extends React.Component<
   }
 
   handleClick() {
-    (this.refs.dropzone as any).open();
+    this.dropzone.current?.open();
   }
 
   handleImageLoaded(index: number, e: React.UIEvent<any>) {

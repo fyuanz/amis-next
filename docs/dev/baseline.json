@@ -6,8 +6,8 @@
     "typecheck": {
       "command": "npm run typecheck",
       "expect": {
-        "exit": 1,
-        "errors": 29
+        "exit": 0,
+        "errors": 0
       }
     },
     "test:amis": {

@@ -104,8 +104,8 @@
     "@amis-next/amis-theme-editor-helper": "*",
     "@amis-next/amis-ui": "*",
     "i18n-runtime": "1.0.10",
-    "react": ">=16.8.6",
-    "react-dom": ">=16.8.6"
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
   },
   "publishConfig": {
     "access": "public"

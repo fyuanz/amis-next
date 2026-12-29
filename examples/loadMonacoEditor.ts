@@ -1,6 +1,9 @@
 // 这是一个异步加载模块，供 fis3 打包后的 SDK 在首次使用 Monaco 时加载。
 // monaco-editor 0.57 的 AMD 产物会通过 relative module id 自行加载哈希后的
 // 语言模块和 worker，因此这里只需要配置 vs 根路径，不能再列出旧版本的文件映射。
+// fis3 在运行时注入的全局对象（amis.require.loadJs 等），本文件没有它的类型来源。
+declare const amis: any;
+
 function getInjectedWorker() {
   const configured = (window as any).__amis_monaco_worker;
   if (configured && typeof configured.getWorker === 'function') {
@@ -19,7 +22,6 @@ export function __mod__async__load(callback: (exports: any) => void) {
   // @ts-ignore
   const monacoLoader = __uri('monaco-editor/min/vs/loader.js');
 
-  // @ts-ignore
   const script = amis.require.loadJs(filterUrl(monacoLoader));
   script.onload = () => onLoad(window.require, callback, injectedWorker);
 }
