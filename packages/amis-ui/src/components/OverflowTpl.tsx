@@ -150,7 +150,7 @@ const OverflowTpl: React.FC<OverflowTplProps> = props => {
   const WrapComponent = inline !== false ? 'span' : 'div';
   const showTooltip = ellipsisAvtived && normalizedTooltip;
   const Body = React.isValidElement(children) ? (
-    React.cloneElement(children as React.ReactElement, {ref: innerRef})
+    React.cloneElement(children as React.ReactElement<any>, {ref: innerRef})
   ) : (
     <WrapComponent
       ref={innerRef as React.RefObject<HTMLDivElement>}
@@ -174,7 +174,7 @@ const OverflowTpl: React.FC<OverflowTplProps> = props => {
   );
 };
 
-OverflowTpl.defaultProps = {
+(OverflowTpl as any).defaultProps = {
   inline: true
 };
 

@@ -62,8 +62,8 @@ export class ColorControl extends React.PureComponent<
   };
   popover: any;
   closeTimer: number;
-  preview: React.RefObject<HTMLElement>;
-  input: React.RefObject<HTMLInputElement>;
+  preview: React.RefObject<HTMLElement | null>;
+  input: React.RefObject<HTMLInputElement | null>;
   constructor(props: ColorProps) {
     super(props);
 

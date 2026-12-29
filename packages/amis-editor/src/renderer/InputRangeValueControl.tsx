@@ -134,7 +134,7 @@ const InputRangeValue: React.FC<InputRangeValueProps> = props => {
   );
 };
 
-InputRangeValue.defaultProps = {
+(InputRangeValue as any).defaultProps = {
   minField: 'min',
   maxField: 'max'
 };

@@ -195,40 +195,41 @@ export const GridNavItem: React.FC<GridNavItemProps & InternalProps> = ({
   );
 };
 
+// React 19 起函数组件的 defaultProps 只在 classic JSX runtime 下生效，
+// 自动 JSX runtime（Vite/SWC、react/jsx-runtime）不会填充，所以默认值放解构里。
 const GridNav: React.FC<GridNavProps> = ({
   children,
   className,
   classnames: cx,
   itemClassName,
   style,
+  direction = 'vertical',
+  center = true,
+  border = true,
+  columnNum = 4,
   ...props
 }) => {
+  const parentProps = {...props, direction, center, border, columnNum};
+
   return (
     <div
       style={{paddingLeft: addUnit(props.gutter), ...style}}
       className={cx(`GridNav ${className || ''}`, {
-        'GridNav-top u-hairline': props.border && !props.gutter
+        'GridNav-top u-hairline': border && !props.gutter
       })}
     >
       {React.Children.toArray(children)
         .filter(Boolean)
-        .map((child: React.ReactElement, index: number) =>
+        .map((child: React.ReactElement<any>, index: number) =>
           React.cloneElement(child, {
             index,
-            parent: props,
+            parent: parentProps,
             className: itemClassName,
             classnames: cx
           })
         )}
     </div>
   );
-};
-
-GridNav.defaultProps = {
-  direction: 'vertical',
-  center: true,
-  border: true,
-  columnNum: 4
 };
 
 export default GridNav;

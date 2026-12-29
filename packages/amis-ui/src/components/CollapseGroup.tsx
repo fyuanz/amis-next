@@ -118,7 +118,7 @@ class CollapseGroup extends React.Component<
       return children;
     }
 
-    return children.map((child: React.ReactElement, index: number) => {
+    return children.map((child: React.ReactElement<any>, index: number) => {
       let props = child.props;
 
       const collapseId = props.propKey || String(index);

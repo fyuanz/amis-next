@@ -400,15 +400,27 @@ export class ToastMessage extends React.Component<
                 {typeof title === 'string' ? (
                   <span className={cx(`Toast-title`)}>{title}</span>
                 ) : React.isValidElement(title) ? (
-                  React.cloneElement(title as React.ReactElement, {
-                    className: cx(`Toast-title`, title?.props?.className ?? '')
-                  })
+                  React.cloneElement(
+                    title as React.ReactElement<{className?: string}>,
+                    {
+                      className: cx(
+                        `Toast-title`,
+                        (title.props as {className?: string})?.className ?? ''
+                      )
+                    }
+                  )
                 ) : null}
 
                 {React.isValidElement(body) ? (
-                  React.cloneElement(body as React.ReactElement, {
-                    className: cx(`Toast-body`, body?.props?.className ?? '')
-                  })
+                  React.cloneElement(
+                    body as React.ReactElement<{className?: string}>,
+                    {
+                      className: cx(
+                        `Toast-body`,
+                        (body.props as {className?: string})?.className ?? ''
+                      )
+                    }
+                  )
                 ) : typeof body === 'string' || typeof body === 'object' ? (
                   <div className={cx('Toast-body')}>
                     {allowHtml ? (

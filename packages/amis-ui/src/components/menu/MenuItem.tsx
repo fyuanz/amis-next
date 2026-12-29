@@ -117,10 +117,14 @@ export class MenuItem extends React.Component<MenuItemProps> {
           />
         )
       ) : React.isValidElement(icon) ? (
-        React.cloneElement(icon as React.ReactElement, {
-          className: cx(`Nav-Menu-item-icon`, icon.props?.className, {
-            ['Nav-Menu-item-icon-svg-collapsed']: isCollapsedNode
-          })
+        React.cloneElement(icon as React.ReactElement<{className?: string}>, {
+          className: cx(
+            `Nav-Menu-item-icon`,
+            (icon.props as {className?: string})?.className,
+            {
+              ['Nav-Menu-item-icon-svg-collapsed']: isCollapsedNode
+            }
+          )
         })
       ) : null
     ) : null;

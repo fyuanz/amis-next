@@ -38,6 +38,10 @@ jobs:
         run: npm run build --workspace @amis-next/amis-ui
       - name: build amis
         run: npm run build --workspace @amis-next/amis
+      - name: check React 19 legacy APIs
+        run: node scripts/check-react19-legacy.mjs
+      - name: smoke test React 19
+        run: node scripts/smoke-react19.cjs
       - name: check schema.json
         run: cp ./packages/amis/schema.json .
       - name: build amis-editor-core

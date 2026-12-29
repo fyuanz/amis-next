@@ -390,9 +390,12 @@ export class ImageGallery extends React.Component<
               data-position="top"
             >
               {React.isValidElement(action.icon) ? (
-                React.cloneElement(action.icon as React.ReactElement, {
-                  className: cx('icon', action.iconClassName)
-                })
+                React.cloneElement(
+                  action.icon as React.ReactElement<{className?: string}>,
+                  {
+                    className: cx('icon', action.iconClassName)
+                  }
+                )
               ) : (
                 <Icon
                   icon={action.icon}

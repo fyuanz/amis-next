@@ -252,11 +252,11 @@ export class ImagesField extends React.Component<ImagesProps, ImagesState> {
   gap = 5;
   evenReg = /^even-[1-9]\d*-[1-9]\d*$/;
 
-  wrapperRef: React.RefObject<HTMLDivElement> = React.createRef();
+  wrapperRef: React.RefObject<HTMLDivElement | null> = React.createRef();
 
   // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错。
   // full 模式下每张图对应一个 Transition，需要各自独立的稳定 ref。
-  itemNodeRefs: Map<number, React.RefObject<HTMLDivElement>> = new Map();
+  itemNodeRefs: Map<number, React.RefObject<HTMLDivElement | null>> = new Map();
   getItemNodeRef = (key: number) => {
     let ref = this.itemNodeRefs.get(key);
     if (!ref) {

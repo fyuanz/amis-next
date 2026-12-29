@@ -98,7 +98,7 @@ const DndContainer: React.FC<DndContainerProps> = (
   );
 };
 
-DndContainer.defaultProps = {
+(DndContainer as any).defaultProps = {
   axis: 'both',
   scale: 1,
   enableUserSelect: false

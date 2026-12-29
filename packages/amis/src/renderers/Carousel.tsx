@@ -194,7 +194,7 @@ const defaultSchema = {
 const SCROLL_THRESHOLD = 20;
 
 export class Carousel extends React.Component<CarouselProps, CarouselState> {
-  wrapperRef: React.RefObject<HTMLDivElement> = React.createRef();
+  wrapperRef: React.RefObject<HTMLDivElement | null> = React.createRef();
   intervalTimeout: NodeJS.Timer | number;
   durationTimeout: NodeJS.Timer | number;
 
@@ -235,7 +235,7 @@ export class Carousel extends React.Component<CarouselProps, CarouselState> {
   marqueeRequestId: number;
   // React 19 下 react-transition-group 不传 nodeRef 会调用已移除的 findDOMNode 抛错。
   // 每个轮播项对应一个 Transition 实例，需要各自独立的稳定 ref。
-  itemNodeRefs: Map<number, React.RefObject<HTMLDivElement>> = new Map();
+  itemNodeRefs: Map<number, React.RefObject<HTMLDivElement | null>> = new Map();
   getItemNodeRef = (key: number) => {
     let ref = this.itemNodeRefs.get(key);
     if (!ref) {

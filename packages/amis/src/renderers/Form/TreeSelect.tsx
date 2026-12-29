@@ -210,7 +210,7 @@ export default class TreeSelectControl extends React.Component<
 
   treeRef: any;
 
-  container: React.RefObject<HTMLDivElement> = React.createRef();
+  container: React.RefObject<HTMLDivElement | null> = React.createRef();
 
   input: React.RefObject<any> = React.createRef();
 
@@ -219,8 +219,9 @@ export default class TreeSelectControl extends React.Component<
   } = {};
 
   target: HTMLElement | null;
-  targetRef = (ref: any) =>
-    (this.target = ref ? (findDOMNode(ref) as HTMLElement) : null);
+  targetRef = (ref: any) => {
+    this.target = ref ? (findDOMNode(ref) as HTMLElement) : null;
+  };
 
   /** source数据源是否已加载 */
   sourceLoaded: boolean = false;

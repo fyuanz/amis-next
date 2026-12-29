@@ -9,7 +9,9 @@ import '../src';
  * 必须在 act 内调用，否则紧接着的 toJSON() 会拿到 null。
  * 这两个 helper 用来替代直接调用 renderer.create / component.update。
  */
-export function createRenderer(element: ReactElement) {
+// react-test-renderer 的 @types 依赖的是 @types/react@18，其 ReactElement 的 T 约束与 React 19 不兼容，
+// 这里显式放开两个泛型参数，仅用于测试 helper 的入参类型。
+export function createRenderer(element: ReactElement<any, any>) {
   let instance: renderer.ReactTestRenderer;
   renderer.act(() => {
     instance = renderer.create(element);
@@ -19,7 +21,7 @@ export function createRenderer(element: ReactElement) {
 
 export function updateRenderer(
   instance: renderer.ReactTestRenderer,
-  element: ReactElement
+  element: ReactElement<any, any>
 ) {
   renderer.act(() => {
     instance.update(element);

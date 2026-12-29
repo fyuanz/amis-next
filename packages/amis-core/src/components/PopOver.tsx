@@ -55,7 +55,7 @@ export class PopOver extends React.PureComponent<PopOverProps, PopOverState> {
   };
 
   parent: HTMLElement;
-  wrapperRef: React.RefObject<HTMLDivElement> = React.createRef();
+  wrapperRef: React.RefObject<HTMLDivElement | null> = React.createRef();
   isRootClosed = false;
 
   componentDidMount() {

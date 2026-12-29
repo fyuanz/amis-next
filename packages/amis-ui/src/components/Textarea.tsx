@@ -86,7 +86,6 @@ export class Textarea extends React.Component<TextAreaProps, TextAreaState> {
     if (this.props.forwardRef) {
       this.props.forwardRef.current = this.input;
     }
-    return this.input;
   };
 
   valueToString(value: any) {

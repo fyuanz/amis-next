@@ -94,7 +94,9 @@ export function isUndefined(obj: any): obj is undefined {
 }
 
 export function usePrevious<T>(value: PropsWithoutRef<T> | ComponentState) {
-  const ref = useRef();
+  const ref = useRef<PropsWithoutRef<T> | ComponentState | undefined>(
+    undefined
+  );
   useEffect(() => {
     ref.current = value;
   });
@@ -122,7 +124,8 @@ export function useMergeValue<T>(
     }
 
     if (value === undefined && prevPropsValue !== value) {
-      setStateValue(value);
+      // 将内部状态重置为 undefined（TS 无法对泛型 T | undefined 做 === undefined 收窄）
+      setStateValue(value as T);
     }
   }, [value]);
 

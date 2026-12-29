@@ -26,13 +26,12 @@ export function StatusScopedWrapper({children}: StatusScopedWrapperProps) {
 export function StatusScoped<
   T extends React.ComponentType<React.ComponentProps<T> & StatusScopedProps>
 >(ComposedComponent: T) {
-  const wrapped = (
-    props: JSX.LibraryManagedAttributes<
-      T,
-      Omit<React.ComponentProps<T>, keyof StatusScopedProps>
-    > & {},
-    ref: any
-  ) => {
+  type StatusScopedComponentProps = JSX.LibraryManagedAttributes<
+    T,
+    Omit<React.ComponentProps<T>, keyof StatusScopedProps>
+  > & {};
+
+  const wrapped = (props: StatusScopedComponentProps, ref: any) => {
     return (
       <StatusScopedWrapper>
         {({statusStore}) => (
@@ -46,5 +45,5 @@ export function StatusScoped<
     );
   };
 
-  return React.forwardRef(wrapped as any) as typeof wrapped;
+  return React.forwardRef<any, StatusScopedComponentProps>(wrapped as any);
 }

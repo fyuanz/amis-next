@@ -209,6 +209,10 @@ export class Collapse extends React.Component<CollapseProps, CollapseState> {
       ? header
       : collapseHeader || header;
 
+    const expandIconProps = expandIcon?.props as
+      | {className?: string}
+      | undefined;
+
     let dom = [
       <HeadingComponent
         key="header"
@@ -222,13 +226,16 @@ export class Collapse extends React.Component<CollapseProps, CollapseState> {
       >
         {showArrow && collapsable ? (
           expandIcon ? (
-            React.cloneElement(expandIcon, {
-              ...expandIcon.props,
-              className: cx(
-                'Collapse-icon-tranform',
-                expandIcon.props?.className
-              )
-            })
+            React.cloneElement(
+              expandIcon as React.ReactElement<{className?: string}>,
+              {
+                ...expandIconProps,
+                className: cx(
+                  'Collapse-icon-tranform',
+                  expandIconProps?.className
+                )
+              }
+            )
           ) : (
             <span className={cx('Collapse-arrow-wrap')}>
               <Icon

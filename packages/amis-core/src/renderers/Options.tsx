@@ -1455,7 +1455,7 @@ export function registerOptionsControl(config: OptionsConfig) {
       placeholder: 'Select.placeholder',
       resetValue: '',
       deleteConfirmText: 'deleteConfirm',
-      ...Control.defaultProps
+      ...(Control as any).defaultProps
     };
     static propsList: any = (Control as any).propsList
       ? [...(Control as any).propsList]

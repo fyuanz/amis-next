@@ -272,6 +272,6 @@ const PullRefresh = forwardRef<{}, PullRefreshProps>((props, ref) => {
   );
 });
 
-PullRefresh.defaultProps = defaultProps;
+(PullRefresh as any).defaultProps = defaultProps;
 
 export default themeable(PullRefresh);

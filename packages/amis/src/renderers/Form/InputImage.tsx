@@ -469,6 +469,9 @@ export default class ImageControl extends React.Component<
     executor: () => void;
   }> = [];
   cropper: Cropper;
+  // React 19 的类型定义移除了 Component.refs（历史 string ref 残留，仅 handleClick 里引用到）。
+  // 这里只补类型声明，不改运行行为。
+  declare refs: any;
   dropzone = React.createRef<any>();
   frameImageRef = React.createRef<any>();
   current: FileValue | FileX | null = null;

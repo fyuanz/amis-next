@@ -390,7 +390,7 @@ const PickerColumn = forwardRef<{}, PickerColumnProps>((props, ref) => {
   );
 });
 
-PickerColumn.defaultProps = {
+(PickerColumn as any).defaultProps = {
   options: [],
   visibleItemCount: 5,
   swipeDuration: 1000,

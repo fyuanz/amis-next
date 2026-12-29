@@ -35,7 +35,8 @@
     "sdd:contracts": "node tools/sdd/contracts.mjs --snapshot",
     "sdd:verify": "node tools/sdd/verify.mjs",
     "sdd:new": "node tools/sdd/new.mjs",
-    "sdd:archive": "node tools/sdd/archive.mjs"
+    "sdd:archive": "node tools/sdd/archive.mjs",
+    "check:react19": "node scripts/check-react19-legacy.mjs"
   },
   "husky": {
     "hooks": {
@@ -78,8 +79,8 @@
     "@types/marked": "^4.0.7",
     "@types/node": "^14.0.24",
     "@types/prismjs": "^1.26.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
     "@types/react-syntax-highlighter": "^15.5.11",
     "@vitejs/plugin-react-swc": "^4.3.3",
     "amis-publish": "^1.0.5",
@@ -116,8 +117,8 @@
     "plugin-react-i18n": "1.0.10",
     "postcss-scss": "^4.0.6",
     "prismjs": "^1.29.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-markdown": "^9.0.1",
     "react-overlays": "5.1.1",
     "react-syntax-highlighter": "^15.5.0",

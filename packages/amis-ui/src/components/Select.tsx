@@ -443,7 +443,7 @@ export class Select extends React.Component<SelectProps, SelectState> {
 
   input: HTMLInputElement;
   target: HTMLElement;
-  menu: React.RefObject<HTMLDivElement> = React.createRef();
+  menu: React.RefObject<HTMLDivElement | null> = React.createRef();
   constructor(props: SelectProps) {
     super(props);
 
