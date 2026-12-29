@@ -13,7 +13,7 @@ amis-next 是 amis 低代码框架的独立延续（上游 baidu/amis 已停止�
 
 ```bash
 npm i --legacy-peer-deps                    # 安装（npm workspaces）
-npm run typecheck                           # tsc --noEmit -p tsconfig.typecheck.json && tsc --noEmit -p tsconfig.node.json
+npm run typecheck                           # tsc --noEmit -p tsconfig.typecheck.json（单一 program：module preserve + moduleResolution bundler）
 npm test --workspace @amis-next/amis -- --runInBand    # amis 包测试（必须串行）
 npm test --workspaces                       # 全部 workspace 测试
 npm run build --workspace @amis-next/amis-formula      # 构建顺序：formula → core → ui → amis → editor-core → editor

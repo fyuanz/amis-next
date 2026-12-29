@@ -16,7 +16,7 @@ import {DSFeatureType, DSFeatureEnum, ModelDSBuilderKey} from '../../builder';
 
 import type {RendererProps, BaseApiObject} from '@amis-next/amis';
 import type {CRUDColumnControlState} from './CRUDColumnControl';
-import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2';
+import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2/index';
 import type {DSBuilderInterface} from '../../builder';
 
 type InitData = Exclude<CRUDColumnControlState['addModalData'], undefined>;

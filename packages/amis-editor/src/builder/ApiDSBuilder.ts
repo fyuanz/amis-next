@@ -22,7 +22,7 @@ import {DSBuilder, registerDSBuilder} from './DSBuilder';
 import {FormOperatorMap, DSFeatureEnum, DSFeature} from './constants';
 import {traverseSchemaDeep, displayType2inputType} from './utils';
 
-import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2';
+import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2/index';
 import type {EditorNodeType} from '@amis-next/amis-editor-core';
 import type {ButtonSchema} from '@amis-next/amis';
 import type {

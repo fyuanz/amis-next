@@ -21,10 +21,6 @@
     "node_modules/**/*",
     "lib/**/*",
     "dist/**/*",
-    "esm/**/*",
-    "scripts/**/*",
-    "vite.config.ts",
-    "examples/loadMonacoEditor.ts",
-    "packages/vite-plugin-amisr/**/*"
+    "esm/**/*"
   ]
 }

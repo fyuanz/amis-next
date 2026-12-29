@@ -29,7 +29,7 @@
     "revision": "ts-node ./scripts/generate-revision.ts",
     "getChangeLog": "ts-node ./scripts/getChangeLog",
     "stylelint": "npx stylelint 'packages/**/*.scss'",
-    "typecheck": "tsc --noEmit --project tsconfig.typecheck.json && tsc --noEmit --project tsconfig.node.json",
+    "typecheck": "tsc --noEmit --project tsconfig.typecheck.json",
     "publish": "npx publish",
     "sdd:check": "node tools/sdd/check.mjs",
     "sdd:contracts": "node tools/sdd/contracts.mjs --snapshot",

@@ -21,7 +21,7 @@ import AddColumnModal from './AddColumnModal';
 
 import type {FormControlProps} from '@amis-next/amis';
 import type {SortableEvent} from 'sortablejs';
-import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2';
+import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2/index';
 import type {DSBuilderInterface} from '../../builder';
 
 interface Option {

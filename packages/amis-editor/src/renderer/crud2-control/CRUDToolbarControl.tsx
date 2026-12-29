@@ -23,7 +23,7 @@ import {deepRemove, addSchema2Toolbar} from '../../plugin/CRUD2/utils';
 
 import type {FormControlProps} from '@amis-next/amis';
 import type {EditorNodeType} from '@amis-next/amis-editor-core';
-import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2';
+import type {ColumnSchema} from '@amis-next/amis/lib/renderers/Table2/index';
 import type {DSBuilderInterface} from '../../builder';
 
 type ActionValue =

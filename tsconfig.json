@@ -2,11 +2,11 @@
   "compilerOptions": {
     "outDir": "lib",
     "rootDir": "./",
-    "module": "commonjs",
+    "module": "preserve",
     "target": "es5",
     "lib": ["ES6", "DOM", "ES2015", "ES2021"],
     "jsx": "react",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "importHelpers": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
@@ -47,6 +47,15 @@
     "synchronousWatchDirectory": true,
     "excludeDirectories": ["**/node_modules"]
   },
+  // ts-node（scripts/*.ts，例如 amis-formula 的 genDoc）无法直接吃 module=preserve：
+  // 它会按 preserve 原样输出 ESM，Node 以 CJS 加载时 __dirname 等会报错。
+  // 这里只给 ts-node 单独指定 CJS 输出，不影响 tsc / IDE 的 bundler 解析。
+  "ts-node": {
+    "compilerOptions": {
+      "module": "commonjs",
+      "moduleResolution": "node"
+    }
+  },
   "types": ["typePatches"],
   "references": [],
   "include": [
@@ -61,10 +70,6 @@
     "node_modules/**/*",
     "bower_components/**/*",
     "jspm_packages/**/*",
-    "lib/**/*",
-    "scripts/**/*",
-    "vite.config.ts",
-    "examples/loadMonacoEditor.ts",
-    "packages/vite-plugin-amisr/**/*"
+    "lib/**/*"
   ]
 }

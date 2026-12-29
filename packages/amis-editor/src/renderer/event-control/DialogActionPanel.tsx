@@ -28,7 +28,7 @@ import {
   Select,
   Switch
 } from '@amis-next/amis-ui';
-import type {EditorModalBody} from '@amis-next/amis-editor-core/lib/store/editor';
+import type {EditorModalBody} from '@amis-next/amis-editor-core/lib/store/editor.js';
 
 export interface DialogActionPanelProps extends RendererProps {
   manager: EditorManager;
