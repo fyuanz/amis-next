@@ -48,6 +48,10 @@
   <body>
     <div id="root"></div>
     <script type="module">
+      // monaco 的 worker 装配与根 examples 入口共用一份：handler 里的 /pkg/*.worker.js
+      // 只在 fis3 SDK 部署下存在，vite dev / build 必须由打包器的 ?worker 提供。
+      // 放在 bootstrap 之前，先于 amis-ui Editor.tsx 的 /pkg/ 兜底执行。
+      import '../../examples/monaco-worker';
       import {bootstrap} from './index';
 
       var initialState = {};

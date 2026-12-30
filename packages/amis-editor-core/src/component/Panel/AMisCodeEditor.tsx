@@ -245,8 +245,12 @@ export default class AMisCodeEditor extends React.Component<AMisCodeEditorProps>
     this.monaco = monaco;
 
     this.changeJsonOptions(this.props);
-    this.props.onPaste &&
-      this.toDispose.push(this.editor.onDidPaste(this.props.onPaste).dispose);
+    // monaco 0.57 的 IDisposable.dispose 依赖 this，不能把 .dispose 当裸函数存
+    // （同 amis-ui/src/components/Editor.tsx 的说明）。
+    if (this.props.onPaste) {
+      const pasteDisposable = this.editor.onDidPaste(this.props.onPaste);
+      this.toDispose.push(() => pasteDisposable.dispose());
+    }
   };
 
   editorWillUnmount = (editor: any, monaco: any) => {

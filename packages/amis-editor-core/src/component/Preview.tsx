@@ -60,6 +60,13 @@ export interface PreviewState {
 export default class Preview extends Component<PreviewProps> {
   currentDom = React.createRef<HTMLDivElement>();
   dialogReaction: any;
+
+  // mobx-react 10：@observer 组件的 this.props/this.state 在「非本组件 render」的
+  // reactive 上下文里读会直接抛错（见 mobx-react README 的 note）。store 由 Editor
+  // 构造时创建、之后不会替换，这里捕获成普通字段，供 unReaction 的表达式和
+  // getHighlightNodes 读取。
+  readonly store: EditorStoreType = this.props.store;
+
   env: RenderOptions = {
     ...this.props.manager.env,
     notify: (type, msg, conf) => {
@@ -170,9 +177,9 @@ export default class Preview extends Component<PreviewProps> {
 
   // 优化这块
   readonly unReaction: () => void = reactionWithOldValue(
-    () => [this.getHighlightNodes(), this.props.store.activeId],
+    () => [this.getHighlightNodes(), this.store.activeId],
     ([ids]: [Array<string>], oldValue: [Array<string>]) => {
-      const store = this.props.store;
+      const store = this.store;
       // requestAnimationFrame(() => {
       //   this.calculateHighlightBox(ids);
       // });
@@ -206,8 +213,7 @@ export default class Preview extends Component<PreviewProps> {
   }
 
   getHighlightNodes() {
-    const store = this.props.store;
-    return store.highlightNodes.map(item => item.id);
+    return this.store.highlightNodes.map(item => item.id);
   }
 
   @autobind

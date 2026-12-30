@@ -29,6 +29,10 @@ function toComponentName(file: string): string {
   const base = path.basename(file, '.svg');
   const pascal = base
     .split(/[-_.\s]+/)
+    // 文件名可能带 +、&、括号等不能出现在标识符里的字符（如 other/+fx.svg）：
+    // 不剔掉就会拼出 `const Svg+fx = ...`，babel 报
+    // "Missing initializer in const declaration"。非标识符字符直接丢弃。
+    .map(s => s.replace(/[^A-Za-z0-9_$]/g, ''))
     .filter(Boolean)
     .map(s => s.charAt(0).toUpperCase() + s.slice(1))
     .join('');

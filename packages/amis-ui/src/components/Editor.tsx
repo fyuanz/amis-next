@@ -276,25 +276,30 @@ export class Editor extends React.Component<EditorProps, EditorState> {
   editorDidMount(editor: any, monaco: any) {
     const {editorDidMount, onChange, onFocus, onBlur} = this.props;
     editorDidMount && editorDidMount(editor, monaco);
-    editor.onDidChangeModelContent &&
-      this.disposes.push(
-        editor.onDidChangeModelContent((event: any) => {
-          const value = editor.getValue();
-          // Always refer to the latest value
-          this.currentValue = value;
+    // monaco 0.57 的 IDisposable.dispose 依赖 this（内部读 this._isDisposed），
+    // 不能把 .dispose 当裸函数存起来再 `fn()`，否则 this 丢失会抛
+    // "Cannot read properties of undefined (reading '_isDisposed')"。
+    if (editor.onDidChangeModelContent) {
+      const contentDisposable = editor.onDidChangeModelContent((event: any) => {
+        const value = editor.getValue();
+        // Always refer to the latest value
+        this.currentValue = value;
 
-          // Only invoking when user input changed
-          if (!this.preventTriggerChangeEvent && onChange) {
-            onChange(value, event);
-          }
-        }).dispose
-      );
-    onFocus &&
-      editor.onDidFocusEditorWidget &&
-      this.disposes.push(editor.onDidFocusEditorWidget(onFocus).dispose);
-    onBlur &&
-      editor.onDidBlurEditorWidget &&
-      this.disposes.push(editor.onDidBlurEditorWidget(onBlur).dispose);
+        // Only invoking when user input changed
+        if (!this.preventTriggerChangeEvent && onChange) {
+          onChange(value, event);
+        }
+      });
+      this.disposes.push(() => contentDisposable.dispose());
+    }
+    if (onFocus && editor.onDidFocusEditorWidget) {
+      const focusDisposable = editor.onDidFocusEditorWidget(onFocus);
+      this.disposes.push(() => focusDisposable.dispose());
+    }
+    if (onBlur && editor.onDidBlurEditorWidget) {
+      const blurDisposable = editor.onDidBlurEditorWidget(onBlur);
+      this.disposes.push(() => blurDisposable.dispose());
+    }
 
     const {width = 'auto', height = 'auto'} =
       this?.editor?._configuration?._elementSizeObserver ?? {};

@@ -1,6 +1,7 @@
 import {NodeWrapper, NodeWrapperProps} from './NodeWrapper';
 import React from 'react';
 import {observer} from 'mobx-react';
+import {untracked} from 'mobx';
 import {autobind} from '../util';
 import type {Schema} from '@amis-next/amis';
 import find from 'lodash/find';
@@ -26,7 +27,11 @@ export class ContainerWrapper extends React.Component<ContainerWrapperProps> {
    */
   @autobind
   renderChild(region: string, node: Schema, props: any) {
-    const {render, $$editor, $$node, $schema} = this.props;
+    // 这个回调通过 render 下发给子渲染器，会在子渲染器自己的 render（另一次 mobx
+    // reaction）里被调用；mobx-react 10 dev 下在「非本组件 render」的 reactive 上下文
+    // 里读 this.props 会直接抛错。只把「取 props」这一下包进 untracked，后面的
+    // render(...) 仍留在原来的跟踪上下文里。
+    const {render, $$editor, $$node, $schema} = untracked(() => this.props);
 
     if (
       $$editor.regions?.find(item => item.key === region)?.hiddenOn?.($schema)

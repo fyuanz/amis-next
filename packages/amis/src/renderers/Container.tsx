@@ -136,6 +136,10 @@ export default class Container<T> extends React.Component<
     }
   };
 
+  // react-draggable 4.7 在 React 19 下拿不到 findDOMNode：DraggableCore 不传 nodeRef
+  // 会直接抛 "<DraggableCore> not mounted on DragStart!"，这里把容器自身的 DOM 节点给它。
+  contentRef = React.createRef<any>();
+
   @autobind
   handleClick(e: React.MouseEvent<any>) {
     const {dispatchEvent, data} = this.props;
@@ -213,10 +217,13 @@ export default class Container<T> extends React.Component<
         ? resolveVariableAndFilter(draggableConfig, data, '| raw')
         : draggableConfig
     );
-    const Component =
-      (wrapperComponent as keyof JSX.IntrinsicElements) || 'div';
+    // 放宽成 ElementType：wrapperComponent 可以是任意内置标签，直接保留
+    // `keyof JSX.IntrinsicElements` 交叉上 ref 时 props 联合会触发 TS2590。
+    const Component: React.ElementType =
+      (wrapperComponent as React.ElementType) || 'div';
     const contentDom = (
       <Component
+        ref={this.contentRef}
         className={cx(
           'Container',
           size && size !== 'none' ? `Container--${size}` : '',
@@ -260,7 +267,11 @@ export default class Container<T> extends React.Component<
     );
 
     return finalDraggable ? (
-      <DndWrapper {...finalDraggableConfig} draggable={true}>
+      <DndWrapper
+        {...finalDraggableConfig}
+        draggable={true}
+        nodeRef={this.contentRef}
+      >
         {contentDom}
       </DndWrapper>
     ) : (

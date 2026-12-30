@@ -9,7 +9,8 @@ import {
   Instance,
   isAlive,
   types,
-  SnapshotIn
+  SnapshotIn,
+  detach
 } from 'mobx-state-tree';
 import uniq from 'lodash/uniq';
 import {RegionConfig, RendererInfo} from '../plugin';
@@ -685,7 +686,14 @@ export const EditorNode = types
           return;
         }
 
-        self.children.splice(idx, 1);
+        // 注意：不能直接 `self.children.splice(idx, 1)`，那会让被移除的 EditorNode 立即 die()。
+        // 而 React 19 dev 的 logComponentRender()（addObjectDiffToProperties）在 diff 新旧
+        // props 时还会读到这个旧节点（面板组件的 node prop、DrawerPanel、HighlightBox 等），
+        // 读到已销毁节点就会抛 "[mobx-state-tree] ... no longer part of a state tree"
+        // （mobxjs/mobx-state-tree#2277；删除组件 / 移除节点时必现）。
+        // detach 会把它从 children 里摘掉但保持存活（isAlive 仍为 true），旧 props 还能安全读；
+        // 没有引用之后由 GC 回收。
+        detach(node);
       },
 
       toggleFold(e: React.MouseEvent<HTMLAnchorElement>) {

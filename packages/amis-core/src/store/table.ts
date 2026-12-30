@@ -5,7 +5,8 @@ import {
   IAnyModelType,
   isAlive,
   Instance,
-  getEnv
+  getEnv,
+  applySnapshot
 } from 'mobx-state-tree';
 import {iRendererStore} from './iRenderer';
 import {
@@ -1355,7 +1356,24 @@ export const TableStore = iRendererStore
           };
         });
 
-        self.columns.replace(columns as any);
+        // 列模型没有 identifier，`self.columns.replace(...)` 会把所有旧 Column 节点销毁重建。
+        // 而这些节点会被当作 React props 往下传（例如 TableContent 的 columns）；React 19
+        // 开发版记录组件渲染耗时时要 diff 新旧 props（logComponentRender ->
+        // addObjectDiffToProperties），读到已销毁的旧节点（如 column.label）就会抛
+        // "object is no longer part of a state tree"。
+        // 这里改成按位置就地 patch 复用节点：多的才新增，少掉的才删。
+        const prevLen = self.columns.length;
+        const commonLen = Math.min(prevLen, columns.length);
+
+        for (let i = 0; i < commonLen; i++) {
+          applySnapshot(self.columns[i], columns[i]);
+        }
+
+        if (columns.length > prevLen) {
+          self.columns.push(...(columns.slice(prevLen) as any));
+        } else if (columns.length < prevLen) {
+          self.columns.splice(columns.length, prevLen - columns.length);
+        }
       }
     }
 
@@ -1686,15 +1704,36 @@ export const TableStore = iRendererStore
       } else if (reUseRow === 'match') {
         const rows = self.falttenedRows;
         let allMatched = true;
+        const matched: Array<IRow | undefined> = [];
+        const usedRows: Array<IRow> = [];
+
+        arr.forEach(item => {
+          const exist = rows.find(row => row.id === item.id);
+          if (exist) {
+            usedRows.push(exist);
+          } else {
+            allMatched = false;
+          }
+          matched.push(exist);
+        });
+
+        // 没按 id 匹配上的新行不能直接 Row.create：那样同一位置会「销毁旧 Row + 新建 Row」，
+        // 而 React 19 dev 的 logComponentRender()（addObjectDiffToProperties）在 diff 新旧 props 时
+        // 会读到已销毁的旧 Row（比如 props.rows[0].storeType）并抛 "no longer part of a state tree"
+        // （mobxjs/mobx-state-tree#2277）。amis-editor 的脚手架（input-table）里父级每次都会换
+        // item 对象身份，getEntryId 给出的 id 随之变化，正好走到这条分支。
+        // 所以这里把同样没被匹配到的旧 Row 按位置复用（replaceWith 保留旧 id），复用完了才新建。
+        const spareRows = self.rows.filter(row => !usedRows.includes(row));
+        let spareIndex = 0;
+
         self.rows.replace(
-          arr.map(item => {
-            const exist = rows.find(row => row.id === item.id);
-            if (exist) {
-              exist.replaceWith(item);
-              return exist;
+          arr.map((item, index) => {
+            const row = matched[index] || spareRows[spareIndex++];
+            if (row) {
+              row.replaceWith(item);
+              return row;
             }
 
-            allMatched = false;
             return Row.create(item);
           })
         );

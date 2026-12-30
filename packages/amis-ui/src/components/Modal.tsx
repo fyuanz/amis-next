@@ -259,6 +259,10 @@ export class Modal extends React.Component<ModalProps, ModalState> {
   // React 19 下 react-transition-group 必须传 nodeRef，否则会调用已移除的 findDOMNode。
   // amis 内部沿用 modalDom 访问节点，这里同步维护一个稳定的 RefObject。
   modalNodeRef = React.createRef<any>();
+  // react-draggable 4.7 在 React 19 下同样拿不到 findDOMNode：DraggableCore 不传 nodeRef
+  // 时 findDOMNode() 返回 null，handleDragStart 会直接抛
+  // "<DraggableCore> not mounted on DragStart!"。指向下面被拖动的 .Modal-content 节点。
+  modalContentNodeRef = React.createRef<HTMLDivElement>();
   modalRef = (ref: any) => {
     this.modalDom = ref;
     (this.modalNodeRef as any).current = ref;
@@ -452,6 +456,7 @@ export class Modal extends React.Component<ModalProps, ModalState> {
                 />
               ) : null}
               <DraggableCore
+                nodeRef={this.modalContentNodeRef}
                 disabled={!draggable || mobileUI}
                 onStart={this.handleDragStart}
                 onDrag={this.handleDrag}
@@ -460,6 +465,7 @@ export class Modal extends React.Component<ModalProps, ModalState> {
                 handle={`.${classPrefix}Modal-header`}
               >
                 <div
+                  ref={this.modalContentNodeRef}
                   className={cx(
                     `Modal-content`,
                     draggable && !mobileUI ? 'Modal-draggable' : '',

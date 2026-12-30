@@ -8,6 +8,7 @@ import {RegionWrapper} from './RegionWrapper';
 import find from 'lodash/find';
 import {ContainerWrapper} from './ContainerWrapper';
 import {observer} from 'mobx-react';
+import {untracked} from 'mobx';
 import {EditorNodeContext, EditorNodeType} from '../store/node';
 import {EditorManager} from '../manager';
 import flatten from 'lodash/flatten';
@@ -163,7 +164,10 @@ export function makeWrapper(
      */
     @autobind
     renderChild(region: string, node: Schema, props: any) {
-      const {render} = this.props; // render: amis渲染器
+      // 同 ContainerWrapper.renderChild：这个回调会在下层渲染器自己的 render（另一次
+      // mobx reaction）里被调用，mobx-react 10 dev 下在那里读 this.props 会直接抛错，
+      // 所以只把取 props 这一下包进 untracked。
+      const {render} = untracked(() => this.props); // render: amis渲染器
 
       // $$id 变化，渲染器最好也变化
       if (node?.$$id) {

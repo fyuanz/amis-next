@@ -35,37 +35,17 @@
     <script type="module">
       import React from 'react';
       import {createRoot} from 'react-dom/client';
+      // monaco 的 worker 装配与根 examples 入口共用一份：worker 的模块路径写法随
+      // monaco 版本变化（见 examples/monaco-worker.ts 的说明），不在这里重复维护。
+      // 必须排在 App 前面：Editor.tsx 是「先到先得」的兜底，先设好就不再被 /pkg/ 覆盖。
+      // monaco 本体由 Editor.tsx 动态 import，这里不需要预载。
+      import '../../examples/monaco-worker';
       import App from './examples/App';
 
       export function bootstrap(mountTo, initalState) {
         const root = createRoot(mountTo);
         root.render(React.createElement(App));
       }
-
-      import * as monaco from 'monaco-editor';
-      import editorWorker from 'monaco-editor/esm/vs/editor/editor.worker?worker';
-      import jsonWorker from 'monaco-editor/esm/vs/language/json/json.worker?worker';
-      import cssWorker from 'monaco-editor/esm/vs/language/css/css.worker?worker';
-      import htmlWorker from 'monaco-editor/esm/vs/language/html/html.worker?worker';
-      import tsWorker from 'monaco-editor/esm/vs/language/typescript/ts.worker?worker';
-
-      self.MonacoEnvironment = {
-        getWorker(_, label) {
-          if (label === 'json') {
-            return new jsonWorker();
-          }
-          if (label === 'css' || label === 'scss' || label === 'less') {
-            return new cssWorker();
-          }
-          if (label === 'html' || label === 'handlebars' || label === 'razor') {
-            return new htmlWorker();
-          }
-          if (label === 'typescript' || label === 'javascript') {
-            return new tsWorker();
-          }
-          return new editorWorker();
-        }
-      };
 
       const initialState = {};
       bootstrap(document.getElementById('root'), initialState);

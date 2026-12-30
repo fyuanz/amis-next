@@ -254,14 +254,15 @@ export default class EditorControl extends React.Component<EditorProps, any> {
 
   handleEditorMounted(editor: any, monaco: any) {
     this.editor = editor;
-    this.toDispose.push(
-      editor.onDidChangeModelDecorations(() => {
-        this.updateContainerSize(editor, monaco); // typing
-        requestAnimationFrame(
-          this.updateContainerSize.bind(this, editor, monaco)
-        ); // folding
-      }).dispose
-    );
+    // monaco 0.57 的 IDisposable.dispose 依赖 this，不能把 .dispose 当裸函数存
+    // （同 amis-ui/src/components/Editor.tsx 的说明）。
+    const decorationsDisposable = editor.onDidChangeModelDecorations(() => {
+      this.updateContainerSize(editor, monaco); // typing
+      requestAnimationFrame(
+        this.updateContainerSize.bind(this, editor, monaco)
+      ); // folding
+    });
+    this.toDispose.push(() => decorationsDisposable.dispose());
     if (this.props.editorDidMount) {
       let editorDidMount = this.props.editorDidMount;
       if (typeof editorDidMount === 'string') {

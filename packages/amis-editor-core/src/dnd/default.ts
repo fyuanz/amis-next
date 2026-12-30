@@ -110,7 +110,12 @@ export class DefaultDNDMode implements DNDModeInterface {
       // 拖入了某个区域上
       const children = this.getChildren(wrapper);
 
-      if (!children.length && !this.dropOn) {
+      // 区域里没有可放置的孩子（空容器，或孩子正在被拖、被 getChildren 排除掉）时，
+      // 后面取不到 lastChild/firstChild，必须直接走占位分支返回。
+      // 之前这里是 `!children.length && !this.dropOn`，一旦 dropOn 还残留着上一轮
+      // over() 设的值，就会跌到下面 detectDropPosition(e, undefined) 抛
+      // "Cannot read properties of undefined (reading getBoundingClientRect)"。
+      if (!children.length) {
         const placeholder = wrapper.querySelector(
           '.ae-Region-placeholder'
         ) as HTMLElement;

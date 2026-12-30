@@ -83,29 +83,31 @@ export default class DiffEditor extends React.Component<DiffEditorProps> {
     this.modifiedEditor = editor.getModifiedEditor();
     this.originalEditor = editor.getOriginalEditor();
 
-    onFocus &&
-      this.toDispose.push(
-        this.modifiedEditor.onDidFocusEditorWidget(onFocus).dispose
-      );
-    onBlur &&
-      this.toDispose.push(
-        this.modifiedEditor.onDidBlurEditorWidget(onBlur).dispose
-      );
+    // monaco 0.57 的 IDisposable.dispose 依赖 this，不能把 .dispose 当裸函数存
+    // （同 amis-ui/src/components/Editor.tsx 的说明）。
+    if (onFocus) {
+      const focusDisposable =
+        this.modifiedEditor.onDidFocusEditorWidget(onFocus);
+      this.toDispose.push(() => focusDisposable.dispose());
+    }
+    if (onBlur) {
+      const blurDisposable = this.modifiedEditor.onDidBlurEditorWidget(onBlur);
+      this.toDispose.push(() => blurDisposable.dispose());
+    }
 
-    this.toDispose.push(
+    const decorationsDisposable =
       this.modifiedEditor.onDidChangeModelDecorations(() => {
         this.updateContainerSize(this.modifiedEditor, monaco); // typing
         requestAnimationFrame(
           this.updateContainerSize.bind(this, this.modifiedEditor, monaco)
         ); // folding
-      }).dispose
-    );
+      });
+    this.toDispose.push(() => decorationsDisposable.dispose());
 
-    this.toDispose.push(
-      this.modifiedEditor.onDidChangeModelContent(
-        this.handleModifiedEditorChange
-      ).dispose
+    const contentDisposable = this.modifiedEditor.onDidChangeModelContent(
+      this.handleModifiedEditorChange
     );
+    this.toDispose.push(() => contentDisposable.dispose());
 
     this.editor.setModel({
       original: this.monaco.editor.createModel(originValue || '', language),

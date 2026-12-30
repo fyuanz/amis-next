@@ -56,7 +56,11 @@ export default defineConfig({
       '@amis-next/amis-core',
       '@amis-next/amis-formula',
       '@amis-next/amis',
-      '@amis-next/amis-ui'
+      '@amis-next/amis-ui',
+      // 外部包 i18n-runtime@1.0.10 仍写死 `import ... from 'amis-core'`（见下方同名兼容
+      // alias）。它必须走源码解析而不是预构建：否则 amis-core 源码会被打进 deps chunk，
+      // 和 `@amis-next/amis-core` 变成两份模块实例（国际化 / 主题注册表各一份）。
+      'i18n-runtime'
     ]
     // vite 8 用 rolldown 做依赖预构建，esbuildOptions 已不存在（传了会告警）
   },
@@ -99,6 +103,14 @@ export default defineConfig({
       },
       {
         find: '@amis-next/amis-core',
+        replacement: path.resolve(__dirname, './packages/amis-core/src')
+      },
+      // 兼容别名：i18n-runtime@1.0.10 是外部 npm 包（peerDependencies: amis-core），
+      // 内部仍 `import ... from 'amis-core'`，而 scope 迁移后仓库里只剩
+      // `@amis-next/amis-core`。只匹配裸包名（`/^amis-core$/`），指向同一份 src，
+      // 保证它和 `@amis-next/amis-core` 解析到同一个模块实例。
+      {
+        find: /^amis-core$/,
         replacement: path.resolve(__dirname, './packages/amis-core/src')
       },
       {
