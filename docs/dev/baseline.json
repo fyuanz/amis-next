@@ -41,8 +41,8 @@
       "command": "npm test --workspace @amis-next/amis-ui",
       "expect": {
         "exit": 0,
-        "suites": 1,
-        "tests": 2,
+        "suites": 2,
+        "tests": 4,
         "snapshots": 2
       }
     }
