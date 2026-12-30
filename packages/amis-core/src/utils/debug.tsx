@@ -6,7 +6,7 @@ import React, {Component, useEffect, useRef, useState} from 'react';
 import cx from 'classnames';
 import {createRoot} from 'react-dom/client';
 import {findDomCompat as findDOMNode} from './findDomCompat';
-import {autorun, observable, action} from 'mobx';
+import {autorun, observable, makeObservable, actionBound} from 'mobx';
 import {observer} from 'mobx-react';
 import {uuidv4, importLazyComponent} from './helper';
 import position from './position';
@@ -19,60 +19,83 @@ export const JsonView = React.lazy(() =>
 );
 
 class Log {
-  @observable cat = '';
-  @observable level = '';
-  @observable msg = '';
-  @observable ext?: any = '';
+  cat = '';
+  level = '';
+  msg = '';
+  ext?: any = '';
+
+  constructor() {
+    makeObservable(this, {
+      cat: observable,
+      level: observable,
+      msg: observable,
+      ext: observable
+    });
+  }
 }
 
 class AMISDebugStore {
   /**
    * 当前 tab
    */
-  @observable tab: 'log' | 'inspect' = 'log';
+  tab: 'log' | 'inspect' = 'log';
 
   /**
    * 显示位置，默认在右边
    */
-  @observable position: 'left' | 'right' = 'right';
+  position: 'left' | 'right' = 'right';
 
   /**
    * 组件日志
    */
-  @observable logs: Log[] = [];
+  logs: Log[] = [];
 
   /**
    * Debug 面板是否展开
    */
-  @observable isExpanded = false;
+  isExpanded = false;
 
   /**
    * 是否是 inspect 模式，在这个模式下可以查看数据域
    */
-  @observable inspectMode = false;
+  inspectMode = false;
 
   /**
    * 当前高亮的组件节点 id
    */
-  @observable hoverId: string;
+  hoverId: string = '';
 
   /**
    * 当前选中的组件节点 id
    */
-  @observable activeId: string;
+  activeId: string = '';
 
   /**
    * 字段值文本最大展示长度
    */
-  @observable ellipsisThreshold: number;
+  ellipsisThreshold?: number = undefined;
 
-  @action.bound
+  constructor() {
+    makeObservable(this, {
+      tab: observable,
+      position: observable,
+      logs: observable,
+      isExpanded: observable,
+      inspectMode: observable,
+      hoverId: observable,
+      activeId: observable,
+      ellipsisThreshold: observable,
+      open: actionBound,
+      close: actionBound,
+      toggleInspectMode: actionBound
+    });
+  }
+
   open() {
     this.isExpanded = true;
     this.inspectMode = true;
   }
 
-  @action.bound
   close() {
     this.isExpanded = false;
     this.activeId = '';
@@ -80,7 +103,6 @@ class AMISDebugStore {
     this.inspectMode = false;
   }
 
-  @action.bound
   toggleInspectMode() {
     this.inspectMode = !this.inspectMode;
   }

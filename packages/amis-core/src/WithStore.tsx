@@ -68,6 +68,7 @@ export function HocStoreFactory(renderer: {
       ref: any;
       state: any;
       unReaction: any;
+      renderFn: any;
 
       constructor(
         props: Props,
@@ -172,7 +173,7 @@ export function HocStoreFactory(renderer: {
           };
 
           this.unReaction = reaction(
-            () => JSON.stringify(getExprProperties(this.props, store.data)),
+            () => JSON.stringify(getExprProperties(props, store.data)),
             () =>
               this.setState({
                 ...getExprProperties(this.props, store.data)
@@ -215,7 +216,7 @@ export function HocStoreFactory(renderer: {
           // 需要重新监听
           this.unReaction?.();
           this.unReaction = reaction(
-            () => getExprProperties(this.props, store.data),
+            () => getExprProperties(props, store.data),
             (exprProps: any) => this.setState(exprProps)
           );
         }
@@ -417,7 +418,7 @@ export function HocStoreFactory(renderer: {
           [propName: string]: any;
         } = {}
       ) {
-        let {render} = this.props;
+        const render = this.renderFn;
 
         return render(region, node, {
           data: this.store.data,
@@ -430,6 +431,7 @@ export function HocStoreFactory(renderer: {
 
       render() {
         const {detectField, storeRef, ...rest} = this.props;
+        this.renderFn = this.props.render;
 
         if (this.state.hidden || this.state.visible === false) {
           return null;

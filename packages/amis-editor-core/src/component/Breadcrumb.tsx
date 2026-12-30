@@ -37,8 +37,11 @@ export default class Breadcrumb extends React.Component<
       showRightScrollBtn: false
     };
 
+    // mobx-react 10 dev 下在 reaction 表达式里读 this.props 会直接抛错；
+    // store 在构造时固定下来（之后不会换），这里捕获局部变量。
+    const store = props.store;
     this.unReaction = reaction(
-      () => this.props.store.bcn,
+      () => store.bcn,
       () => {
         // 内容变动时，自动触发一次计算
         this.refreshHandleScroll(true);

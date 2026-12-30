@@ -1,4 +1,5 @@
 import React from 'react';
+import {untracked} from 'mobx';
 import isEqual from 'lodash/isEqual';
 import pickBy from 'lodash/pickBy';
 import omitBy from 'lodash/omitBy';
@@ -2865,6 +2866,12 @@ export default class CRUD<T extends CRUDProps> extends React.Component<T, any> {
     });
   }
 
+  // NOTE: 这两个回调会作为 headerToolbarRender / footerToolbarRender 传给子组件
+  // （Table / Cards / List），并在子组件自己的 render（另一次 mobx reaction）里被调用。
+  // mobx-react 10 dev 下，在「不是本组件 render 的 reactive 上下文」里读 this.props 会直接抛错；
+  // 而 amis 这一串 renderToolbar/renderBulkActions/... 里到处都在读 this.props。
+  // props 升级后已不再可观察，这里整段用 untracked 包住：读到的仍是当前 props，
+  // 但不再处于跟踪上下文里，行为与升级前一致（本来也不会建立 props 依赖）。
   renderHeaderToolbar(
     childProps: any,
     toolbarRenderer?: (
@@ -2872,54 +2879,58 @@ export default class CRUD<T extends CRUDProps> extends React.Component<T, any> {
       index: number
     ) => React.ReactNode
   ) {
-    let {toolbar, toolbarInline, headerToolbar} = this.props;
+    return untracked(() => {
+      let {toolbar, toolbarInline, headerToolbar} = this.props;
 
-    if (toolbar) {
-      if (Array.isArray(headerToolbar)) {
-        headerToolbar = toolbarInline
-          ? headerToolbar.concat(toolbar as any)
-          : ([headerToolbar, toolbar] as any);
-      } else if (headerToolbar) {
-        headerToolbar = [headerToolbar, toolbar] as any;
-      } else {
-        headerToolbar = toolbar as any;
+      if (toolbar) {
+        if (Array.isArray(headerToolbar)) {
+          headerToolbar = toolbarInline
+            ? headerToolbar.concat(toolbar as any)
+            : ([headerToolbar, toolbar] as any);
+        } else if (headerToolbar) {
+          headerToolbar = [headerToolbar, toolbar] as any;
+        } else {
+          headerToolbar = toolbar as any;
+        }
       }
-    }
 
-    return this.renderToolbar(
-      (headerToolbar as any) || [],
-      0,
-      childProps,
-      toolbarRenderer
-    );
+      return this.renderToolbar(
+        (headerToolbar as any) || [],
+        0,
+        childProps,
+        toolbarRenderer
+      );
+    });
   }
 
   renderFooterToolbar(
     childProps: any,
     toolbarRenderer?: (toolbar: SchemaNode, index: number) => React.ReactNode
   ) {
-    let {toolbar, toolbarInline, footerToolbar} = this.props;
+    return untracked(() => {
+      let {toolbar, toolbarInline, footerToolbar} = this.props;
 
-    if (toolbar) {
-      if (Array.isArray(footerToolbar)) {
-        footerToolbar = (
-          toolbarInline
-            ? footerToolbar.concat(toolbar as any)
-            : [footerToolbar, toolbar]
-        ) as any;
-      } else if (footerToolbar) {
-        footerToolbar = [footerToolbar, toolbar] as any;
-      } else {
-        footerToolbar = toolbar as any;
+      if (toolbar) {
+        if (Array.isArray(footerToolbar)) {
+          footerToolbar = (
+            toolbarInline
+              ? footerToolbar.concat(toolbar as any)
+              : [footerToolbar, toolbar]
+          ) as any;
+        } else if (footerToolbar) {
+          footerToolbar = [footerToolbar, toolbar] as any;
+        } else {
+          footerToolbar = toolbar as any;
+        }
       }
-    }
 
-    return this.renderToolbar(
-      footerToolbar as any,
-      0,
-      childProps,
-      toolbarRenderer as any
-    );
+      return this.renderToolbar(
+        footerToolbar as any,
+        0,
+        childProps,
+        toolbarRenderer as any
+      );
+    });
   }
 
   renderTag(item: any, index: number) {

@@ -1,6 +1,7 @@
 import {
   types,
   getEnv,
+  hasEnv,
   detach,
   setLivelinessChecking,
   isAlive,
@@ -95,12 +96,18 @@ export const RendererStore = types
         return addStore(RootStore.create(store, getEnv(self)));
       }
 
-      const factory = find(
+      const factory: any = find(
         allowedStoreList,
         item => item.name === store.storeType
       )!;
 
-      return addStore(factory.create(store as any, getEnv(self)));
+      // MST 6+ 起 getEnv 在无 env 时抛错（旧版返回 undefined）；这里保留老行为。
+      return addStore(
+        factory.create(
+          store as any,
+          hasEnv(self) ? getEnv(self) : (undefined as any)
+        )
+      );
     },
 
     removeStore(store: IStoreNode) {

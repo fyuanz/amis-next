@@ -600,8 +600,12 @@ test('10. Renderer:crud quickSaveItemApi saveImmediately', async () => {
   });
 
   // * 提交后会调用一次  quickSaveItemApi 和 api
+  // 提交后「api 重新拉取」是 promise 链上的异步动作：输入框消失后可能还没发出，
+  // 这里改用 waitFor 等它落地（原同步断言依赖旧版 mobx 的调度时序）。
+  await waitFor(() => {
+    expect(mockFetcher).toBeCalledTimes(3);
+  });
   expect(mockFetcher.mock.calls[1][0].url).toBe('/api/mock2/sample/');
-  expect(mockFetcher).toBeCalledTimes(3);
 });
 
 test('10.1 quickEdit.saveImmediately对象形式,能够触发接口调用', async () => {
