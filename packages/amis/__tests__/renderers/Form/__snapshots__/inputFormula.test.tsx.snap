@@ -120,6 +120,7 @@ exports[`Renderer:input-formula button 1`] = `
                                   <span
                                     class="object-key"
                                     style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                                    title="$.formula"
                                   >
                                     <span
                                       style="vertical-align: top;"
@@ -152,7 +153,7 @@ exports[`Renderer:input-formula button 1`] = `
                                   >
                                     <span
                                       class="string-value"
-                                      style="cursor: default;"
+                                      style="cursor: default; word-break: break-all;"
                                     >
                                       "
                                       SUM(1 + 2)
@@ -356,6 +357,7 @@ exports[`Renderer:input-formula input-group 1`] = `
                                   <span
                                     class="object-key"
                                     style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                                    title="$.formula"
                                   >
                                     <span
                                       style="vertical-align: top;"
@@ -388,7 +390,7 @@ exports[`Renderer:input-formula input-group 1`] = `
                                   >
                                     <span
                                       class="string-value"
-                                      style="cursor: default;"
+                                      style="cursor: default; word-break: break-all;"
                                     >
                                       "
                                       SUM(1 + 2)

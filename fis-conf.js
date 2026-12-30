@@ -549,7 +549,7 @@ if (fis.project.currentMedia() === 'publish-sdk') {
         '!reactcss/**',
         '!tinycolor2/**',
         '!cropperjs/**',
-        '!react-json-view/**',
+        '!@microlink/react-json-view/**',
         '!react-cropper/**',
         '!jsbarcode/**',
         '!amis-ui/lib/components/BarCode.js',
@@ -617,7 +617,7 @@ if (fis.project.currentMedia() === 'publish-sdk') {
       ],
 
       'office-viewer.js': ['office-viewer/**', 'numfmt/**'],
-      'json-view.js': 'react-json-view/**',
+      'json-view.js': '@microlink/react-json-view/**',
       'fomula-doc.js': 'amis-formula/lib/doc.js',
 
       'rest.js': [

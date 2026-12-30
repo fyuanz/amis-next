@@ -129,6 +129,7 @@ exports[`doAction:form clear 1`] = `
                                   <span
                                     class="object-key"
                                     style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                                    title="$.name"
                                   >
                                     <span
                                       style="vertical-align: top;"
@@ -161,13 +162,18 @@ exports[`doAction:form clear 1`] = `
                                   >
                                     <span
                                       class="string-value"
-                                      style="cursor: default;"
+                                      style="cursor: default; word-break: break-all;"
                                     >
                                       "
                                       "
                                     </span>
                                   </div>
                                 </div>
+                                <span
+                                  style="display: inline-block; color: rgb(102, 102, 102); font-size: 12px; margin-right: 4px; cursor: default;"
+                                >
+                                  ,
+                                </span>
                               </div>
                               <div
                                 class="variable-row"
@@ -177,6 +183,7 @@ exports[`doAction:form clear 1`] = `
                                   <span
                                     class="object-key"
                                     style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                                    title="$.author"
                                   >
                                     <span
                                       style="vertical-align: top;"
@@ -209,7 +216,7 @@ exports[`doAction:form clear 1`] = `
                                   >
                                     <span
                                       class="string-value"
-                                      style="cursor: default;"
+                                      style="cursor: default; word-break: break-all;"
                                     >
                                       "
                                       fex
@@ -217,6 +224,11 @@ exports[`doAction:form clear 1`] = `
                                     </span>
                                   </div>
                                 </div>
+                                <span
+                                  style="display: inline-block; color: rgb(102, 102, 102); font-size: 12px; margin-right: 4px; cursor: default;"
+                                >
+                                  ,
+                                </span>
                               </div>
                               <div
                                 class="variable-row"
@@ -226,6 +238,7 @@ exports[`doAction:form clear 1`] = `
                                   <span
                                     class="object-key"
                                     style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                                    title="$.date"
                                   >
                                     <span
                                       style="vertical-align: top;"

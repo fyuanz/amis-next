@@ -91,6 +91,7 @@ exports[`Renderer:json 1`] = `
                             <span
                               class="object-key"
                               style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                              title="$.a"
                             >
                               <span
                                 style="vertical-align: top;"
@@ -123,7 +124,7 @@ exports[`Renderer:json 1`] = `
                             >
                               <span
                                 class="string-value"
-                                style="cursor: default;"
+                                style="cursor: default; word-break: break-all;"
                               >
                                 "
                                 a
@@ -131,6 +132,11 @@ exports[`Renderer:json 1`] = `
                               </span>
                             </div>
                           </div>
+                          <span
+                            style="display: inline-block; color: rgb(102, 102, 102); font-size: 12px; margin-right: 4px; cursor: default;"
+                          >
+                            ,
+                          </span>
                         </div>
                         <div
                           class="variable-row"
@@ -140,6 +146,7 @@ exports[`Renderer:json 1`] = `
                             <span
                               class="object-key"
                               style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                              title="$.b"
                             >
                               <span
                                 style="vertical-align: top;"
@@ -172,7 +179,7 @@ exports[`Renderer:json 1`] = `
                             >
                               <span
                                 class="string-value"
-                                style="cursor: default;"
+                                style="cursor: default; word-break: break-all;"
                               >
                                 "
                                 b
@@ -180,6 +187,11 @@ exports[`Renderer:json 1`] = `
                               </span>
                             </div>
                           </div>
+                          <span
+                            style="display: inline-block; color: rgb(102, 102, 102); font-size: 12px; margin-right: 4px; cursor: default;"
+                          >
+                            ,
+                          </span>
                         </div>
                         <div
                           class="object-key-val"
@@ -211,6 +223,7 @@ exports[`Renderer:json 1`] = `
                               </div>
                               <span
                                 style="display: inline-block; color: rgb(0, 43, 54); letter-spacing: 0.5px; font-style: none; vertical-align: top; opacity: 0.85;"
+                                title="$.c"
                               >
                                 <span
                                   class="object-key"
@@ -256,19 +269,19 @@ exports[`Renderer:json 1`] = `
                             >
                               }
                             </span>
-                            <div
-                              class="object-meta-data"
-                              style="display: inline-block; padding: 0px 0px 0px 10px;"
-                            >
-                              <span
-                                class="object-size"
-                                style="color: rgba(0, 0, 0, 0.3); border-radius: 3px; font-style: italic; margin: 0px 6px 0px 0px; cursor: default;"
-                              >
-                                1
-                                 item
-                              </span>
-                            </div>
                           </span>
+                          <div
+                            class="object-meta-data"
+                            style="display: inline-block; padding: 0px 0px 0px 10px;"
+                          >
+                            <span
+                              class="object-size"
+                              style="color: rgba(0, 0, 0, 0.3); border-radius: 3px; font-style: italic; margin: 0px 6px 0px 0px; cursor: default;"
+                            >
+                              1
+                               item
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </div>

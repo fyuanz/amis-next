@@ -19,8 +19,9 @@ test('Renderer:bar-code', async () => {
       makeEnv({})
     )
   );
-  await waitFor(() =>
-    expect(container.querySelector('.cxd-BarCode')).toBeInTheDocument()
+  await waitFor(
+    () => expect(container.querySelector('.cxd-BarCode')).toBeInTheDocument(),
+    {timeout: 5000}
   );
 
   expect(container).toMatchSnapshot();

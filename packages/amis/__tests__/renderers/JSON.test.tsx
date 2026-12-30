@@ -30,9 +30,9 @@ test('Renderer:json', async () => {
 });
 
 /**
- * react-json-view 是停维护的库（1.21.3，peer 只声明到 React 17），
+ * json 渲染器依赖 @microlink/react-json-view（react-json-view 的 React 19 维护 fork），
  * 这里单独守住「可编辑模式」在 React 19 下依然可用，
- * 避免将来替换/升级时静默丢掉 onEdit / onAdd / onDelete。
+ * 避免将来升级时静默丢掉 onEdit / onAdd / onDelete。
  */
 test('Renderer:json mutable 可编辑', async () => {
   const onChange = jest.fn();

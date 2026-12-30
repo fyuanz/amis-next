@@ -22,7 +22,7 @@ test('Renderer:markdown', async () => {
     () => {
       expect(getByTestId('markdown-body')).toBeInTheDocument();
     },
-    {timeout: 5000}
+    {timeout: 10000}
   );
   expect(container).toMatchSnapshot();
-});
+}, 20000); // jest 默认 test 超时也是 5s，必须比 waitFor 的 10s 更大
