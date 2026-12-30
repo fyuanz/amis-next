@@ -40,3 +40,4 @@
 | CHG-20261230-04 | change | 2026-12-30 | 2026-12-30 | archive/2026-12/CHG-20261230-04-mobx-stack-upgrade.md |
 | CHG-20261230-05 | change | 2026-12-30 | 2026-12-30 | archive/2026-12/CHG-20261230-05-mobx-stack-upgrade-editor-core-frozen.md |
 | CHG-20261230-06 | change | 2026-12-30 | 2026-12-30 | archive/2026-12/CHG-20261230-06-mobx-stack-upgrade-editor-frozen.md |
+| REQ-20261229-01 | requirement | 2026-12-29 | 2026-12-30 | archive/2026-12/REQ-20261229-01-react-json-view-replacement.md |
