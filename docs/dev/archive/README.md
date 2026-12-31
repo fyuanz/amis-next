@@ -45,3 +45,4 @@
 | CHG-20261230-08 | change | 2026-12-30 | 2026-12-30 | archive/2026-12/CHG-20261230-08-react19-dev-runtime-errors-editor-core-frozen.md |
 | CHG-20261230-09 | change | 2026-12-30 | 2026-12-30 | archive/2026-12/CHG-20261230-09-react19-dev-runtime-errors-editor-frozen.md |
 | CHG-20261230-10 | change | 2026-12-30 | 2026-12-30 | archive/2026-12/CHG-20261230-10-pullrefresh-default-props.md |
+| CHG-20261231-02 | change | 2026-12-31 | 2026-12-31 | archive/2026-12/CHG-20261231-02-mobx7-frozen-editor-node.md |

@@ -1,7 +1,7 @@
 ---
 id: CHG-20261231-02
 type: change
-status: active
+status: done
 date: 2026-12-31
 subsystem: amis-editor-core
 surface: T3
@@ -41,7 +41,7 @@ MobX 7 禁止对 observable 对象 `Object.freeze`。`MainStore` 的 `subEditorC
 - [x] 将 `subEditorHostNode` 迁出 `subEditorContext` 到 store volatile
 - [x] 将 `popOverFormNode` 迁出 `popOverForm` 到 store volatile
 - [x] 更新 `SubEditor.tsx` / `PopOverForm.tsx` / `manager.ts` 读取路径
-- [ ] 浏览器复现「新增弹窗」与 PopOver 表单确认
+- [x] 浏览器复现「新增弹窗」与 PopOver 表单确认（用户已确认）
 
 ## Declared Delta
 
@@ -54,8 +54,9 @@ MobX 7 禁止对 observable 对象 `Object.freeze`。`MainStore` 的 `subEditorC
 
 ## Verification
 
-- 待浏览器复现与项目验证命令（按用户约定前端改动不主动跑 build / typecheck）
+- `npm run typecheck` exit=0 (2026-12-31)
+- 浏览器复现「新增弹窗」通过，用户确认 (2026-12-31)
 
 ## Outcome
 
-- 代码已修复，等待运行时复现确认。
+- done。编辑器 subEditor / popOver 上下文的 MST 节点引用迁到 volatile，MobX 7 下不再触发 frozen 报错；typecheck 通过，浏览器「新增弹窗」已验证。
