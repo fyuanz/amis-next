@@ -95,8 +95,6 @@ export type SubEditorContext = {
   typeMutable?: boolean;
   memberImmutable?: boolean | Array<string>;
   props?: any;
-  /* 宿主节点的Store */
-  hostNode?: EditorNodeType;
 };
 
 export type PatchItem =
@@ -131,7 +129,6 @@ export interface PopOverFormContext extends PopOverForm {
   target: () => HTMLElement;
   value: any;
   callback: (value: any, diff: any) => void;
-  node?: EditorNodeType;
 }
 
 export interface ModalFormContext extends PopOverForm {
@@ -291,6 +288,12 @@ export const MainStore = types
     //   []
     // )
   })
+  // MST 节点是 MobX observable，放进 types.frozen 会被 MST 的 deepFreeze 递归冻结，
+  // 在 MobX 7 下触发 Dynamic observable objects cannot be frozen，因此存放在 volatile 上。
+  .volatile(() => ({
+    subEditorHostNode: undefined as EditorNodeType | undefined,
+    popOverFormNode: undefined as EditorNodeType | undefined
+  }))
   .views(self => {
     return {
       // 给编辑状态时的
@@ -2034,10 +2037,10 @@ export const MainStore = types
           };
         }
 
+        self.subEditorHostNode = self.getNodeById(activeId);
         self.subEditorContext = {
           ...context,
           value: subSchema,
-          hostNode: self.getNodeById(activeId),
           data: createObject(
             self.ctx,
             extendObject(context.data, {
@@ -2100,10 +2103,12 @@ export const MainStore = types
         }
 
         self.subEditorContext = undefined;
+        self.subEditorHostNode = undefined;
       },
 
       closeSubEditor() {
         self.subEditorContext = undefined;
+        self.subEditorHostNode = undefined;
       },
 
       subEditorOnChange() {
@@ -2181,12 +2186,14 @@ export const MainStore = types
         }
       },
 
-      openPopOverForm(context: PopOverFormContext) {
+      openPopOverForm(context: PopOverFormContext, node?: EditorNodeType) {
         self.popOverForm = context;
+        self.popOverFormNode = node;
       },
 
       closePopOverForm() {
         self.popOverForm = undefined;
+        self.popOverFormNode = undefined;
       },
 
       openModalForm(context: ModalFormContext) {

@@ -70,7 +70,7 @@ export class PopOverForm extends React.Component<PopOverFormProps> {
               this.buildSchema(),
               {
                 data: createObject(store.ctx, popOverFormContext?.value),
-                node: popOverFormContext?.node,
+                node: store.popOverFormNode,
                 manager
               },
               {

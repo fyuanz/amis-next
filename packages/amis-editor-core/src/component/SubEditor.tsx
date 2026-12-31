@@ -149,7 +149,7 @@ export class SubEditor extends React.Component<SubEditorProps> {
                     onChange={onChange}
                     data={store.subEditorContext?.data}
                     hostManager={manager}
-                    hostNode={store.subEditorContext?.hostNode}
+                    hostNode={store.subEditorHostNode}
                     superEditorData={superEditorData}
                     schemaFilter={manager.config.schemaFilter}
                     theme={manager.env.theme}
@@ -182,7 +182,7 @@ export class SubEditor extends React.Component<SubEditorProps> {
 
                       if (fn && typeof fn === 'function') {
                         return fn(node, subEditormanager, data, {
-                          node: subEditorContext?.hostNode,
+                          node: store.subEditorHostNode,
                           manager: manager
                         });
                       }

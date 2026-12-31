@@ -2165,7 +2165,6 @@ export class EditorManager {
     const plugin = node.info.plugin!;
     const store = this.store;
     const context: PopOverFormContext = {
-      node,
       body: plugin.popOverBodyCreator
         ? plugin.popOverBodyCreator(this.buildEventContext(node))
         : plugin.popOverBody!,
@@ -2174,7 +2173,7 @@ export class EditorManager {
       target: () =>
         document.querySelector(`[data-hlbox-id="${node.id}"]`) as HTMLElement
     };
-    store.openPopOverForm(context);
+    store.openPopOverForm(context, node);
   }
 
   /**
