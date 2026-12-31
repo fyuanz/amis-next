@@ -1,5 +1,5 @@
 ---
-id: MIG-6.13.1-react-peer-range
+id: MIG-7.0.0-react19
 type: migration
 status: done
 date: 2026-12-29
@@ -8,7 +8,7 @@ from: "react >=16.8.6"
 to: "react >=19.0.0"
 ---
 
-# MIG 6.13.1 react peer range
+# MIG 7.0.0 react 19
 
 ## Breaking Changes
 
@@ -18,7 +18,7 @@ to: "react >=19.0.0"
 
 ## Before → After
 
-Before（下游 `package.json`，6.13.1 之前用 React 18 也能装上）：
+Before（下游 `package.json`，7.0.0 之前用 React 18 也能装上）：
 
 ```json
 {
@@ -35,7 +35,7 @@ After（推荐，也是唯一受支持的路径 —— 把 `react` / `react-dom`
 ```json
 {
   "dependencies": {
-    "@amis-next/amis": "^6.13.1",
+    "@amis-next/amis": "^7.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   }
@@ -47,7 +47,7 @@ After（推荐，也是唯一受支持的路径 —— 把 `react` / `react-dom`
 ```json
 {
   "dependencies": {
-    "@amis-next/amis": "^6.13.1",
+    "@amis-next/amis": "^7.0.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
@@ -86,5 +86,5 @@ jq '.dependencies.react="^19.0.0" | .dependencies["react-dom"]="^19.0.0"' packag
 
 ## Deprecation
 
-- 旧范围 `>=16.8.6` 自 `6.13.1` 起不再承诺：不再出现在这 6 个包的 `peerDependencies` 里，不再测试，也不再支持；它从来没被验证过（仓库只在 react/react-dom 19.3.1 上跑，`@types/react` 是 19，且代码已硬依赖 `react-dom/client` 与 React 19 的 Fiber tag）。
+- 旧范围 `>=16.8.6` 自 `7.0.0` 起不再承诺：不再出现在这 6 个包的 `peerDependencies` 里，不再测试，也不再支持；它从来没被验证过（仓库只在 react/react-dom 19.3.1 上跑，`@types/react` 是 19，且代码已硬依赖 `react-dom/client` 与 React 19 的 Fiber tag）。
 - 何时移除：本轮直接移除旧范围（没有双范围过渡期，也不发兼容旧范围的 6.13.x）。若下游必须停留在 React 16/17/18，只能把 `@amis-next/*` 固定在 `6.13.0` 或更早版本，这不属于受支持组合；后续版本若随 React 20 迁移，将在新的 RFC / MIG 里重新评估范围。

@@ -10,6 +10,7 @@
         "./packages/amis-editor-core/src/index.ts"
       ],
       "@amis-next/amis-editor": ["./packages/amis-editor/src/index.tsx"],
+      "@amis-next/i18n-runtime": ["./packages/i18n-runtime/src/index.ts"],
       "@amis-next/amis-theme-editor-helper": [
         "./packages/amis-theme-editor-helper/src/index.ts"
       ],

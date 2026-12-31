@@ -1290,6 +1290,15 @@
     "withRemoteConfig",
     "withStore"
   ],
+  "@amis-next/i18n-runtime": [
+    "TranslateProps",
+    "appI18n",
+    "currentLocale",
+    "extendLocale",
+    "i18n",
+    "setLocale",
+    "translate"
+  ],
   "@amis-next/office-viewer": [
     "Excel",
     "Word",

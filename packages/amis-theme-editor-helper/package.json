@@ -68,7 +68,7 @@
     "@amis-next/amis": "*",
     "@amis-next/amis-core": "*",
     "@amis-next/amis-ui": "*",
-    "i18n-runtime": "1.0.10",
+    "@amis-next/i18n-runtime": "1.0.10",
     "react": ">=19.0.0",
     "react-dom": ">=19.0.0"
   },

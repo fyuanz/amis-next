@@ -48,12 +48,10 @@ const pkgs = [];
   }
 });
 
-const index = pkgs.indexOf('style-inject');
-if (~index) {
-  pkgs.splice(index, 1);
-}
-
+// style-inject 必须保持裸包名 external：若让 node-resolve 内联，产物会写成
+// ../../node_modules/style-inject/... 相对路径，发布包不带该目录。
 const external = id =>
+  id === 'style-inject' ||
   pkgs.some(pkg => id.startsWith(pkg) || ~id.indexOf(`node_modules/${pkg}`));
 const input = ['./src/index.ts'];
 export default [
@@ -150,7 +148,12 @@ function getPlugins(format = 'esm') {
     autoExternal(),
     json(),
     postcss({
-      minimize: true
+      minimize: true,
+      // 默认注入会把 require.resolve('style-inject/dist/style-inject.es') 的构建机绝对路径
+      // 写进产物，preserveModules 下变成 ../node_modules/... 相对路径；发布包只带 lib/esm，
+      // 下游必挂。改成裸包名导入，由 dependencies.style-inject 提供。
+      inject: cssVar =>
+        `\nimport styleInject from 'style-inject';\nstyleInject(${cssVar});`
     }),
     resolve({
       jsnext: true,

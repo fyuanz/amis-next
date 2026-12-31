@@ -10,7 +10,7 @@ import {
   GlobalVariablesEventContext
 } from '../src/index';
 import {Select, Renderer, uuid, Button} from '@amis-next/amis';
-import {currentLocale} from 'i18n-runtime';
+import {currentLocale} from '@amis-next/i18n-runtime';
 import {Portal} from 'react-overlays';
 import {Icon} from './icons/index';
 import LayoutList from './layout/index';

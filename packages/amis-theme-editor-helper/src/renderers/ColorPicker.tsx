@@ -27,7 +27,7 @@ import {
 import type {GlobalData} from '../helper/getGlobalData';
 import cloneDeep from 'lodash/cloneDeep';
 import debounce from 'lodash/debounce';
-import {i18n as _i18n} from 'i18n-runtime';
+import {i18n as _i18n} from '@amis-next/i18n-runtime';
 import {getDefaultValue} from '../util';
 import {Icon as ThemeIcon} from '../icons/index';
 

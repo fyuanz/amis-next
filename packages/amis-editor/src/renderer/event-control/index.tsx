@@ -56,7 +56,7 @@ import {
   IGlobalEvent
 } from '@amis-next/amis-editor-core';
 export * from './helper';
-import {i18n as _i18n} from 'i18n-runtime';
+import {i18n as _i18n} from '@amis-next/i18n-runtime';
 import {reaction} from 'mobx';
 import {updateComponentContext} from '@amis-next/amis-editor-core';
 import type {VariableItem} from '@amis-next/amis-ui';

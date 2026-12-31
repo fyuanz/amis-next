@@ -1,0 +1,23 @@
+{
+  "name": "@amis-next/i18n-runtime",
+  "version": "1.0.10",
+  "description": "amis 编辑器国际化运行时",
+  "main": "lib/index.js",
+  "module": "es/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "es"
+  ],
+  "scripts": {
+    "build": "tsc --project tsconfig.json && tsc --project tsconfig.esm.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "ISC",
+  "peerDependencies": {
+    "@amis-next/amis-core": "*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

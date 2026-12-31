@@ -25,7 +25,7 @@ surface: T1
 - 6 个包的 `package.json`（`packages/{amis,amis-core,amis-ui,amis-editor,amis-editor-core,amis-theme-editor-helper}/package.json`）：`peerDependencies.react` 与 `peerDependencies.react-dom` 从 `">=16.8.6"` 改为 `">=19.0.0"`。
 - 其他字段一律不动（main / module / types / exports / dependencies / devDependencies 等）；`amis-core` 的 `dependencies["react-is"]` 仍是 `">=16.8.6"`（在 dependencies 而非 peerDependencies），不在本轮范围，保留原值。
 - 不改 `packages/*/src`：本轮只是让声明与已存在的事实一致。
-- 版本号不变；声明层面的 breaking change 由 MIG-6.13.1-react-peer-range 承接，CHG 由并行 Agent 记录。
+- 版本号不变（本 RFC 提出时的口径）；声明层面的 breaking change 由迁移文档承接，CHG 由并行 Agent 记录。2026-12-30 修订：peer 收紧是明确的 breaking change，最终以 major `7.0.0` 发布（6 个主包 + `lerna.json`），迁移文档定名为 `MIG-7.0.0-react19`（原 `MIG-6.13.1-react-peer-range`）。
 
 ## Impact
 
@@ -36,7 +36,7 @@ surface: T1
 
 ## Migration
 
-见 docs/dev/migrations/MIG-6.13.1-react-peer-range.md。
+见 docs/dev/migrations/MIG-7.0.0-react19.md。
 
 ## Alternatives
 

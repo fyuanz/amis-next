@@ -1,6 +1,6 @@
 {
   "name": "@amis-next/amis-editor-core",
-  "version": "6.13.0",
+  "version": "7.0.0",
   "description": "amis 可视化编辑器",
   "main": "lib/index.js",
   "module": "esm/index.js",
@@ -117,7 +117,7 @@
     "@amis-next/amis-formula": "*",
     "@amis-next/amis-theme-editor-helper": "*",
     "@amis-next/amis-ui": "*",
-    "i18n-runtime": "1.0.10",
+    "@amis-next/i18n-runtime": "1.0.10",
     "react": ">=19.0.0",
     "react-dom": ">=19.0.0"
   },

@@ -1,6 +1,6 @@
 {
   "name": "@amis-next/amis-editor",
-  "version": "6.13.0",
+  "version": "7.0.0",
   "description": "amis 可视化编辑器",
   "main": "lib/index.js",
   "module": "esm/index.js",
@@ -41,10 +41,10 @@
   ],
   "dependencies": {
     "@webcomponents/webcomponentsjs": "^2.6.0",
-    "@amis-next/amis-editor-core": "^6.13.0",
+    "@amis-next/amis-editor-core": "^7.0.0",
     "amis-postcss": "1.0.0",
     "@amis-next/amis-theme-editor-helper": "*",
-    "i18n-runtime": "1.0.10",
+    "@amis-next/i18n-runtime": "1.0.10",
     "lodash": "^4.17.15",
     "mobx-state-tree": "^9.0.5"
   },
@@ -103,7 +103,7 @@
     "@amis-next/amis-formula": "*",
     "@amis-next/amis-theme-editor-helper": "*",
     "@amis-next/amis-ui": "*",
-    "i18n-runtime": "1.0.10",
+    "@amis-next/i18n-runtime": "1.0.10",
     "react": ">=19.0.0",
     "react-dom": ">=19.0.0"
   },

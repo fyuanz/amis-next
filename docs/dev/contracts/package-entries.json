@@ -151,6 +151,11 @@
       }
     }
   },
+  "@amis-next/i18n-runtime": {
+    "main": "lib/index.js",
+    "module": "es/index.js",
+    "types": "lib/index.d.ts"
+  },
   "@amis-next/office-viewer": {
     "main": "lib/index.js",
     "module": "esm/index.js",

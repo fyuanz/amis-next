@@ -21,7 +21,7 @@ import {
   getRendererByName
 } from '@amis-next/amis-core';
 import {Button, toast, TooltipWrapper} from '@amis-next/amis';
-import {i18n as _i18n} from 'i18n-runtime';
+import {i18n as _i18n} from '@amis-next/i18n-runtime';
 import {ActionConfig} from './types';
 import CmptActionSelect from './comp-action-select';
 import {ActionData} from '.';

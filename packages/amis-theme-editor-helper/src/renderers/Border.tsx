@@ -11,7 +11,7 @@ import cloneDeep from 'lodash/cloneDeep';
 import {Select} from '@amis-next/amis-ui';
 import ColorPicker from './ColorPicker';
 import ThemeSelect from './ThemeSelect';
-import {i18n as _i18n} from 'i18n-runtime';
+import {i18n as _i18n} from '@amis-next/i18n-runtime';
 import {getDefaultValue} from '../util';
 
 interface BorderProps {

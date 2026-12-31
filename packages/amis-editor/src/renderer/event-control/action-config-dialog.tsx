@@ -16,7 +16,7 @@ import ActionConfigPanel from './action-config-panel';
 import {BASE_ACTION_PROPS} from './comp-action-select';
 import {findActionNode} from './eventControlConfigHelper';
 import {PlainObject, SchemaNode, Option} from '@amis-next/amis-core';
-import {i18n as _i18n} from 'i18n-runtime';
+import {i18n as _i18n} from '@amis-next/i18n-runtime';
 import './actionsPanelPlugins';
 
 interface ActionDialogProp {
